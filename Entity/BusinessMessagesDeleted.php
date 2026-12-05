@@ -22,7 +22,7 @@ final class BusinessMessagesDeleted
          private Chat $chat,
          private array $messageIds
     ) {}
-    
+
     /**
      * @return string
      */

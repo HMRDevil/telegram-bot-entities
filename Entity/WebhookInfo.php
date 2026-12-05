@@ -34,7 +34,7 @@ final class WebhookInfo
          private ?int $maxConnections = null,
          private ?array $allowedUpdates = null
     ) {}
-    
+
     /**
      * @return string
      */

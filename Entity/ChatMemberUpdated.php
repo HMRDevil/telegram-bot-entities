@@ -32,7 +32,7 @@ final class ChatMemberUpdated
          private ?bool $viaJoinRequest = null,
          private ?bool $viaChatFolderInviteLink = null
     ) {}
-    
+
     /**
      * @return Chat
      */

@@ -25,7 +25,7 @@ final class RichTextAnchorLink
          private RichText $text,
          private string $anchorName
     ) {}
-    
+
     /**
      * @return string
      */

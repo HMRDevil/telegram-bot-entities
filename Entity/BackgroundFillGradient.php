@@ -27,7 +27,7 @@ final class BackgroundFillGradient
          private int $bottomColor,
          private int $rotationAngle
     ) {}
-    
+
     /**
      * @return string
      */

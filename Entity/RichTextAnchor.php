@@ -23,7 +23,7 @@ final class RichTextAnchor
     (
          private string $name
     ) {}
-    
+
     /**
      * @return string
      */

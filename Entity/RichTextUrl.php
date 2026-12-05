@@ -25,7 +25,7 @@ final class RichTextUrl
          private RichText $text,
          private string $url
     ) {}
-    
+
     /**
      * @return string
      */

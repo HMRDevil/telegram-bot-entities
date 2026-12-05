@@ -37,7 +37,7 @@ final class InputMediaAudio
          private ?string $performer = null,
          private ?string $title = null
     ) {}
-    
+
     /**
      * @return string
      */

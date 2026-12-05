@@ -24,7 +24,7 @@ final class UniqueGiftBackdropColors
          private int $symbolColor,
          private int $textColor
     ) {}
-    
+
     /**
      * @return int
      */

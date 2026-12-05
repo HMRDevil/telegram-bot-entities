@@ -25,7 +25,7 @@ final class RichBlockExpandableBlockQuotation
          private RichText $text,
          private ?RichText $credit = null
     ) {}
-    
+
     /**
      * @return string
      */

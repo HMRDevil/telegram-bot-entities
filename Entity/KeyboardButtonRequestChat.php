@@ -38,7 +38,7 @@ final class KeyboardButtonRequestChat
          private ?bool $requestUsername = null,
          private ?bool $requestPhoto = null
     ) {}
-    
+
     /**
      * @return int
      */

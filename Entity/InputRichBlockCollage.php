@@ -25,7 +25,7 @@ final class InputRichBlockCollage
          private array $blocks,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

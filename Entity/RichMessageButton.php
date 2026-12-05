@@ -38,7 +38,7 @@ final class RichMessageButton
          private ?CopyTextButton $copyText = null,
          private ?DisabledButton $disabled = null
     ) {}
-    
+
     /**
      * @return RichText
      */

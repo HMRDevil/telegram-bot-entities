@@ -20,7 +20,7 @@ final class SuggestedPostPrice
          private string $currency,
          private int $amount
     ) {}
-    
+
     /**
      * @return string
      */

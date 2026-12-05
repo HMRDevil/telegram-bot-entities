@@ -20,7 +20,7 @@ final class BusinessOpeningHoursInterval
          private int $openingMinute,
          private int $closingMinute
     ) {}
-    
+
     /**
      * @return int
      */

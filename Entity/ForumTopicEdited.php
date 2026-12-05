@@ -20,7 +20,7 @@ final class ForumTopicEdited
          private ?string $name = null,
          private ?string $iconCustomEmojiId = null
     ) {}
-    
+
     /**
      * @return string|null
      */

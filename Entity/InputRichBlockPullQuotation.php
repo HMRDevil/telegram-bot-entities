@@ -25,7 +25,7 @@ final class InputRichBlockPullQuotation
          private RichText $text,
          private ?RichText $credit = null
     ) {}
-    
+
     /**
      * @return string
      */

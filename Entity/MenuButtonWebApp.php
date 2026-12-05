@@ -25,7 +25,7 @@ final class MenuButtonWebApp
          private string $text,
          private WebAppInfo $webApp
     ) {}
-    
+
     /**
      * @return string
      */

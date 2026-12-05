@@ -24,7 +24,7 @@ final class ChatPhoto
          private string $bigFileId,
          private string $bigFileUniqueId
     ) {}
-    
+
     /**
      * @return string
      */

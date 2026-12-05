@@ -33,7 +33,7 @@ final class InputMediaDocument
          private ?array $captionEntities = null,
          private ?bool $disableContentTypeDetection = null
     ) {}
-    
+
     /**
      * @return string
      */

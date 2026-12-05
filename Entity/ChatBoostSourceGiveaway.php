@@ -29,7 +29,7 @@ final class ChatBoostSourceGiveaway
          private ?int $prizeStarCount = null,
          private ?true $isUnclaimed = null
     ) {}
-    
+
     /**
      * @return string
      */

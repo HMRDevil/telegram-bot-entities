@@ -23,7 +23,7 @@ final class TransactionPartnerFragment
     (
          private ?RevenueWithdrawalState $withdrawalState = null
     ) {}
-    
+
     /**
      * @return string
      */

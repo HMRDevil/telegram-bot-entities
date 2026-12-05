@@ -20,7 +20,7 @@ final class TonWalletCardSticker
          private AreaPosition $position,
          private TonNft $nft
     ) {}
-    
+
     /**
      * @return AreaPosition
      */

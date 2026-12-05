@@ -70,7 +70,7 @@ final class ExternalReplyInfo
          private ?Poll $poll = null,
          private ?Venue $venue = null
     ) {}
-    
+
     /**
      * @return MessageOrigin
      */

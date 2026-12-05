@@ -27,7 +27,7 @@ final class PassportElementErrorUnspecified
          private string $elementHash,
          private string $message
     ) {}
-    
+
     /**
      * @return string
      */

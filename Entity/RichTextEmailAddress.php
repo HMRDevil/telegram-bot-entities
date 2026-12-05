@@ -25,7 +25,7 @@ final class RichTextEmailAddress
          private RichText $text,
          private string $emailAddress
     ) {}
-    
+
     /**
      * @return string
      */

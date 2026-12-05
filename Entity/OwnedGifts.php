@@ -22,7 +22,7 @@ final class OwnedGifts
          private array $gifts,
          private ?string $nextOffset = null
     ) {}
-    
+
     /**
      * @return int
      */

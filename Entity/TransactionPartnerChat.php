@@ -25,7 +25,7 @@ final class TransactionPartnerChat
          private Chat $chat,
          private ?Gift $gift = null
     ) {}
-    
+
     /**
      * @return string
      */

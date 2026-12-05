@@ -20,7 +20,7 @@ final class StoryArea
          private AreaPosition $position,
          private StoryAreaType $type
     ) {}
-    
+
     /**
      * @return AreaPosition
      */

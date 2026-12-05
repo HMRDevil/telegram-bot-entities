@@ -22,7 +22,7 @@ final class ProximityAlertTriggered
          private User $watcher,
          private int $distance
     ) {}
-    
+
     /**
      * @return User
      */

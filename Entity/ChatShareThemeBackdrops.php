@@ -18,7 +18,7 @@ final class ChatShareThemeBackdrops
     (
          private array $backdrops
     ) {}
-    
+
     /**
      * @return ChatShareThemeBackdrop[]
      */

@@ -49,7 +49,7 @@ final class InlineQueryResultGif
          private ?InlineKeyboardMarkup $replyMarkup = null,
          private ?InputMessageContent $inputMessageContent = null
     ) {}
-    
+
     /**
      * @return string
      */

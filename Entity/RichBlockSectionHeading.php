@@ -25,7 +25,7 @@ final class RichBlockSectionHeading
          private RichText $text,
          private int $size
     ) {}
-    
+
     /**
      * @return string
      */

@@ -20,7 +20,7 @@ final class DirectMessagesTopic
          private int $topicId,
          private ?User $user = null
     ) {}
-    
+
     /**
      * @return int
      */

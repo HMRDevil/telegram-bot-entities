@@ -23,7 +23,7 @@ final class PaidMediaVideo
     (
          private Video $video
     ) {}
-    
+
     /**
      * @return string
      */

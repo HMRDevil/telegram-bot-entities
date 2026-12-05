@@ -27,7 +27,7 @@ final class ChatMemberMember
          private ?string $tag = null,
          private ?int $untilDate = null
     ) {}
-    
+
     /**
      * @return string
      */

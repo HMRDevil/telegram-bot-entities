@@ -38,7 +38,7 @@ final class InputWidgetMessageContent
          private ?bool $allowQueries = null,
          private ?bool $isShared = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -32,7 +32,7 @@ final class Chat
          private ?true $isForum = null,
          private ?true $isDirectMessages = null
     ) {}
-    
+
     /**
      * @return int
      */

@@ -20,7 +20,7 @@ final class RichMessage
          private array $blocks,
          private ?bool $isRtl = null
     ) {}
-    
+
     /**
      * @return RichBlock[]
      */

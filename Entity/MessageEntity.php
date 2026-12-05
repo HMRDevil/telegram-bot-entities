@@ -34,7 +34,7 @@ final class MessageEntity
          private ?int $unixTime = null,
          private ?string $dateTimeFormat = null
     ) {}
-    
+
     /**
      * @return string
      */

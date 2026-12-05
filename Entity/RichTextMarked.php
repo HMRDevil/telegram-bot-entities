@@ -23,7 +23,7 @@ final class RichTextMarked
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

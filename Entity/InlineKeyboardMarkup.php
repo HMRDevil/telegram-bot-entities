@@ -20,7 +20,7 @@ final class InlineKeyboardMarkup
          private array $inlineKeyboard,
          private ?bool $forceReply = null
     ) {}
-    
+
     /**
      * @return InlineKeyboardButton[][]
      */

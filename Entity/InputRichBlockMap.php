@@ -31,7 +31,7 @@ final class InputRichBlockMap
          private ?int $height = null,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

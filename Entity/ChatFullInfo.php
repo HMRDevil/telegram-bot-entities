@@ -126,7 +126,7 @@ final class ChatFullInfo
          private ?TonWalletCard $tonWalletCard = null,
          private ?ChatShareTheme $shareTheme = null
     ) {}
-    
+
     /**
      * @return int
      */

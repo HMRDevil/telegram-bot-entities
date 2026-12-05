@@ -27,7 +27,7 @@ final class PassportElementErrorFrontSide
          private string $fileHash,
          private string $message
     ) {}
-    
+
     /**
      * @return string
      */

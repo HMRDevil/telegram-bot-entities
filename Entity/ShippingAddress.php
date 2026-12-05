@@ -28,7 +28,7 @@ final class ShippingAddress
          private string $streetLine2,
          private string $postCode
     ) {}
-    
+
     /**
      * @return string
      */

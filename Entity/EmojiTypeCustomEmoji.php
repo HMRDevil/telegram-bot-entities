@@ -23,7 +23,7 @@ final class EmojiTypeCustomEmoji
     (
          private string $customEmojiId
     ) {}
-    
+
     /**
      * @return string
      */

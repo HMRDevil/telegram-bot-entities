@@ -20,7 +20,7 @@ final class ChatBoostUpdated
          private Chat $chat,
          private ChatBoost $boost
     ) {}
-    
+
     /**
      * @return Chat
      */

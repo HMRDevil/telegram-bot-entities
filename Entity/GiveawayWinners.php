@@ -40,7 +40,7 @@ final class GiveawayWinners
          private ?true $wasRefunded = null,
          private ?string $prizeDescription = null
     ) {}
-    
+
     /**
      * @return Chat
      */

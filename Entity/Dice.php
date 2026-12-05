@@ -20,7 +20,7 @@ final class Dice
          private string $emoji,
          private int $value
     ) {}
-    
+
     /**
      * @return string
      */

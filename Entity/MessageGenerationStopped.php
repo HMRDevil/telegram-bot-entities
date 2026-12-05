@@ -22,7 +22,7 @@ final class MessageGenerationStopped
          private int $draftId,
          private ?int $messageThreadId = null
     ) {}
-    
+
     /**
      * @return Chat
      */

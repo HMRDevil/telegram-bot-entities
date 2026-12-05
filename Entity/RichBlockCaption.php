@@ -20,7 +20,7 @@ final class RichBlockCaption
          private RichText $text,
          private ?RichText $credit = null
     ) {}
-    
+
     /**
      * @return RichText
      */

@@ -20,7 +20,7 @@ final class PreparedInlineMessage
          private string $id,
          private int $expirationDate
     ) {}
-    
+
     /**
      * @return string
      */

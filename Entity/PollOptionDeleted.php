@@ -24,7 +24,7 @@ final class PollOptionDeleted
          private ?MaybeInaccessibleMessage $pollMessage = null,
          private ?array $optionTextEntities = null
     ) {}
-    
+
     /**
      * @return string
      */

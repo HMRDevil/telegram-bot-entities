@@ -20,7 +20,7 @@ final class ReactionCount
          private ReactionType $type,
          private int $totalCount
     ) {}
-    
+
     /**
      * @return ReactionType
      */

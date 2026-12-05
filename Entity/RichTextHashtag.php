@@ -25,7 +25,7 @@ final class RichTextHashtag
          private RichText $text,
          private string $hashtag
     ) {}
-    
+
     /**
      * @return string
      */

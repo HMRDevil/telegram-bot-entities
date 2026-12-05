@@ -28,7 +28,7 @@ final class AreaPosition
          private float $rotationAngle,
          private float $cornerRadiusPercentage
     ) {}
-    
+
     /**
      * @return float
      */

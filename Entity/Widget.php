@@ -28,7 +28,7 @@ final class Widget
          private ?string $publicData = null,
          private ?string $chatData = null
     ) {}
-    
+
     /**
      * @return string
      */

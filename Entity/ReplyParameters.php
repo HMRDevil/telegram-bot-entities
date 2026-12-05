@@ -38,7 +38,7 @@ final class ReplyParameters
          private ?int $checklistTaskId = null,
          private ?string $pollOptionId = null
     ) {}
-    
+
     /**
      * @return int|null
      */

@@ -28,7 +28,7 @@ final class InputRichMessage
          private ?bool $isRtl = null,
          private ?bool $skipEntityDetection = null
     ) {}
-    
+
     /**
      * @return InputRichBlock[]|null
      */

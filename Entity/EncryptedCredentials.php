@@ -22,7 +22,7 @@ final class EncryptedCredentials
          private string $hash,
          private string $secret
     ) {}
-    
+
     /**
      * @return string
      */

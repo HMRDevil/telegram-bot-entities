@@ -23,7 +23,7 @@ final class BackgroundTypeChatTheme
     (
          private string $themeName
     ) {}
-    
+
     /**
      * @return string
      */

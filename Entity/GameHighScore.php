@@ -23,7 +23,7 @@ final class GameHighScore
          private User $user,
          private int $score
     ) {}
-    
+
     /**
      * @return int
      */

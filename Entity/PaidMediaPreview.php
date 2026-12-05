@@ -27,7 +27,7 @@ final class PaidMediaPreview
          private ?int $height = null,
          private ?int $duration = null
     ) {}
-    
+
     /**
      * @return string
      */

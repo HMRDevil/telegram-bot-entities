@@ -262,7 +262,7 @@ final class Message
          private ?WebAppData $webAppData = null,
          private ?InlineKeyboardMarkup $replyMarkup = null
     ) {}
-    
+
     /**
      * @return int
      */

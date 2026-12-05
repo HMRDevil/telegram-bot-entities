@@ -24,7 +24,7 @@ final class PassportFile
          private int $fileSize,
          private int $fileDate
     ) {}
-    
+
     /**
      * @return string
      */

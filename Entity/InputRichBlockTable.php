@@ -31,7 +31,7 @@ final class InputRichBlockTable
          private ?true $isCompact = null,
          private ?RichText $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

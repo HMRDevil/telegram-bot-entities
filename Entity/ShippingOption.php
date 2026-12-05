@@ -22,7 +22,7 @@ final class ShippingOption
          private string $title,
          private array $prices
     ) {}
-    
+
     /**
      * @return string
      */

@@ -28,7 +28,7 @@ final class ChecklistTask
          private ?Chat $completedByChat = null,
          private ?int $completionDate = null
     ) {}
-    
+
     /**
      * @return int
      */

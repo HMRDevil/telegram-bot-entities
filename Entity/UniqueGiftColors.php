@@ -28,7 +28,7 @@ final class UniqueGiftColors
          private int $darkThemeMainColor,
          private array $darkThemeOtherColors
     ) {}
-    
+
     /**
      * @return string
      */

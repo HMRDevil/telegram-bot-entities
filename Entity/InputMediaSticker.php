@@ -25,7 +25,7 @@ final class InputMediaSticker
          private string $media,
          private ?string $emoji = null
     ) {}
-    
+
     /**
      * @return string
      */

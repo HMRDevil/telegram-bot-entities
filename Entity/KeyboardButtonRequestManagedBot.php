@@ -22,7 +22,7 @@ final class KeyboardButtonRequestManagedBot
          private ?string $suggestedName = null,
          private ?string $suggestedUsername = null
     ) {}
-    
+
     /**
      * @return int
      */

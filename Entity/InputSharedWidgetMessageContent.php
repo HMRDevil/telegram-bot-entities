@@ -28,7 +28,7 @@ final class InputSharedWidgetMessageContent
          private ?array $captionEntities = null,
          private ?bool $showCaptionAboveMedia = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -28,7 +28,7 @@ final class BusinessConnection
          private bool $isEnabled,
          private ?BusinessBotRights $rights = null
     ) {}
-    
+
     /**
      * @return string
      */

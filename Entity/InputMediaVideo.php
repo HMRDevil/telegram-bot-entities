@@ -47,7 +47,7 @@ final class InputMediaVideo
          private ?bool $supportsStreaming = null,
          private ?bool $hasSpoiler = null
     ) {}
-    
+
     /**
      * @return string
      */

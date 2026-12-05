@@ -18,7 +18,7 @@ final class BotName
     (
          private string $name
     ) {}
-    
+
     /**
      * @return string
      */

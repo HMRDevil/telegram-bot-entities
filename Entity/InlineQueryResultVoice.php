@@ -39,7 +39,7 @@ final class InlineQueryResultVoice
          private ?InlineKeyboardMarkup $replyMarkup = null,
          private ?InputMessageContent $inputMessageContent = null
     ) {}
-    
+
     /**
      * @return string
      */

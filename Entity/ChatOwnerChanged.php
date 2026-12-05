@@ -18,7 +18,7 @@ final class ChatOwnerChanged
     (
          private User $newOwner
     ) {}
-    
+
     /**
      * @return User
      */

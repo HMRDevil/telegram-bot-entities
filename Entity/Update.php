@@ -76,7 +76,7 @@ final class Update
          private ?BotSubscriptionUpdated $subscription = null,
          private ?MessageGenerationStopped $stoppedMessageGeneration = null
     ) {}
-    
+
     /**
      * @return int
      */

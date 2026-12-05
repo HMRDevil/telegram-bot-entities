@@ -22,7 +22,7 @@ final class UniqueGiftSymbol
          private Sticker $sticker,
          private int $rarityPerMille
     ) {}
-    
+
     /**
      * @return string
      */

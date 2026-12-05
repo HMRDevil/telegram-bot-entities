@@ -20,7 +20,7 @@ final class ChatLocation
          private Location $location,
          private string $address
     ) {}
-    
+
     /**
      * @return Location
      */

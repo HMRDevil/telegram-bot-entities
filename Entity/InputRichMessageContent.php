@@ -18,7 +18,7 @@ final class InputRichMessageContent
     (
          private InputRichMessage $richMessage
     ) {}
-    
+
     /**
      * @return InputRichMessage
      */

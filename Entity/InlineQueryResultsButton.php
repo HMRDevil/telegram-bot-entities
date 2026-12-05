@@ -22,7 +22,7 @@ final class InlineQueryResultsButton
          private ?WebAppInfo $webApp = null,
          private ?string $startParameter = null
     ) {}
-    
+
     /**
      * @return string
      */

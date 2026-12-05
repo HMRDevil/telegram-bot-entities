@@ -18,7 +18,7 @@ final class CommunityChatAdded
     (
          private Community $community
     ) {}
-    
+
     /**
      * @return Community
      */

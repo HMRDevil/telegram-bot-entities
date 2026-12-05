@@ -22,7 +22,7 @@ final class SuggestedPostApproved
          private ?Message $suggestedPostMessage = null,
          private ?SuggestedPostPrice $price = null
     ) {}
-    
+
     /**
      * @return int
      */

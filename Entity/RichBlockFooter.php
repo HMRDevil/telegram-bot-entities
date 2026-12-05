@@ -23,7 +23,7 @@ final class RichBlockFooter
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

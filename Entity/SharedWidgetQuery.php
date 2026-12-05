@@ -26,7 +26,7 @@ final class SharedWidgetQuery
          private string $data,
          private string $widgetId
     ) {}
-    
+
     /**
      * @return string
      */

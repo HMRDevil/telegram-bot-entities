@@ -23,7 +23,7 @@ final class StoryAreaTypeUniqueGift
     (
          private string $name
     ) {}
-    
+
     /**
      * @return string
      */

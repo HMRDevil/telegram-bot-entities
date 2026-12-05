@@ -22,7 +22,7 @@ final class ChatShareThemeBackdrop
          private string $name,
          private UniqueGiftBackdropColors $colors
     ) {}
-    
+
     /**
      * @return int
      */

@@ -20,7 +20,7 @@ final class SuggestedPostRefunded
          private string $reason,
          private ?Message $suggestedPostMessage = null
     ) {}
-    
+
     /**
      * @return string
      */

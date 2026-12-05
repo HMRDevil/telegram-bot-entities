@@ -18,7 +18,7 @@ final class WebAppInfo
     (
          private string $url
     ) {}
-    
+
     /**
      * @return string
      */

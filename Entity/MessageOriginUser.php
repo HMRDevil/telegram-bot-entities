@@ -25,7 +25,7 @@ final class MessageOriginUser
          private int $date,
          private User $senderUser
     ) {}
-    
+
     /**
      * @return string
      */

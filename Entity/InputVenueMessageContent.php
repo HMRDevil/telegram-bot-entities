@@ -32,7 +32,7 @@ final class InputVenueMessageContent
          private ?string $googlePlaceId = null,
          private ?string $googlePlaceType = null
     ) {}
-    
+
     /**
      * @return float
      */

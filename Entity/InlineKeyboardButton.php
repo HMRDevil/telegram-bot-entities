@@ -44,7 +44,7 @@ final class InlineKeyboardButton
          private ?bool $pay = null,
          private ?DisabledButton $disabled = null
     ) {}
-    
+
     /**
      * @return string
      */

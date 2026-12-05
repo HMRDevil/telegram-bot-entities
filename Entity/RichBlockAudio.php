@@ -25,7 +25,7 @@ final class RichBlockAudio
          private Audio $audio,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

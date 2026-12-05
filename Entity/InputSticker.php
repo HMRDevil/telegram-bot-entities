@@ -26,7 +26,7 @@ final class InputSticker
          private ?MaskPosition $maskPosition = null,
          private ?array $keywords = null
     ) {}
-    
+
     /**
      * @return string
      */

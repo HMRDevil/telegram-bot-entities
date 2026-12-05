@@ -26,7 +26,7 @@ final class TextQuote
          private ?array $richTexts = null,
          private ?true $isManual = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -48,7 +48,7 @@ final class ChatPermissions
          private ?bool $canPinMessages = null,
          private ?bool $canManageTopics = null
     ) {}
-    
+
     /**
      * @return bool|null
      */

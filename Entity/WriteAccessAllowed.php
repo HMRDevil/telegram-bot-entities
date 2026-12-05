@@ -22,7 +22,7 @@ final class WriteAccessAllowed
          private ?string $webAppName = null,
          private ?bool $fromAttachmentMenu = null
     ) {}
-    
+
     /**
      * @return bool|null
      */

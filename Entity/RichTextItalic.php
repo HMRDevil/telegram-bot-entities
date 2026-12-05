@@ -23,7 +23,7 @@ final class RichTextItalic
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

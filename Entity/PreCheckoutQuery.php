@@ -30,7 +30,7 @@ final class PreCheckoutQuery
          private ?string $shippingOptionId = null,
          private ?OrderInfo $orderInfo = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -25,7 +25,7 @@ final class InputPaidMediaLivePhoto
          private string $media,
          private string $photo
     ) {}
-    
+
     /**
      * @return string
      */

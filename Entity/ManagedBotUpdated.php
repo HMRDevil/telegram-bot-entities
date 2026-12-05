@@ -20,7 +20,7 @@ final class ManagedBotUpdated
          private User $user,
          private User $bot
     ) {}
-    
+
     /**
      * @return User
      */

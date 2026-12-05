@@ -26,7 +26,7 @@ final class Voice
          private ?string $mimeType = null,
          private ?int $fileSize = null
     ) {}
-    
+
     /**
      * @return string
      */

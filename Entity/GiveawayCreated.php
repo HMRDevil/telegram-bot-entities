@@ -18,7 +18,7 @@ final class GiveawayCreated
     (
          private ?int $prizeStarCount = null
     ) {}
-    
+
     /**
      * @return int|null
      */

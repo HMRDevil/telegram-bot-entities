@@ -26,7 +26,7 @@ final class LinkPreviewOptions
          private ?bool $preferLargeMedia = null,
          private ?bool $showAboveText = null
     ) {}
-    
+
     /**
      * @return bool|null
      */

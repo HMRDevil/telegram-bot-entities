@@ -36,7 +36,7 @@ final class WidgetQuery
          private ?string $chatType = null,
          private ?string $widgetId = null
     ) {}
-    
+
     /**
      * @return string
      */

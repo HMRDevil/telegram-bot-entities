@@ -37,7 +37,7 @@ final class InputMediaVenue
          private ?string $googlePlaceId = null,
          private ?string $googlePlaceType = null
     ) {}
-    
+
     /**
      * @return string
      */

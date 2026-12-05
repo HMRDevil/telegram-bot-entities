@@ -29,7 +29,7 @@ final class MessageOriginChannel
          private int $messageId,
          private ?string $authorSignature = null
     ) {}
-    
+
     /**
      * @return string
      */

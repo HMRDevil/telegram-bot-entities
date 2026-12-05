@@ -23,7 +23,7 @@ final class InputRichBlockThinking
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

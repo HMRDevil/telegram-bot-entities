@@ -28,7 +28,7 @@ final class InputChecklist
          private ?bool $othersCanAddTasks = null,
          private ?bool $othersCanMarkTasksAsDone = null
     ) {}
-    
+
     /**
      * @return string
      */

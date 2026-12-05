@@ -18,7 +18,7 @@ final class CopyTextButton
     (
          private string $text
     ) {}
-    
+
     /**
      * @return string
      */

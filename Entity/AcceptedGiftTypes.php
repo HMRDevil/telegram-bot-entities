@@ -26,7 +26,7 @@ final class AcceptedGiftTypes
          private bool $premiumSubscription,
          private bool $giftsFromChannels
     ) {}
-    
+
     /**
      * @return bool
      */

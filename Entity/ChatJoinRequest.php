@@ -30,7 +30,7 @@ final class ChatJoinRequest
          private ?ChatInviteLink $inviteLink = null,
          private ?string $queryId = null
     ) {}
-    
+
     /**
      * @return Chat
      */

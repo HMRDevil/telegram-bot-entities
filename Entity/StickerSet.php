@@ -26,7 +26,7 @@ final class StickerSet
          private array $stickers,
          private ?PhotoSize $thumbnail = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -27,7 +27,7 @@ final class StoryAreaTypeLocation
          private float $longitude,
          private ?LocationAddress $address = null
     ) {}
-    
+
     /**
      * @return string
      */

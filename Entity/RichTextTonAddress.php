@@ -25,7 +25,7 @@ final class RichTextTonAddress
          private RichText $text,
          private string $address
     ) {}
-    
+
     /**
      * @return string
      */

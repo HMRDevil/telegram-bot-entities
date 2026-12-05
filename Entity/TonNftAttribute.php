@@ -20,7 +20,7 @@ final class TonNftAttribute
          private string $traitType,
          private string $value
     ) {}
-    
+
     /**
      * @return string
      */

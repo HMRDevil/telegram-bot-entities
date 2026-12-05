@@ -20,7 +20,7 @@ final class BotAccessSettings
          private bool $isAccessRestricted,
          private ?array $addedUsers = null
     ) {}
-    
+
     /**
      * @return bool
      */

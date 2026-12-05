@@ -26,7 +26,7 @@ final class PollAnswer
          private ?Chat $voterChat = null,
          private ?User $user = null
     ) {}
-    
+
     /**
      * @return string
      */

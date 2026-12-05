@@ -24,7 +24,7 @@ final class TonWalletCard
          private array $stickers,
          private ?string $backgroundNftAddress = null
     ) {}
-    
+
     /**
      * @return string
      */

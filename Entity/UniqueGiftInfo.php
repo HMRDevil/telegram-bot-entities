@@ -36,7 +36,7 @@ final class UniqueGiftInfo
          private ?int $transferStarCount = null,
          private ?int $nextTransferDate = null
     ) {}
-    
+
     /**
      * @return UniqueGift
      */

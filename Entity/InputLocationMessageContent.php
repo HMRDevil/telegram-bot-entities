@@ -28,7 +28,7 @@ final class InputLocationMessageContent
          private ?int $heading = null,
          private ?int $proximityAlertRadius = null
     ) {}
-    
+
     /**
      * @return float
      */

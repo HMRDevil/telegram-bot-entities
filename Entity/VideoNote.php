@@ -28,7 +28,7 @@ final class VideoNote
          private ?PhotoSize $thumbnail = null,
          private ?int $fileSize = null
     ) {}
-    
+
     /**
      * @return string
      */

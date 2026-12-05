@@ -52,7 +52,7 @@ final class ChatAdministratorRights
          private ?bool $canManageDirectMessages = null,
          private ?bool $canManageTags = null
     ) {}
-    
+
     /**
      * @return bool
      */

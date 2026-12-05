@@ -32,7 +32,7 @@ final class PollOption
          private ?Chat $addedByChat = null,
          private ?int $additionDate = null
     ) {}
-    
+
     /**
      * @return string
      */

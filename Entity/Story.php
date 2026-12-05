@@ -20,7 +20,7 @@ final class Story
          private Chat $chat,
          private int $id
     ) {}
-    
+
     /**
      * @return Chat
      */

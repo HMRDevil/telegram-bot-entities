@@ -24,7 +24,7 @@ final class TonWalletTransfer
          private string $amount,
          private ?string $comment = null
     ) {}
-    
+
     /**
      * @return string
      */

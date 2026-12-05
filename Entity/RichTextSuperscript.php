@@ -23,7 +23,7 @@ final class RichTextSuperscript
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

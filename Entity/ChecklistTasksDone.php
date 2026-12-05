@@ -22,7 +22,7 @@ final class ChecklistTasksDone
          private ?array $markedAsDoneTaskIds = null,
          private ?array $markedAsNotDoneTaskIds = null
     ) {}
-    
+
     /**
      * @return Message|null
      */

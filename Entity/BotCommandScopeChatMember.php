@@ -25,7 +25,7 @@ final class BotCommandScopeChatMember
          private int|string $chatId,
          private int $userId
     ) {}
-    
+
     /**
      * @return string
      */

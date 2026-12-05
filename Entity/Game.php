@@ -28,7 +28,7 @@ final class Game
          private ?array $textEntities = null,
          private ?Animation $animation = null
     ) {}
-    
+
     /**
      * @return string
      */

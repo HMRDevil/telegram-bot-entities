@@ -18,7 +18,7 @@ final class Gifts
     (
          private array $gifts
     ) {}
-    
+
     /**
      * @return Gift[]
      */

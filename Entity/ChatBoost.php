@@ -24,7 +24,7 @@ final class ChatBoost
          private int $expirationDate,
          private ChatBoostSource $source
     ) {}
-    
+
     /**
      * @return string
      */

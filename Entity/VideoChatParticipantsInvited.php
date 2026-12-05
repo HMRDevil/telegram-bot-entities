@@ -18,7 +18,7 @@ final class VideoChatParticipantsInvited
     (
          private array $users
     ) {}
-    
+
     /**
      * @return User[]
      */

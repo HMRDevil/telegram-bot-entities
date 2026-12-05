@@ -18,7 +18,7 @@ final class ChatBoostAdded
     (
          private int $boostCount
     ) {}
-    
+
     /**
      * @return int
      */

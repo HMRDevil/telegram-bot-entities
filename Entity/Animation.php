@@ -34,7 +34,7 @@ final class Animation
          private ?string $mimeType = null,
          private ?int $fileSize = null
     ) {}
-    
+
     /**
      * @return string
      */

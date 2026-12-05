@@ -22,7 +22,7 @@ final class GiftBackground
          private int $edgeColor,
          private int $textColor
     ) {}
-    
+
     /**
      * @return int
      */

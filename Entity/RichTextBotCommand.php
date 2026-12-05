@@ -25,7 +25,7 @@ final class RichTextBotCommand
          private RichText $text,
          private string $botCommand
     ) {}
-    
+
     /**
      * @return string
      */

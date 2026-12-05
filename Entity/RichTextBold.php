@@ -23,7 +23,7 @@ final class RichTextBold
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

@@ -25,7 +25,7 @@ final class ChatMemberBanned
          private User $user,
          private int $untilDate
     ) {}
-    
+
     /**
      * @return string
      */

@@ -34,7 +34,7 @@ final class Giveaway
          private ?int $prizeStarCount = null,
          private ?int $premiumSubscriptionMonthCount = null
     ) {}
-    
+
     /**
      * @return Chat[]
      */

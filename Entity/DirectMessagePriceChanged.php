@@ -20,7 +20,7 @@ final class DirectMessagePriceChanged
          private bool $areDirectMessagesEnabled,
          private ?int $directMessageStarCount = null
     ) {}
-    
+
     /**
      * @return bool
      */

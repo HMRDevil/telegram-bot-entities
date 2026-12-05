@@ -36,7 +36,7 @@ final class GiftInfo
          private ?true $isPrivate = null,
          private ?int $uniqueGiftNumber = null
     ) {}
-    
+
     /**
      * @return Gift
      */

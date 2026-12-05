@@ -23,7 +23,7 @@ final class InputPaidMediaPhoto
     (
          private string $media
     ) {}
-    
+
     /**
      * @return string
      */

@@ -24,7 +24,7 @@ final class InputChecklistTask
          private ?string $parseMode = null,
          private ?array $textEntities = null
     ) {}
-    
+
     /**
      * @return int
      */

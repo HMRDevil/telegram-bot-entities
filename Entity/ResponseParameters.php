@@ -20,7 +20,7 @@ final class ResponseParameters
          private ?int $migrateToChatId = null,
          private ?int $retryAfter = null
     ) {}
-    
+
     /**
      * @return int|null
      */

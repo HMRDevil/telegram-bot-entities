@@ -25,7 +25,7 @@ final class InputRichBlockPhoto
          private InputMediaPhoto $photo,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

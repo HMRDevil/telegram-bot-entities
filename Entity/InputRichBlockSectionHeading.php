@@ -25,7 +25,7 @@ final class InputRichBlockSectionHeading
          private RichText $text,
          private int $size
     ) {}
-    
+
     /**
      * @return string
      */

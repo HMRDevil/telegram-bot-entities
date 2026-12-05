@@ -35,7 +35,7 @@ final class InputMediaLivePhoto
          private ?bool $showCaptionAboveMedia = null,
          private ?bool $hasSpoiler = null
     ) {}
-    
+
     /**
      * @return string
      */

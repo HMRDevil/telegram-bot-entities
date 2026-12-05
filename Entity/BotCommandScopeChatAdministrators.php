@@ -23,7 +23,7 @@ final class BotCommandScopeChatAdministrators
     (
          private int|string $chatId
     ) {}
-    
+
     /**
      * @return string
      */

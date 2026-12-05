@@ -23,7 +23,7 @@ final class TransactionPartnerTelegramApi
     (
          private int $requestCount
     ) {}
-    
+
     /**
      * @return string
      */

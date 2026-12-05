@@ -27,7 +27,7 @@ final class InlineQueryResultGame
          private string $gameShortName,
          private ?InlineKeyboardMarkup $replyMarkup = null
     ) {}
-    
+
     /**
      * @return string
      */

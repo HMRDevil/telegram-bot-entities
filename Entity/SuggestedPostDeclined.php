@@ -20,7 +20,7 @@ final class SuggestedPostDeclined
          private ?Message $suggestedPostMessage = null,
          private ?string $comment = null
     ) {}
-    
+
     /**
      * @return Message|null
      */

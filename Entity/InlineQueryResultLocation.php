@@ -47,7 +47,7 @@ final class InlineQueryResultLocation
          private ?int $thumbnailWidth = null,
          private ?int $thumbnailHeight = null
     ) {}
-    
+
     /**
      * @return string
      */

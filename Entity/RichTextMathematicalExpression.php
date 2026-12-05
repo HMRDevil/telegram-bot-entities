@@ -23,7 +23,7 @@ final class RichTextMathematicalExpression
     (
          private string $expression
     ) {}
-    
+
     /**
      * @return string
      */

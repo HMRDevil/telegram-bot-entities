@@ -31,7 +31,7 @@ final class BackgroundTypePattern
          private ?true $isInverted = null,
          private ?true $isMoving = null
     ) {}
-    
+
     /**
      * @return string
      */

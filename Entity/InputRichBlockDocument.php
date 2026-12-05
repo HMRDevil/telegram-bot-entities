@@ -25,7 +25,7 @@ final class InputRichBlockDocument
          private InputMediaDocument $document,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

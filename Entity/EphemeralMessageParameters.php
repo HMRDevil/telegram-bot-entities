@@ -22,7 +22,7 @@ final class EphemeralMessageParameters
          private ?string $callbackQueryId = null,
          private ?bool $replaceCallbackQueryMessage = null
     ) {}
-    
+
     /**
      * @return int|null
      */

@@ -36,7 +36,7 @@ final class KeyboardButton
          private ?KeyboardButtonPollType $requestPoll = null,
          private ?WebAppInfo $webApp = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -24,7 +24,7 @@ final class MessageReactionCountUpdated
          private int $date,
          private array $reactions
     ) {}
-    
+
     /**
      * @return Chat
      */

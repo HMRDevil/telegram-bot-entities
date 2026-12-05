@@ -30,7 +30,7 @@ final class TonNft
          private ?array $attributes = null,
          private ?UniqueGift $gift = null
     ) {}
-    
+
     /**
      * @return string
      */

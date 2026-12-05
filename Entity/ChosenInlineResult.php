@@ -27,7 +27,7 @@ final class ChosenInlineResult
          private ?Location $location = null,
          private ?string $inlineMessageId = null
     ) {}
-    
+
     /**
      * @return string
      */

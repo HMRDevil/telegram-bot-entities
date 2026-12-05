@@ -61,7 +61,7 @@ final class ChatMemberRestricted
          private int $untilDate,
          private ?string $tag = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -25,7 +25,7 @@ final class RevenueWithdrawalStateSucceeded
          private int $date,
          private string $url
     ) {}
-    
+
     /**
      * @return string
      */

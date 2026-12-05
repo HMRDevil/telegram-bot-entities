@@ -18,7 +18,7 @@ final class MessageAutoDeleteTimerChanged
     (
          private int $messageAutoDeleteTime
     ) {}
-    
+
     /**
      * @return int
      */
