@@ -23,6 +23,7 @@ namespace Phppride\TelegramBot\Entity;
  * - RichTextEmailAddress
  * - RichTextPhoneNumber
  * - RichTextBankCardNumber
+ * - RichTextTonAddress
  * - RichTextMention
  * - RichTextHashtag
  * - RichTextCashtag
