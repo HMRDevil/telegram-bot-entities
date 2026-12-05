@@ -22,7 +22,7 @@ final class Birthdate
          private int $month,
          private ?int $year = null
     ) {}
-    
+
     /**
      * @return int
      */

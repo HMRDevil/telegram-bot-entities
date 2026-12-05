@@ -25,7 +25,7 @@ final class RichBlockDocument
          private Document $document,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

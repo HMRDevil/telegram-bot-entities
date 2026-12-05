@@ -22,7 +22,7 @@ final class SuggestedPostInfo
          private ?SuggestedPostPrice $price = null,
          private ?int $sendDate = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -27,7 +27,7 @@ final class RichBlockAnimation
          private ?true $hasSpoiler = null,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

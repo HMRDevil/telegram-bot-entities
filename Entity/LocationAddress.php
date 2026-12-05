@@ -24,7 +24,7 @@ final class LocationAddress
          private ?string $city = null,
          private ?string $street = null
     ) {}
-    
+
     /**
      * @return string
      */

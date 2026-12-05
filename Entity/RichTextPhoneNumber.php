@@ -25,7 +25,7 @@ final class RichTextPhoneNumber
          private RichText $text,
          private string $phoneNumber
     ) {}
-    
+
     /**
      * @return string
      */

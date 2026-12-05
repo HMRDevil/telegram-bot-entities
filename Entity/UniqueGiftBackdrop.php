@@ -22,7 +22,7 @@ final class UniqueGiftBackdrop
          private UniqueGiftBackdropColors $colors,
          private int $rarityPerMille
     ) {}
-    
+
     /**
      * @return string
      */

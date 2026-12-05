@@ -24,7 +24,7 @@ final class OrderInfo
          private ?string $email = null,
          private ?ShippingAddress $shippingAddress = null
     ) {}
-    
+
     /**
      * @return string|null
      */

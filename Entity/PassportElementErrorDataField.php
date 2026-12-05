@@ -29,7 +29,7 @@ final class PassportElementErrorDataField
          private string $dataHash,
          private string $message
     ) {}
-    
+
     /**
      * @return string
      */

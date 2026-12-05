@@ -22,7 +22,7 @@ final class InaccessibleMessage
          private int $messageId,
          private int $date
     ) {}
-    
+
     /**
      * @return Chat
      */

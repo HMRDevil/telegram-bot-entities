@@ -27,7 +27,7 @@ final class RichBlockPhoto
          private ?true $hasSpoiler = null,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

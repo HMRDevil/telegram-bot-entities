@@ -25,7 +25,7 @@ final class RichTextBankCardNumber
          private RichText $text,
          private string $bankCardNumber
     ) {}
-    
+
     /**
      * @return string
      */

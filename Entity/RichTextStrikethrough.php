@@ -23,7 +23,7 @@ final class RichTextStrikethrough
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

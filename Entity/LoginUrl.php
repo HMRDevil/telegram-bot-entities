@@ -24,7 +24,7 @@ final class LoginUrl
          private ?string $botUsername = null,
          private ?bool $requestWriteAccess = null
     ) {}
-    
+
     /**
      * @return string
      */

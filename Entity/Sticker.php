@@ -46,7 +46,7 @@ final class Sticker
          private ?true $needsRepainting = null,
          private ?int $fileSize = null
     ) {}
-    
+
     /**
      * @return string
      */

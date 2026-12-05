@@ -18,7 +18,7 @@ final class SentWebAppMessage
     (
          private ?string $inlineMessageId = null
     ) {}
-    
+
     /**
      * @return string|null
      */

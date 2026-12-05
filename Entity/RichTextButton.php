@@ -23,7 +23,7 @@ final class RichTextButton
     (
          private RichMessageButton $button
     ) {}
-    
+
     /**
      * @return string
      */

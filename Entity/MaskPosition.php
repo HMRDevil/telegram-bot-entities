@@ -24,7 +24,7 @@ final class MaskPosition
          private float $yShift,
          private float $scale
     ) {}
-    
+
     /**
      * @return string
      */

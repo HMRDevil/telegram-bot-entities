@@ -23,7 +23,7 @@ final class BackgroundFillFreeformGradient
     (
          private array $colors
     ) {}
-    
+
     /**
      * @return string
      */

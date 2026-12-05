@@ -25,7 +25,7 @@ final class RichTextReferenceLink
          private RichText $text,
          private string $referenceName
     ) {}
-    
+
     /**
      * @return string
      */

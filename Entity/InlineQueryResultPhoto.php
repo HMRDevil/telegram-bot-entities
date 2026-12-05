@@ -47,7 +47,7 @@ final class InlineQueryResultPhoto
          private ?InlineKeyboardMarkup $replyMarkup = null,
          private ?InputMessageContent $inputMessageContent = null
     ) {}
-    
+
     /**
      * @return string
      */

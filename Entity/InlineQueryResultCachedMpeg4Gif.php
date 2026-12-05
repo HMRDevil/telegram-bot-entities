@@ -39,7 +39,7 @@ final class InlineQueryResultCachedMpeg4Gif
          private ?InlineKeyboardMarkup $replyMarkup = null,
          private ?InputMessageContent $inputMessageContent = null
     ) {}
-    
+
     /**
      * @return string
      */

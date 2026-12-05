@@ -27,7 +27,7 @@ final class MessageOriginChat
          private Chat $senderChat,
          private ?string $authorSignature = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -25,7 +25,7 @@ final class RichTextCustomEmoji
          private string $customEmojiId,
          private string $alternativeText
     ) {}
-    
+
     /**
      * @return string
      */

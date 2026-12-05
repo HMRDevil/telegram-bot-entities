@@ -23,7 +23,7 @@ final class InputProfilePhotoStatic
     (
          private string $photo
     ) {}
-    
+
     /**
      * @return string
      */

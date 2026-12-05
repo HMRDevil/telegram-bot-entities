@@ -36,7 +36,7 @@ final class SuccessfulPayment
          private ?string $shippingOptionId = null,
          private ?OrderInfo $orderInfo = null
     ) {}
-    
+
     /**
      * @return string
      */

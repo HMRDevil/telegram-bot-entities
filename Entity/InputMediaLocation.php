@@ -27,7 +27,7 @@ final class InputMediaLocation
          private float $longitude,
          private ?float $horizontalAccuracy = null
     ) {}
-    
+
     /**
      * @return string
      */

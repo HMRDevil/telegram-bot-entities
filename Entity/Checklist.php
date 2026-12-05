@@ -26,7 +26,7 @@ final class Checklist
          private ?true $othersCanAddTasks = null,
          private ?true $othersCanMarkTasksAsDone = null
     ) {}
-    
+
     /**
      * @return string
      */

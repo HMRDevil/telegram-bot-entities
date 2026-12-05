@@ -25,7 +25,7 @@ final class InputRichBlockVoiceNote
          private InputMediaVoiceNote $voiceNote,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

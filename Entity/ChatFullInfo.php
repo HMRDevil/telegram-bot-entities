@@ -65,6 +65,8 @@ final class ChatFullInfo
      * @param int|null $paidMessageStarCount Optional. The number of Telegram Stars a general user has to pay to send a message to the chat
      * @param User|null $guardBot Optional. The bot that processes join request queries in the chat. The field is only available to chat administrators.
      * @param Community|null $community Optional. The Community to which the chat belongs
+     * @param TonWalletCard|null $tonWalletCard Optional. For private chats, the TON wallet card of the user, which is shown on their profile page
+     * @param ChatShareTheme|null $shareTheme Optional. For private chats, supergroups and channels, the theme of the screen for sharing a link to the user or the chat; omitted if the default theme is used
     */
     public function __construct
     (
@@ -120,9 +122,11 @@ final class ChatFullInfo
          private ?UniqueGiftColors $uniqueGiftColors = null,
          private ?int $paidMessageStarCount = null,
          private ?User $guardBot = null,
-         private ?Community $community = null
+         private ?Community $community = null,
+         private ?TonWalletCard $tonWalletCard = null,
+         private ?ChatShareTheme $shareTheme = null
     ) {}
-    
+
     /**
      * @return int
      */
@@ -545,5 +549,21 @@ final class ChatFullInfo
     public function getCommunity(): ?Community
     {
         return $this->community;
+    }
+
+    /**
+     * @return TonWalletCard|null
+     */
+    public function getTonWalletCard(): ?TonWalletCard
+    {
+        return $this->tonWalletCard;
+    }
+
+    /**
+     * @return ChatShareTheme|null
+     */
+    public function getShareTheme(): ?ChatShareTheme
+    {
+        return $this->shareTheme;
     }
 }

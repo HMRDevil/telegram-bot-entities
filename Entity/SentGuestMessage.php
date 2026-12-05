@@ -18,7 +18,7 @@ final class SentGuestMessage
     (
          private string $inlineMessageId
     ) {}
-    
+
     /**
      * @return string
      */

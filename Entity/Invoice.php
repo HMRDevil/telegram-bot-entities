@@ -26,7 +26,7 @@ final class Invoice
          private string $currency,
          private int $totalAmount
     ) {}
-    
+
     /**
      * @return string
      */

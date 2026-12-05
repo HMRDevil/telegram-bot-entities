@@ -29,7 +29,7 @@ final class BackgroundTypeWallpaper
          private ?true $isBlurred = null,
          private ?true $isMoving = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -28,7 +28,7 @@ final class StarTransaction
          private ?TransactionPartner $source = null,
          private ?TransactionPartner $receiver = null
     ) {}
-    
+
     /**
      * @return string
      */

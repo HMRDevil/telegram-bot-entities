@@ -20,7 +20,7 @@ final class ChecklistTasksAdded
          private array $tasks,
          private ?Message $checklistMessage = null
     ) {}
-    
+
     /**
      * @return ChecklistTask[]
      */

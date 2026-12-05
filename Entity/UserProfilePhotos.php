@@ -20,7 +20,7 @@ final class UserProfilePhotos
          private int $totalCount,
          private array $photos
     ) {}
-    
+
     /**
      * @return int
      */

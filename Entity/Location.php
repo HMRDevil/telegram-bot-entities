@@ -28,7 +28,7 @@ final class Location
          private ?int $heading = null,
          private ?int $proximityAlertRadius = null
     ) {}
-    
+
     /**
      * @return float
      */

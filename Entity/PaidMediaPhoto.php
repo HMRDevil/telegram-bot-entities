@@ -23,7 +23,7 @@ final class PaidMediaPhoto
     (
          private array $photo
     ) {}
-    
+
     /**
      * @return string
      */

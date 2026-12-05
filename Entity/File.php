@@ -24,7 +24,7 @@ final class File
          private ?int $fileSize = null,
          private ?string $filePath = null
     ) {}
-    
+
     /**
      * @return string
      */

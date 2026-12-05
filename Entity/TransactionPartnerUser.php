@@ -39,7 +39,7 @@ final class TransactionPartnerUser
          private ?Gift $gift = null,
          private ?int $premiumSubscriptionDuration = null
     ) {}
-    
+
     /**
      * @return string
      */

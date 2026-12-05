@@ -18,7 +18,7 @@ final class ManagedBotCreated
     (
          private User $bot
     ) {}
-    
+
     /**
      * @return User
      */

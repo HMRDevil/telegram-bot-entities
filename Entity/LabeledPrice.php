@@ -20,7 +20,7 @@ final class LabeledPrice
          private string $label,
          private int $amount
     ) {}
-    
+
     /**
      * @return string
      */

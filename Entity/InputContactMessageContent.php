@@ -24,7 +24,7 @@ final class InputContactMessageContent
          private ?string $lastName = null,
          private ?string $vcard = null
     ) {}
-    
+
     /**
      * @return string
      */

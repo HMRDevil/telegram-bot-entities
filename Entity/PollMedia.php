@@ -36,7 +36,7 @@ final class PollMedia
          private ?Venue $venue = null,
          private ?Video $video = null
     ) {}
-    
+
     /**
      * @return Animation|null
      */

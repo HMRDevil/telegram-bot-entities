@@ -23,7 +23,7 @@ final class RichTextUnderline
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

@@ -23,7 +23,7 @@ final class BackgroundFillSolid
     (
          private int $color
     ) {}
-    
+
     /**
      * @return string
      */

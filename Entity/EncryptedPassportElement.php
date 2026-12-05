@@ -36,7 +36,7 @@ final class EncryptedPassportElement
          private ?PassportFile $selfie = null,
          private ?array $translation = null
     ) {}
-    
+
     /**
      * @return string
      */

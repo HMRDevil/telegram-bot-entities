@@ -20,7 +20,7 @@ final class StarAmount
          private int $amount,
          private ?int $nanostarAmount = null
     ) {}
-    
+
     /**
      * @return int
      */

@@ -58,7 +58,7 @@ final class Poll
          private ?array $descriptionEntities = null,
          private ?PollMedia $media = null
     ) {}
-    
+
     /**
      * @return string
      */

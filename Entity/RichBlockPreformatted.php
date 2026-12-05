@@ -25,7 +25,7 @@ final class RichBlockPreformatted
          private RichText $text,
          private ?string $language = null
     ) {}
-    
+
     /**
      * @return string
      */

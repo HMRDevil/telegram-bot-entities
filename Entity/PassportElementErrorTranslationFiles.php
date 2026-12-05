@@ -27,7 +27,7 @@ final class PassportElementErrorTranslationFiles
          private array $fileHashes,
          private string $message
     ) {}
-    
+
     /**
      * @return string
      */

@@ -18,7 +18,7 @@ final class StarTransactions
     (
          private array $transactions
     ) {}
-    
+
     /**
      * @return StarTransaction[]
      */

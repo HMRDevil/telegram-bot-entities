@@ -26,7 +26,7 @@ final class SwitchInlineQueryChosenChat
          private ?bool $allowGroupChats = null,
          private ?bool $allowChannelChats = null
     ) {}
-    
+
     /**
      * @return string|null
      */

@@ -26,7 +26,7 @@ final class PhotoSize
          private int $height,
          private ?int $fileSize = null
     ) {}
-    
+
     /**
      * @return string
      */

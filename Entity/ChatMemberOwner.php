@@ -27,7 +27,7 @@ final class ChatMemberOwner
          private bool $isAnonymous,
          private ?string $customTitle = null
     ) {}
-    
+
     /**
      * @return string
      */

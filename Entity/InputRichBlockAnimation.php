@@ -25,7 +25,7 @@ final class InputRichBlockAnimation
          private InputMediaAnimation $animation,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

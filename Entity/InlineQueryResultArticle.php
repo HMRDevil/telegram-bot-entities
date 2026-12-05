@@ -39,7 +39,7 @@ final class InlineQueryResultArticle
          private ?int $thumbnailWidth = null,
          private ?int $thumbnailHeight = null
     ) {}
-    
+
     /**
      * @return string
      */

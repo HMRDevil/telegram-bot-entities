@@ -37,7 +37,7 @@ final class OwnedGiftUnique
          private ?int $transferStarCount = null,
          private ?int $nextTransferDate = null
     ) {}
-    
+
     /**
      * @return string
      */

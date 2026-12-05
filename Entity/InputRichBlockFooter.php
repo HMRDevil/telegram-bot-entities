@@ -23,7 +23,7 @@ final class InputRichBlockFooter
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

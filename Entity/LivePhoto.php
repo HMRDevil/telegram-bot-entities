@@ -32,7 +32,7 @@ final class LivePhoto
          private ?string $mimeType = null,
          private ?int $fileSize = null
     ) {}
-    
+
     /**
      * @return string
      */

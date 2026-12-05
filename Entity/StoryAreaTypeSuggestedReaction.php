@@ -27,7 +27,7 @@ final class StoryAreaTypeSuggestedReaction
          private ?bool $isDark = null,
          private ?bool $isFlipped = null
     ) {}
-    
+
     /**
      * @return string
      */

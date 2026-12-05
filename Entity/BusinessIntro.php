@@ -22,7 +22,7 @@ final class BusinessIntro
          private ?string $message = null,
          private ?Sticker $sticker = null
     ) {}
-    
+
     /**
      * @return string|null
      */

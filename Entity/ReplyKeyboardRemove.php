@@ -20,7 +20,7 @@ final class ReplyKeyboardRemove
          private true $removeKeyboard,
          private ?bool $selective = null
     ) {}
-    
+
     /**
      * @return true
      */

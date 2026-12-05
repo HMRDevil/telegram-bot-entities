@@ -24,7 +24,7 @@ final class ShippingQuery
          private string $invoicePayload,
          private ShippingAddress $shippingAddress
     ) {}
-    
+
     /**
      * @return string
      */

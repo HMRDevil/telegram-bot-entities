@@ -20,7 +20,7 @@ final class BusinessOpeningHours
          private string $timeZoneName,
          private array $openingHours
     ) {}
-    
+
     /**
      * @return string
      */

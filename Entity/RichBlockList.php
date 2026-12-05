@@ -23,7 +23,7 @@ final class RichBlockList
     (
          private array $items
     ) {}
-    
+
     /**
      * @return string
      */

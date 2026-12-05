@@ -27,7 +27,7 @@ final class RichBlockDetails
          private array $blocks,
          private ?true $isOpen = null
     ) {}
-    
+
     /**
      * @return string
      */

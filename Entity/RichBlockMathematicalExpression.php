@@ -23,7 +23,7 @@ final class RichBlockMathematicalExpression
     (
          private string $expression
     ) {}
-    
+
     /**
      * @return string
      */

@@ -20,7 +20,7 @@ final class BusinessLocation
          private string $address,
          private ?Location $location = null
     ) {}
-    
+
     /**
      * @return string
      */

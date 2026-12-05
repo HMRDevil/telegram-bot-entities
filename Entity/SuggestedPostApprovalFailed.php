@@ -20,7 +20,7 @@ final class SuggestedPostApprovalFailed
          private SuggestedPostPrice $price,
          private ?Message $suggestedPostMessage = null
     ) {}
-    
+
     /**
      * @return SuggestedPostPrice
      */

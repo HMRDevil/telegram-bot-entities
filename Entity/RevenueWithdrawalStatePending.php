@@ -15,7 +15,7 @@ final class RevenueWithdrawalStatePending
      * @var string $type Type of the state, always “pending”
      */
     private string $type = 'pending';
-    
+
     /**
      * @return string
      */

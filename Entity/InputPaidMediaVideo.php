@@ -37,7 +37,7 @@ final class InputPaidMediaVideo
          private ?int $duration = null,
          private ?bool $supportsStreaming = null
     ) {}
-    
+
     /**
      * @return string
      */

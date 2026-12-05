@@ -23,7 +23,7 @@ final class InputRichBlockList
     (
          private array $items
     ) {}
-    
+
     /**
      * @return string
      */

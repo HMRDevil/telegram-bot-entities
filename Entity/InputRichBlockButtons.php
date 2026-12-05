@@ -25,7 +25,7 @@ final class InputRichBlockButtons
          private array $buttons,
          private ?string $align = null
     ) {}
-    
+
     /**
      * @return string
      */

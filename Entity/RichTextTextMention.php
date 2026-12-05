@@ -25,7 +25,7 @@ final class RichTextTextMention
          private RichText $text,
          private User $user
     ) {}
-    
+
     /**
      * @return string
      */

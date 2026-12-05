@@ -63,7 +63,7 @@ final class ChatMemberAdministrator
          private ?bool $canManageTags = null,
          private ?string $customTitle = null
     ) {}
-    
+
     /**
      * @return string
      */

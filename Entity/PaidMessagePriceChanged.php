@@ -18,7 +18,7 @@ final class PaidMessagePriceChanged
     (
          private int $paidMessageStarCount
     ) {}
-    
+
     /**
      * @return int
      */

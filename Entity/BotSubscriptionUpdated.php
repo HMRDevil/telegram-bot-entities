@@ -22,7 +22,7 @@ final class BotSubscriptionUpdated
          private string $invoicePayload,
          private string $state
     ) {}
-    
+
     /**
      * @return User
      */

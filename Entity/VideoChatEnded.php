@@ -18,7 +18,7 @@ final class VideoChatEnded
     (
          private int $duration
     ) {}
-    
+
     /**
      * @return int
      */

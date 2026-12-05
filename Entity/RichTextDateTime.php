@@ -27,7 +27,7 @@ final class RichTextDateTime
          private int $unixTime,
          private string $dateTimeFormat
     ) {}
-    
+
     /**
      * @return string
      */

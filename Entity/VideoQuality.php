@@ -28,7 +28,7 @@ final class VideoQuality
          private string $codec,
          private ?int $fileSize = null
     ) {}
-    
+
     /**
      * @return string
      */

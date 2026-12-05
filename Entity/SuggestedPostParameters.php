@@ -20,7 +20,7 @@ final class SuggestedPostParameters
          private ?SuggestedPostPrice $price = null,
          private ?int $sendDate = null
     ) {}
-    
+
     /**
      * @return SuggestedPostPrice|null
      */

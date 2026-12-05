@@ -28,7 +28,7 @@ final class InlineQuery
          private ?string $chatType = null,
          private ?Location $location = null
     ) {}
-    
+
     /**
      * @return string
      */

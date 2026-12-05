@@ -23,7 +23,7 @@ final class InputMediaLink
     (
          private string $url
     ) {}
-    
+
     /**
      * @return string
      */

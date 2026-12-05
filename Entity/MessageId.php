@@ -18,7 +18,7 @@ final class MessageId
     (
          private int $messageId
     ) {}
-    
+
     /**
      * @return int
      */

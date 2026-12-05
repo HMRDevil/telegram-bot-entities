@@ -26,7 +26,7 @@ final class SharedUser
          private ?string $username = null,
          private ?array $photo = null
     ) {}
-    
+
     /**
      * @return int
      */

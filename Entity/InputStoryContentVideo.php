@@ -29,7 +29,7 @@ final class InputStoryContentVideo
          private ?float $coverFrameTimestamp = null,
          private ?bool $isAnimation = null
     ) {}
-    
+
     /**
      * @return string
      */

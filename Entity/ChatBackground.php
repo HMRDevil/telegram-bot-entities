@@ -18,7 +18,7 @@ final class ChatBackground
     (
          private BackgroundType $type
     ) {}
-    
+
     /**
      * @return BackgroundType
      */

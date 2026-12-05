@@ -31,7 +31,7 @@ final class InputMediaVoiceNote
          private ?array $captionEntities = null,
          private ?int $duration = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -52,7 +52,7 @@ final class User
          private ?bool $canManageBots = null,
          private ?bool $supportsJoinRequestQueries = null
     ) {}
-    
+
     /**
      * @return int
      */

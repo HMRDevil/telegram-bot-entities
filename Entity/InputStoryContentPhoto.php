@@ -23,7 +23,7 @@ final class InputStoryContentPhoto
     (
          private string $photo
     ) {}
-    
+
     /**
      * @return string
      */

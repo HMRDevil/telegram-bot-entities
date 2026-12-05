@@ -41,7 +41,7 @@ final class InputMediaAnimation
          private ?int $duration = null,
          private ?bool $hasSpoiler = null
     ) {}
-    
+
     /**
      * @return string
      */

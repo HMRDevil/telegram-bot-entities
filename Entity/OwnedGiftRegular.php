@@ -49,7 +49,7 @@ final class OwnedGiftRegular
          private ?true $isUpgradeSeparate = null,
          private ?int $uniqueGiftNumber = null
     ) {}
-    
+
     /**
      * @return string
      */

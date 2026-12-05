@@ -41,7 +41,7 @@ final class InlineQueryResultContact
          private ?int $thumbnailWidth = null,
          private ?int $thumbnailHeight = null
     ) {}
-    
+
     /**
      * @return string
      */

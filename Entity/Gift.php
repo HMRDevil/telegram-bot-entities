@@ -42,7 +42,7 @@ final class Gift
          private ?int $uniqueGiftVariantCount = null,
          private ?Chat $publisherChat = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -23,7 +23,7 @@ final class ChatMemberLeft
     (
          private User $user
     ) {}
-    
+
     /**
      * @return string
      */

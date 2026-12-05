@@ -28,7 +28,7 @@ final class RichBlockTableCell
          private ?int $colspan = null,
          private ?int $rowspan = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -26,7 +26,7 @@ final class RefundedPayment
          private string $telegramPaymentChargeId,
          private ?string $providerPaymentChargeId = null
     ) {}
-    
+
     /**
      * @return string
      */

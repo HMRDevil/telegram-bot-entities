@@ -28,7 +28,7 @@ final class RichBlockListItem
          private ?int $value = null,
          private ?string $type = null
     ) {}
-    
+
     /**
      * @return string
      */

@@ -18,7 +18,7 @@ final class Link
     (
          private string $url
     ) {}
-    
+
     /**
      * @return string
      */

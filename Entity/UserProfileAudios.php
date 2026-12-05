@@ -20,7 +20,7 @@ final class UserProfileAudios
          private int $totalCount,
          private array $audios
     ) {}
-    
+
     /**
      * @return int
      */

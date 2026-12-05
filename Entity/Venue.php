@@ -30,7 +30,7 @@ final class Venue
          private ?string $googlePlaceId = null,
          private ?string $googlePlaceType = null
     ) {}
-    
+
     /**
      * @return Location
      */

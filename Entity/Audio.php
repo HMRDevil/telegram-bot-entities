@@ -34,7 +34,7 @@ final class Audio
          private ?int $fileSize = null,
          private ?PhotoSize $thumbnail = null
     ) {}
-    
+
     /**
      * @return string
      */

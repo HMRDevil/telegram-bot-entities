@@ -62,9 +62,10 @@ final class Message
      * @param Video|null $video Optional. Message is a video, information about the video
      * @param VideoNote|null $videoNote Optional. Message is a video note, information about the video message
      * @param Voice|null $voice Optional. Message is a voice message, information about the file
-     * @param string|null $caption Optional. Caption for the animation, audio, document, paid media, photo, video or voice
+     * @param Widget|null $widget Optional. Message is an HTML widget, information about the widget
+     * @param string|null $caption Optional. Caption for the animation, audio, document, live photo, paid media, photo, video, voice, or widget
      * @param MessageEntity[]|null $captionEntities Optional. For messages with a caption, special entities like usernames, URLs, bot commands, etc. that appear in the caption
-     * @param true|null $showCaptionAboveMedia Optional. True, if the caption must be shown above the message media
+     * @param true|null $showCaptionAboveMedia Optional. True, if the caption must be shown above the message media or the widget
      * @param true|null $hasMediaSpoiler Optional. True, if the message media is covered by a spoiler animation
      * @param Checklist|null $checklist Optional. Message is a checklist
      * @param Contact|null $contact Optional. Message is a shared contact, information about the contact
@@ -119,6 +120,7 @@ final class Message
      * @param GiveawayCompleted|null $giveawayCompleted Optional. Service message: a giveaway without public winners was completed
      * @param ManagedBotCreated|null $managedBotCreated Optional. Service message: user created a bot that will be managed by the current bot
      * @param PaidMessagePriceChanged|null $paidMessagePriceChanged Optional. Service message: the price for paid messages has changed in the chat
+     * @param PaidMessagesWaived|null $paidMessagesWaived Optional. Service message: the sender of the message used a link of the other user, which allows sending messages to the user without paying Telegram Stars
      * @param PollOptionAdded|null $pollOptionAdded Optional. Service message: answer option was added to a poll
      * @param PollOptionDeleted|null $pollOptionDeleted Optional. Service message: answer option was deleted from a poll
      * @param SuggestedPostApproved|null $suggestedPostApproved Optional. Service message: a suggested post was approved
@@ -126,6 +128,7 @@ final class Message
      * @param SuggestedPostDeclined|null $suggestedPostDeclined Optional. Service message: a suggested post was declined
      * @param SuggestedPostPaid|null $suggestedPostPaid Optional. Service message: payment for a suggested post was received
      * @param SuggestedPostRefunded|null $suggestedPostRefunded Optional. Service message: payment for a suggested post was refunded
+     * @param TonWalletTransfer|null $tonWalletTransfer Optional. Service message: a transfer with a TON wallet
      * @param VideoChatScheduled|null $videoChatScheduled Optional. Service message: video chat scheduled
      * @param VideoChatStarted|null $videoChatStarted Optional. Service message: video chat started
      * @param VideoChatEnded|null $videoChatEnded Optional. Service message: video chat ended
@@ -185,6 +188,7 @@ final class Message
          private ?Video $video = null,
          private ?VideoNote $videoNote = null,
          private ?Voice $voice = null,
+         private ?Widget $widget = null,
          private ?string $caption = null,
          private ?array $captionEntities = null,
          private ?true $showCaptionAboveMedia = null,
@@ -242,6 +246,7 @@ final class Message
          private ?GiveawayCompleted $giveawayCompleted = null,
          private ?ManagedBotCreated $managedBotCreated = null,
          private ?PaidMessagePriceChanged $paidMessagePriceChanged = null,
+         private ?PaidMessagesWaived $paidMessagesWaived = null,
          private ?PollOptionAdded $pollOptionAdded = null,
          private ?PollOptionDeleted $pollOptionDeleted = null,
          private ?SuggestedPostApproved $suggestedPostApproved = null,
@@ -249,6 +254,7 @@ final class Message
          private ?SuggestedPostDeclined $suggestedPostDeclined = null,
          private ?SuggestedPostPaid $suggestedPostPaid = null,
          private ?SuggestedPostRefunded $suggestedPostRefunded = null,
+         private ?TonWalletTransfer $tonWalletTransfer = null,
          private ?VideoChatScheduled $videoChatScheduled = null,
          private ?VideoChatStarted $videoChatStarted = null,
          private ?VideoChatEnded $videoChatEnded = null,
@@ -256,7 +262,7 @@ final class Message
          private ?WebAppData $webAppData = null,
          private ?InlineKeyboardMarkup $replyMarkup = null
     ) {}
-    
+
     /**
      * @return int
      */
@@ -655,6 +661,14 @@ final class Message
     public function getVoice(): ?Voice
     {
         return $this->voice;
+    }
+
+    /**
+     * @return Widget|null
+     */
+    public function getWidget(): ?Widget
+    {
+        return $this->widget;
     }
 
     /**
@@ -1114,6 +1128,14 @@ final class Message
     }
 
     /**
+     * @return PaidMessagesWaived|null
+     */
+    public function getPaidMessagesWaived(): ?PaidMessagesWaived
+    {
+        return $this->paidMessagesWaived;
+    }
+
+    /**
      * @return PollOptionAdded|null
      */
     public function getPollOptionAdded(): ?PollOptionAdded
@@ -1167,6 +1189,14 @@ final class Message
     public function getSuggestedPostRefunded(): ?SuggestedPostRefunded
     {
         return $this->suggestedPostRefunded;
+    }
+
+    /**
+     * @return TonWalletTransfer|null
+     */
+    public function getTonWalletTransfer(): ?TonWalletTransfer
+    {
+        return $this->tonWalletTransfer;
     }
 
     /**

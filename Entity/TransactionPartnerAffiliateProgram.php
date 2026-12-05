@@ -25,7 +25,7 @@ final class TransactionPartnerAffiliateProgram
          private int $commissionPerMille,
          private ?User $sponsorUser = null
     ) {}
-    
+
     /**
      * @return string
      */

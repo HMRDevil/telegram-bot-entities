@@ -30,7 +30,7 @@ final class ReplyKeyboardMarkup
          private ?bool $selective = null,
          private ?bool $forceReply = null
     ) {}
-    
+
     /**
      * @return KeyboardButton[][]
      */

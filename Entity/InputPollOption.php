@@ -24,7 +24,7 @@ final class InputPollOption
          private ?array $textEntities = null,
          private ?InputPollOptionMedia $media = null
     ) {}
-    
+
     /**
      * @return string
      */

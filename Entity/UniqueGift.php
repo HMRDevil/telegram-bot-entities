@@ -40,7 +40,7 @@ final class UniqueGift
          private ?UniqueGiftColors $colors = null,
          private ?Chat $publisherChat = null
     ) {}
-    
+
     /**
      * @return string
      */

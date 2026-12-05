@@ -27,6 +27,8 @@ final class Update
      * @param InlineQuery|null $inlineQuery Optional. New incoming inline query
      * @param ChosenInlineResult|null $chosenInlineResult Optional. The result of an inline query that was chosen by a user and sent to their chat partner. Please see our documentation on the feedback collecting for details on how to enable these updates for your bot.
      * @param CallbackQuery|null $callbackQuery Optional. New incoming callback query
+     * @param WidgetQuery|null $widgetQuery Optional. New incoming query from a widget in a message sent by the bot or via the bot
+     * @param SharedWidgetQuery|null $sharedWidgetQuery Optional. New incoming query from a forwarded message with a shared widget
      * @param ShippingQuery|null $shippingQuery Optional. New incoming shipping query. Only for invoices with flexible price.
      * @param PreCheckoutQuery|null $preCheckoutQuery Optional. New incoming pre-checkout query. Contains full information about checkout.
      * @param PaidMediaPurchased|null $purchasedPaidMedia Optional. A user purchased paid media with a non-empty payload sent by the bot in a non-channel chat
@@ -58,6 +60,8 @@ final class Update
          private ?InlineQuery $inlineQuery = null,
          private ?ChosenInlineResult $chosenInlineResult = null,
          private ?CallbackQuery $callbackQuery = null,
+         private ?WidgetQuery $widgetQuery = null,
+         private ?SharedWidgetQuery $sharedWidgetQuery = null,
          private ?ShippingQuery $shippingQuery = null,
          private ?PreCheckoutQuery $preCheckoutQuery = null,
          private ?PaidMediaPurchased $purchasedPaidMedia = null,
@@ -72,7 +76,7 @@ final class Update
          private ?BotSubscriptionUpdated $subscription = null,
          private ?MessageGenerationStopped $stoppedMessageGeneration = null
     ) {}
-    
+
     /**
      * @return int
      */
@@ -191,6 +195,22 @@ final class Update
     public function getCallbackQuery(): ?CallbackQuery
     {
         return $this->callbackQuery;
+    }
+
+    /**
+     * @return WidgetQuery|null
+     */
+    public function getWidgetQuery(): ?WidgetQuery
+    {
+        return $this->widgetQuery;
+    }
+
+    /**
+     * @return SharedWidgetQuery|null
+     */
+    public function getSharedWidgetQuery(): ?SharedWidgetQuery
+    {
+        return $this->sharedWidgetQuery;
     }
 
     /**

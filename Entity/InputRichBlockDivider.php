@@ -15,7 +15,7 @@ final class InputRichBlockDivider
      * @var string $type Type of the block, always “divider”
      */
     private string $type = 'divider';
-    
+
     /**
      * @return string
      */

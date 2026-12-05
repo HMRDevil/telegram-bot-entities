@@ -20,7 +20,7 @@ final class WebAppData
          private string $data,
          private string $buttonText
     ) {}
-    
+
     /**
      * @return string
      */

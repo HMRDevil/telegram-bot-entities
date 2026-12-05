@@ -20,7 +20,7 @@ final class PaidMediaPurchased
          private User $from,
          private string $paidMediaPayload
     ) {}
-    
+
     /**
      * @return User
      */

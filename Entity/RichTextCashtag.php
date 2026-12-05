@@ -25,7 +25,7 @@ final class RichTextCashtag
          private RichText $text,
          private string $cashtag
     ) {}
-    
+
     /**
      * @return string
      */

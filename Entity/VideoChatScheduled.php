@@ -18,7 +18,7 @@ final class VideoChatScheduled
     (
          private int $startDate
     ) {}
-    
+
     /**
      * @return int
      */

@@ -26,7 +26,7 @@ final class ForumTopic
          private ?string $iconCustomEmojiId = null,
          private ?true $isNameImplicit = null
     ) {}
-    
+
     /**
      * @return int
      */

@@ -30,7 +30,7 @@ final class MessageReactionUpdated
          private ?User $user = null,
          private ?Chat $actorChat = null
     ) {}
-    
+
     /**
      * @return Chat
      */

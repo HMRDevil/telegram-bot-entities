@@ -24,7 +24,7 @@ final class GiveawayCompleted
          private ?Message $giveawayMessage = null,
          private ?true $isStarGiveaway = null
     ) {}
-    
+
     /**
      * @return int
      */

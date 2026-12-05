@@ -30,7 +30,7 @@ final class CallbackQuery
          private ?string $data = null,
          private ?string $gameShortName = null
     ) {}
-    
+
     /**
      * @return string
      */

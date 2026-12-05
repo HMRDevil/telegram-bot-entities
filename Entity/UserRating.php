@@ -24,7 +24,7 @@ final class UserRating
          private int $currentLevelRating,
          private ?int $nextLevelRating = null
     ) {}
-    
+
     /**
      * @return int
      */

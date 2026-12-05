@@ -22,7 +22,7 @@ final class BotCommand
          private string $description,
          private ?bool $isEphemeral = null
     ) {}
-    
+
     /**
      * @return string
      */

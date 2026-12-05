@@ -38,7 +38,7 @@ final class ChatInviteLink
          private ?int $subscriptionPeriod = null,
          private ?int $subscriptionPrice = null
     ) {}
-    
+
     /**
      * @return string
      */

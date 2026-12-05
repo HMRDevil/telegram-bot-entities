@@ -44,7 +44,7 @@ final class BusinessBotRights
          private ?true $canTransferStars = null,
          private ?true $canManageStories = null
     ) {}
-    
+
     /**
      * @return true|null
      */

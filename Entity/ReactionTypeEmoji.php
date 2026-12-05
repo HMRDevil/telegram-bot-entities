@@ -23,7 +23,7 @@ final class ReactionTypeEmoji
     (
          private string $emoji
     ) {}
-    
+
     /**
      * @return string
      */

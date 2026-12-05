@@ -22,7 +22,7 @@ final class ForceReply
          private ?string $inputFieldPlaceholder = null,
          private ?bool $selective = null
     ) {}
-    
+
     /**
      * @return true
      */

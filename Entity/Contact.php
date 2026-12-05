@@ -26,7 +26,7 @@ final class Contact
          private ?int $userId = null,
          private ?string $vcard = null
     ) {}
-    
+
     /**
      * @return string
      */

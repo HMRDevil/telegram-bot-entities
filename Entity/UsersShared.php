@@ -20,7 +20,7 @@ final class UsersShared
          private int $requestId,
          private array $users
     ) {}
-    
+
     /**
      * @return int
      */

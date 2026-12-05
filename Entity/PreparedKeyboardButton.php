@@ -18,7 +18,7 @@ final class PreparedKeyboardButton
     (
          private string $id
     ) {}
-    
+
     /**
      * @return string
      */

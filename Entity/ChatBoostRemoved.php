@@ -24,7 +24,7 @@ final class ChatBoostRemoved
          private int $removeDate,
          private ChatBoostSource $source
     ) {}
-    
+
     /**
      * @return Chat
      */

@@ -56,7 +56,7 @@ final class InputInvoiceMessageContent
          private ?bool $sendEmailToProvider = null,
          private ?bool $isFlexible = null
     ) {}
-    
+
     /**
      * @return string
      */

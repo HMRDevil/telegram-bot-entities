@@ -20,7 +20,7 @@ final class InputRichMessageMedia
          private string $id,
          private InputMediaAnimation|InputMediaAudio|InputMediaDocument|InputMediaPhoto|InputMediaVideo|InputMediaVoiceNote $media
     ) {}
-    
+
     /**
      * @return string
      */

@@ -20,7 +20,7 @@ final class PassportData
          private array $data,
          private EncryptedCredentials $credentials
     ) {}
-    
+
     /**
      * @return EncryptedPassportElement[]
      */

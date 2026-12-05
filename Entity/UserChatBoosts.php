@@ -18,7 +18,7 @@ final class UserChatBoosts
     (
          private array $boosts
     ) {}
-    
+
     /**
      * @return ChatBoost[]
      */

@@ -23,7 +23,7 @@ final class RichBlockAnchor
     (
          private string $name
     ) {}
-    
+
     /**
      * @return string
      */

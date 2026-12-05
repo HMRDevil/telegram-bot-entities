@@ -26,7 +26,7 @@ final class AffiliateInfo
          private ?Chat $affiliateChat = null,
          private ?int $nanostarAmount = null
     ) {}
-    
+
     /**
      * @return int
      */

@@ -23,7 +23,7 @@ final class ChatBoostSourcePremium
     (
          private User $user
     ) {}
-    
+
     /**
      * @return string
      */

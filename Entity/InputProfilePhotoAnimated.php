@@ -25,7 +25,7 @@ final class InputProfilePhotoAnimated
          private string $animation,
          private ?float $mainFrameTimestamp = null
     ) {}
-    
+
     /**
      * @return string
      */

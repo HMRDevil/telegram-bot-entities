@@ -23,7 +23,7 @@ final class RichTextSpoiler
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

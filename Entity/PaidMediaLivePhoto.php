@@ -23,7 +23,7 @@ final class PaidMediaLivePhoto
     (
          private LivePhoto $livePhoto
     ) {}
-    
+
     /**
      * @return string
      */

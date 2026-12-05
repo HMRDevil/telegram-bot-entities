@@ -25,7 +25,7 @@ final class RichBlockSlideshow
          private array $blocks,
          private ?RichBlockCaption $caption = null
     ) {}
-    
+
     /**
      * @return string
      */

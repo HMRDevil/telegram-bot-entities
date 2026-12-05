@@ -26,7 +26,7 @@ final class InputRichBlockListItem
          private ?int $value = null,
          private ?string $type = null
     ) {}
-    
+
     /**
      * @return InputRichBlock[]
      */

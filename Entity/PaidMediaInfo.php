@@ -20,7 +20,7 @@ final class PaidMediaInfo
          private int $starCount,
          private array $paidMedia
     ) {}
-    
+
     /**
      * @return int
      */

@@ -41,7 +41,7 @@ final class InlineQueryResultCachedVideo
          private ?InlineKeyboardMarkup $replyMarkup = null,
          private ?InputMessageContent $inputMessageContent = null
     ) {}
-    
+
     /**
      * @return string
      */

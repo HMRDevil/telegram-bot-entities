@@ -25,7 +25,7 @@ final class BackgroundTypeFill
          private BackgroundFill $fill,
          private int $darkThemeDimming
     ) {}
-    
+
     /**
      * @return string
      */

@@ -18,7 +18,7 @@ final class KeyboardButtonPollType
     (
          private ?string $type = null
     ) {}
-    
+
     /**
      * @return string|null
      */

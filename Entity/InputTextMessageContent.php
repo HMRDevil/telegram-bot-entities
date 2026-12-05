@@ -24,7 +24,7 @@ final class InputTextMessageContent
          private ?array $entities = null,
          private ?LinkPreviewOptions $linkPreviewOptions = null
     ) {}
-    
+
     /**
      * @return string
      */

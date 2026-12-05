@@ -23,7 +23,7 @@ final class RichTextCode
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

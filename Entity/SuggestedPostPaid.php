@@ -24,7 +24,7 @@ final class SuggestedPostPaid
          private ?int $amount = null,
          private ?StarAmount $starAmount = null
     ) {}
-    
+
     /**
      * @return string
      */

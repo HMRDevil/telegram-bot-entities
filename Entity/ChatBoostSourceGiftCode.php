@@ -23,7 +23,7 @@ final class ChatBoostSourceGiftCode
     (
          private User $user
     ) {}
-    
+
     /**
      * @return string
      */

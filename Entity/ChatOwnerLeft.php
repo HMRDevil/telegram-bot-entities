@@ -18,7 +18,7 @@ final class ChatOwnerLeft
     (
          private ?User $newOwner = null
     ) {}
-    
+
     /**
      * @return User|null
      */

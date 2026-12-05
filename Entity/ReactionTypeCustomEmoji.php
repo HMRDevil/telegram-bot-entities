@@ -23,7 +23,7 @@ final class ReactionTypeCustomEmoji
     (
          private string $customEmojiId
     ) {}
-    
+
     /**
      * @return string
      */

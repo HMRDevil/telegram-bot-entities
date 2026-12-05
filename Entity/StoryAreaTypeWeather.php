@@ -27,7 +27,7 @@ final class StoryAreaTypeWeather
          private string $emoji,
          private int $backgroundColor
     ) {}
-    
+
     /**
      * @return string
      */

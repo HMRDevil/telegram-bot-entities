@@ -20,7 +20,7 @@ final class Community
          private int $id,
          private string $name
     ) {}
-    
+
     /**
      * @return int
      */

@@ -15,7 +15,7 @@ final class ReactionTypePaid
      * @var string $type Type of the reaction, always “paid”
      */
     private string $type = 'paid';
-    
+
     /**
      * @return string
      */

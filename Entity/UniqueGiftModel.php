@@ -24,7 +24,7 @@ final class UniqueGiftModel
          private int $rarityPerMille,
          private ?string $rarity = null
     ) {}
-    
+
     /**
      * @return string
      */

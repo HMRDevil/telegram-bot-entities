@@ -23,7 +23,7 @@ final class RichBlockParagraph
     (
          private RichText $text
     ) {}
-    
+
     /**
      * @return string
      */

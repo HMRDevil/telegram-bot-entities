@@ -23,7 +23,7 @@ final class StoryAreaTypeLink
     (
          private string $url
     ) {}
-    
+
     /**
      * @return string
      */

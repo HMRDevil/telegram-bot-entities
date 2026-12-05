@@ -23,7 +23,7 @@ final class InputRichBlockAnchor
     (
          private string $name
     ) {}
-    
+
     /**
      * @return string
      */
