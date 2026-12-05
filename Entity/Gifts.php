@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Phppride\TelegramBot\Entity;
 
 /**
- * This object represent a list of gifts.
+ * This object represents a list of gifts.
  *
  * @see https://core.telegram.org/bots/api#gifts
  */

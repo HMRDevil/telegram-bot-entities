@@ -31,7 +31,7 @@ final class InlineQueryResultVideo
      * @param int|null $videoDuration Optional. Video duration in seconds
      * @param string|null $description Optional. Short description of the result
      * @param InlineKeyboardMarkup|null $replyMarkup Optional. Inline keyboard attached to the message
-     * @param InputMessageContent|null $inputMessageContent Optional. Content of the message to be sent instead of the video. This field is required if InlineQueryResultVideo is used to send an HTML-page as a result (e.g., a YouTube video).
+     * @param InputMessageContent|null $inputMessageContent Optional. Content of the message to be sent instead of the video. This field is required if InlineQueryResultVideo is used to send an HTML page as a result (e.g., a YouTube video).
     */
     public function __construct
     (

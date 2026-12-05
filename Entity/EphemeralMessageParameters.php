@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Phppride\TelegramBot\Entity;
 
 /**
- * 
+ * Describes the parameters of an ephemeral message to be sent.
  *
  * @see https://core.telegram.org/bots/api#ephemeralmessageparameters
  */

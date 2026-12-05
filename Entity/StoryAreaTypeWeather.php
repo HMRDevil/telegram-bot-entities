@@ -17,7 +17,7 @@ final class StoryAreaTypeWeather
     private string $type = 'weather';
 
     /**
-     * @param float $temperature Temperature, in degree Celsius
+     * @param float $temperature Temperature, in degrees Celsius
      * @param string $emoji Emoji representing the weather
      * @param int $backgroundColor A color of the area background in the ARGB format
     */

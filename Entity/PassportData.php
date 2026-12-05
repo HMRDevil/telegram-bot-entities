@@ -12,7 +12,7 @@ namespace Phppride\TelegramBot\Entity;
 final class PassportData
 {
     /**
-     * @param EncryptedPassportElement[] $data Array with information about documents and other Telegram Passport elements that was shared with the bot
+     * @param EncryptedPassportElement[] $data Array with information shared with the bot about documents and other Telegram Passport elements
      * @param EncryptedCredentials $credentials Encrypted credentials required to decrypt the data
     */
     public function __construct

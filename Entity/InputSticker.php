@@ -16,7 +16,7 @@ final class InputSticker
      * @param string $format Format of the added sticker, must be one of “static” for a .WEBP or .PNG image, “animated” for a .TGS animation, “video” for a .WEBM video
      * @param String[] $emojiList List of 1-20 emoji associated with the sticker
      * @param MaskPosition|null $maskPosition Optional. Position where the mask should be placed on faces. For “mask” stickers only.
-     * @param String[]|null $keywords Optional. List of 0-20 search keywords for the sticker with total length of up to 64 characters. For “regular” and “custom_emoji” stickers only.
+     * @param String[]|null $keywords Optional. List of 0-20 search keywords for the sticker with a total length of up to 64 characters. For “regular” and “custom_emoji” stickers only.
     */
     public function __construct
     (
