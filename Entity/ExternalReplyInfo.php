@@ -27,6 +27,7 @@ final class ExternalReplyInfo
      * @param Video|null $video Optional. Message is a video, information about the video
      * @param VideoNote|null $videoNote Optional. Message is a video note, information about the video message
      * @param Voice|null $voice Optional. Message is a voice message, information about the file
+     * @param Widget|null $widget Optional. Message is an HTML widget, information about the widget
      * @param true|null $hasMediaSpoiler Optional. True, if the message media is covered by a spoiler animation
      * @param Checklist|null $checklist Optional. Message is a checklist
      * @param Contact|null $contact Optional. Message is a shared contact, information about the contact
@@ -56,6 +57,7 @@ final class ExternalReplyInfo
          private ?Video $video = null,
          private ?VideoNote $videoNote = null,
          private ?Voice $voice = null,
+         private ?Widget $widget = null,
          private ?true $hasMediaSpoiler = null,
          private ?Checklist $checklist = null,
          private ?Contact $contact = null,
@@ -187,6 +189,14 @@ final class ExternalReplyInfo
     public function getVoice(): ?Voice
     {
         return $this->voice;
+    }
+
+    /**
+     * @return Widget|null
+     */
+    public function getWidget(): ?Widget
+    {
+        return $this->widget;
     }
 
     /**
