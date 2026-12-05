@@ -5,19 +5,19 @@ declare(strict_types=1);
 namespace Phppride\TelegramBot\Entity;
 
 /**
- * Describes the position of a clickable area within a story.
+ * Describes the position of a rectangle area on a story media or a TON wallet card.
  *
- * @see https://core.telegram.org/bots/api#storyareaposition
+ * @see https://core.telegram.org/bots/api#areaposition
  */
-final class StoryAreaPosition
+final class AreaPosition
 {
     /**
-     * @param float $xPercentage The abscissa of the area's center, as a percentage of the media width
-     * @param float $yPercentage The ordinate of the area's center, as a percentage of the media height
-     * @param float $widthPercentage The width of the area's rectangle, as a percentage of the media width
-     * @param float $heightPercentage The height of the area's rectangle, as a percentage of the media height
+     * @param float $xPercentage The abscissa of the area's center, as a percentage of the media or the card width
+     * @param float $yPercentage The ordinate of the area's center, as a percentage of the media or the card height
+     * @param float $widthPercentage The width of the area's rectangle, as a percentage of the media or the card width
+     * @param float $heightPercentage The height of the area's rectangle, as a percentage of the media or the card height
      * @param float $rotationAngle The clockwise rotation angle of the rectangle, in degrees; 0-360
-     * @param float $cornerRadiusPercentage The radius of the rectangle corner rounding, as a percentage of the media width
+     * @param float $cornerRadiusPercentage The radius of the rectangle corner rounding, as a percentage of the media or the card width
     */
     public function __construct
     (

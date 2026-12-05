@@ -12,19 +12,19 @@ namespace Phppride\TelegramBot\Entity;
 final class StoryArea
 {
     /**
-     * @param StoryAreaPosition $position Position of the area
+     * @param AreaPosition $position Position of the area
      * @param StoryAreaType $type Type of the area
     */
     public function __construct
     (
-         private StoryAreaPosition $position,
+         private AreaPosition $position,
          private StoryAreaType $type
     ) {}
     
     /**
-     * @return StoryAreaPosition
+     * @return AreaPosition
      */
-    public function getPosition(): StoryAreaPosition
+    public function getPosition(): AreaPosition
     {
         return $this->position;
     }
