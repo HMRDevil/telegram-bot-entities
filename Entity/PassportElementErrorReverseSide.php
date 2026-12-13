@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Phppride\TelegramBot\Entity;
 
 /**
- * Represents an issue with the reverse side of a document. The error is considered resolved when the file with reverse side of the document changes.
+ * Represents an issue with the reverse side of a document. The error is considered resolved when the file with the reverse side of the document changes.
  *
  * @see https://core.telegram.org/bots/api#passportelementerrorreverseside
  */

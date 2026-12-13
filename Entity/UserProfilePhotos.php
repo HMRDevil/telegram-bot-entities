@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Phppride\TelegramBot\Entity;
 
 /**
- * This object represent a user's profile pictures.
+ * This object represents a user's profile pictures.
  *
  * @see https://core.telegram.org/bots/api#userprofilephotos
  */

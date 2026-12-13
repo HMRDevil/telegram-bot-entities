@@ -12,7 +12,7 @@ namespace Phppride\TelegramBot\Entity;
 final class ChatFullInfo
 {
     /**
-     * @param int $id Unique identifier for this chat. This number may have more than 32 significant bits and some programming languages may have difficulty/silent defects in interpreting it. But it has at most 52 significant bits, so a signed 64-bit integer or double-precision float type are safe for storing this identifier.
+     * @param int $id Unique identifier for this chat. This number may have more than 32 significant bits and some programming languages may have difficulty/silent defects in interpreting it. But it has at most 52 significant bits, so a signed 64-bit integer or double-precision float type is safe for storing this identifier.
      * @param string $type Type of the chat, can be either “private”, “group”, “supergroup” or “channel”
      * @param int $accentColorId Identifier of the accent color for the chat name and backgrounds of the chat photo, reply header, and link preview. See accent colors for more details.
      * @param int $maxReactionCount The maximum number of reactions that can be set on a message in the chat
@@ -38,7 +38,7 @@ final class ChatFullInfo
      * @param string|null $emojiStatusCustomEmojiId Optional. Custom emoji identifier of the emoji status of the chat or the other party in a private chat
      * @param int|null $emojiStatusExpirationDate Optional. Expiration date of the emoji status of the chat or the other party in a private chat, in Unix time, if any
      * @param string|null $bio Optional. Bio of the other party in a private chat
-     * @param true|null $hasPrivateForwards Optional. True, if privacy settings of the other party in the private chat allows to use tg://user?id=<user_id> links only in chats with the user
+     * @param true|null $hasPrivateForwards Optional. True, if the privacy settings of the other party in the private chat allow using tg://user?id=<user_id> links only in chats with the user
      * @param true|null $hasRestrictedVoiceAndVideoMessages Optional. True, if the privacy settings of the other party restrict sending voice and video note messages in the private chat
      * @param true|null $joinToSendMessages Optional. True, if users need to join the supergroup before they can send messages
      * @param true|null $joinByRequest Optional. True, if all users directly joining the supergroup without using an invite link need to be approved by supergroup administrators
@@ -57,7 +57,7 @@ final class ChatFullInfo
      * @param string|null $stickerSetName Optional. For supergroups, name of the group sticker set
      * @param true|null $canSetStickerSet Optional. True, if the bot can change the group sticker set
      * @param string|null $customEmojiStickerSetName Optional. For supergroups, the name of the group's custom emoji sticker set. Custom emoji from this set can be used by all users and bots in the group.
-     * @param int|null $linkedChatId Optional. Unique identifier for the linked chat, i.e. the discussion group identifier for a channel and vice versa; for supergroups and channel chats. This identifier may be greater than 32 bits and some programming languages may have difficulty/silent defects in interpreting it. But it is smaller than 52 bits, so a signed 64 bit integer or double-precision float type are safe for storing this identifier.
+     * @param int|null $linkedChatId Optional. Unique identifier for the linked chat, i.e. the discussion group identifier for a channel and vice versa; for supergroups and channel chats. This identifier may be greater than 32 bits and some programming languages may have difficulty/silent defects in interpreting it. But it is smaller than 52 bits, so a signed 64-bit integer or double-precision float type is safe for storing this identifier.
      * @param ChatLocation|null $location Optional. For supergroups, the location to which the supergroup is connected
      * @param UserRating|null $rating Optional. For private chats, the rating of the user if any
      * @param Audio|null $firstProfileAudio Optional. For private chats, the first audio added to the profile of the user

@@ -13,7 +13,7 @@ final class ManagedBotUpdated
 {
     /**
      * @param User $user User that created the bot
-     * @param User $bot Information about the bot. Token of the bot can be fetched using the method getManagedBotToken.
+     * @param User $bot Information about the bot. The token of the bot can be fetched using the method getManagedBotToken.
     */
     public function __construct
     (

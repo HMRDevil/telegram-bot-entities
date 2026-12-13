@@ -23,7 +23,7 @@ final class GiveawayWinners
      * @param int|null $unclaimedPrizeCount Optional. Number of undistributed prizes
      * @param true|null $onlyNewMembers Optional. True, if only users who had joined the chats after the giveaway started were eligible to win
      * @param true|null $wasRefunded Optional. True, if the giveaway was canceled because the payment for it was refunded
-     * @param string|null $prizeDescription Optional. Description of additional giveaway prize
+     * @param string|null $prizeDescription Optional. Description of an additional giveaway prize
     */
     public function __construct
     (

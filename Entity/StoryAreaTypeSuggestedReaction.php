@@ -19,7 +19,7 @@ final class StoryAreaTypeSuggestedReaction
     /**
      * @param ReactionType $reactionType Type of the reaction
      * @param bool|null $isDark Optional. Pass True if the reaction area has a dark background
-     * @param bool|null $isFlipped Optional. Pass True if reaction area corner is flipped
+     * @param bool|null $isFlipped Optional. Pass True if the reaction area corner is flipped
     */
     public function __construct
     (
