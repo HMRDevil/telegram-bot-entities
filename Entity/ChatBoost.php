@@ -17,12 +17,11 @@ final class ChatBoost
      * @param int $expirationDate Point in time (Unix timestamp) when the boost will automatically expire, unless the booster's Telegram Premium subscription is prolonged
      * @param ChatBoostSource $source Source of the added boost
     */
-    public function __construct
-    (
-         private string $boostId,
-         private int $addDate,
-         private int $expirationDate,
-         private ChatBoostSource $source
+    public function __construct(
+        private string $boostId,
+        private int $addDate,
+        private int $expirationDate,
+        private ChatBoostSource $source,
     ) {}
 
     /**

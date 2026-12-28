@@ -15,10 +15,9 @@ final class UserProfilePhotos
      * @param int $totalCount Total number of profile pictures the target user has
      * @param PhotoSize[][] $photos Requested profile pictures (in up to 4 sizes each)
     */
-    public function __construct
-    (
-         private int $totalCount,
-         private array $photos
+    public function __construct(
+        private int $totalCount,
+        private array $photos,
     ) {}
 
     /**

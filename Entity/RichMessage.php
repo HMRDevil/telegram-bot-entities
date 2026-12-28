@@ -15,10 +15,9 @@ final class RichMessage
      * @param RichBlock[] $blocks Content of the message
      * @param bool|null $isRtl Optional. True, if the rich message must be shown right-to-left
     */
-    public function __construct
-    (
-         private array $blocks,
-         private ?bool $isRtl = null
+    public function __construct(
+        private array $blocks,
+        private ?bool $isRtl = null,
     ) {}
 
     /**

@@ -15,7 +15,7 @@ namespace Phppride\TelegramBot\Entity;
  * - PassportElementErrorTranslationFile
  * - PassportElementErrorTranslationFiles
  * - PassportElementErrorUnspecified
- * 
+ *
  * @see https://core.telegram.org/bots/api#passportelementerror
  */
 interface PassportElementError {}

@@ -38,28 +38,27 @@ final class ChatMemberRestricted
      * @param int $untilDate Date when restrictions will be lifted for this user; Unix time. If 0, then the user is restricted forever.
      * @param string|null $tag Optional. Tag of the member
     */
-    public function __construct
-    (
-         private User $user,
-         private bool $isMember,
-         private bool $canSendMessages,
-         private bool $canSendAudios,
-         private bool $canSendDocuments,
-         private bool $canSendPhotos,
-         private bool $canSendVideos,
-         private bool $canSendVideoNotes,
-         private bool $canSendVoiceNotes,
-         private bool $canSendPolls,
-         private bool $canSendOtherMessages,
-         private bool $canAddWebPagePreviews,
-         private bool $canReactToMessages,
-         private bool $canEditTag,
-         private bool $canChangeInfo,
-         private bool $canInviteUsers,
-         private bool $canPinMessages,
-         private bool $canManageTopics,
-         private int $untilDate,
-         private ?string $tag = null
+    public function __construct(
+        private User $user,
+        private bool $isMember,
+        private bool $canSendMessages,
+        private bool $canSendAudios,
+        private bool $canSendDocuments,
+        private bool $canSendPhotos,
+        private bool $canSendVideos,
+        private bool $canSendVideoNotes,
+        private bool $canSendVoiceNotes,
+        private bool $canSendPolls,
+        private bool $canSendOtherMessages,
+        private bool $canAddWebPagePreviews,
+        private bool $canReactToMessages,
+        private bool $canEditTag,
+        private bool $canChangeInfo,
+        private bool $canInviteUsers,
+        private bool $canPinMessages,
+        private bool $canManageTopics,
+        private int $untilDate,
+        private ?string $tag = null,
     ) {}
 
     /**

@@ -14,9 +14,8 @@ final class PreparedKeyboardButton
     /**
      * @param string $id Unique identifier of the keyboard button
     */
-    public function __construct
-    (
-         private string $id
+    public function __construct(
+        private string $id,
     ) {}
 
     /**

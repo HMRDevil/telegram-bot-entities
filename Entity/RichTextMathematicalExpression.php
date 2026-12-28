@@ -19,9 +19,8 @@ final class RichTextMathematicalExpression
     /**
      * @param string $expression The expression in LaTeX format
     */
-    public function __construct
-    (
-         private string $expression
+    public function __construct(
+        private string $expression,
     ) {}
 
     /**

@@ -9,7 +9,7 @@ namespace Phppride\TelegramBot\Entity;
  * - InputPaidMediaLivePhoto
  * - InputPaidMediaPhoto
  * - InputPaidMediaVideo
- * 
+ *
  * @see https://core.telegram.org/bots/api#inputpaidmedia
  */
 interface InputPaidMedia {}

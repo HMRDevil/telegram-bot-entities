@@ -19,9 +19,8 @@ final class TransactionPartnerFragment
     /**
      * @param RevenueWithdrawalState|null $withdrawalState Optional. State of the transaction if the transaction is outgoing
     */
-    public function __construct
-    (
-         private ?RevenueWithdrawalState $withdrawalState = null
+    public function __construct(
+        private ?RevenueWithdrawalState $withdrawalState = null,
     ) {}
 
     /**

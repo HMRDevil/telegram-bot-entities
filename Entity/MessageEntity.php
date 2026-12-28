@@ -22,17 +22,16 @@ final class MessageEntity
      * @param int|null $unixTime Optional. For “date_time” only, the Unix time associated with the entity
      * @param string|null $dateTimeFormat Optional. For “date_time” only, the string that defines the formatting of the date and time. See date-time entity formatting for more details.
     */
-    public function __construct
-    (
-         private string $type,
-         private int $offset,
-         private int $length,
-         private ?string $url = null,
-         private ?User $user = null,
-         private ?string $language = null,
-         private ?string $customEmojiId = null,
-         private ?int $unixTime = null,
-         private ?string $dateTimeFormat = null
+    public function __construct(
+        private string $type,
+        private int $offset,
+        private int $length,
+        private ?string $url = null,
+        private ?User $user = null,
+        private ?string $language = null,
+        private ?string $customEmojiId = null,
+        private ?int $unixTime = null,
+        private ?string $dateTimeFormat = null,
     ) {}
 
     /**

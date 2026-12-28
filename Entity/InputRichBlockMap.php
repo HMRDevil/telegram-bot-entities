@@ -23,13 +23,12 @@ final class InputRichBlockMap
      * @param int|null $height Optional. Map height; 0-10000
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private Location $location,
-         private ?int $zoom = null,
-         private ?int $width = null,
-         private ?int $height = null,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private Location $location,
+        private ?int $zoom = null,
+        private ?int $width = null,
+        private ?int $height = null,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

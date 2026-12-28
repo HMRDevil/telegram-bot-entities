@@ -21,11 +21,10 @@ final class ChatMemberOwner
      * @param bool $isAnonymous True, if the user's presence in the chat is hidden
      * @param string|null $customTitle Optional. Custom title for this user
     */
-    public function __construct
-    (
-         private User $user,
-         private bool $isAnonymous,
-         private ?string $customTitle = null
+    public function __construct(
+        private User $user,
+        private bool $isAnonymous,
+        private ?string $customTitle = null,
     ) {}
 
     /**

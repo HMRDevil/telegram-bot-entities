@@ -31,21 +31,20 @@ final class InlineQueryResultLocation
      * @param int|null $thumbnailWidth Optional. Thumbnail width
      * @param int|null $thumbnailHeight Optional. Thumbnail height
     */
-    public function __construct
-    (
-         private string $id,
-         private float $latitude,
-         private float $longitude,
-         private string $title,
-         private ?float $horizontalAccuracy = null,
-         private ?int $livePeriod = null,
-         private ?int $heading = null,
-         private ?int $proximityAlertRadius = null,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null,
-         private ?string $thumbnailUrl = null,
-         private ?int $thumbnailWidth = null,
-         private ?int $thumbnailHeight = null
+    public function __construct(
+        private string $id,
+        private float $latitude,
+        private float $longitude,
+        private string $title,
+        private ?float $horizontalAccuracy = null,
+        private ?int $livePeriod = null,
+        private ?int $heading = null,
+        private ?int $proximityAlertRadius = null,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
+        private ?string $thumbnailUrl = null,
+        private ?int $thumbnailWidth = null,
+        private ?int $thumbnailHeight = null,
     ) {}
 
     /**

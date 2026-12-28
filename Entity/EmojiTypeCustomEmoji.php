@@ -19,9 +19,8 @@ final class EmojiTypeCustomEmoji
     /**
      * @param string $customEmojiId Identifier of the custom emoji. Use getCustomEmojiStickers to get full information about the sticker.
     */
-    public function __construct
-    (
-         private string $customEmojiId
+    public function __construct(
+        private string $customEmojiId,
     ) {}
 
     /**

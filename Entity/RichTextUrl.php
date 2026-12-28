@@ -20,10 +20,9 @@ final class RichTextUrl
      * @param RichText $text The text
      * @param string $url URL of the link
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $url
+    public function __construct(
+        private RichText $text,
+        private string $url,
     ) {}
 
     /**

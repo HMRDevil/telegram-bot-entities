@@ -17,12 +17,11 @@ final class GiveawayCompleted
      * @param Message|null $giveawayMessage Optional. Message with the giveaway that was completed, if it wasn't deleted
      * @param true|null $isStarGiveaway Optional. True, if the giveaway is a Telegram Star giveaway. Otherwise, currently, the giveaway is a Telegram Premium giveaway.
     */
-    public function __construct
-    (
-         private int $winnerCount,
-         private ?int $unclaimedPrizeCount = null,
-         private ?Message $giveawayMessage = null,
-         private ?true $isStarGiveaway = null
+    public function __construct(
+        private int $winnerCount,
+        private ?int $unclaimedPrizeCount = null,
+        private ?Message $giveawayMessage = null,
+        private ?true $isStarGiveaway = null,
     ) {}
 
     /**

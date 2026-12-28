@@ -25,20 +25,19 @@ final class GiveawayWinners
      * @param true|null $wasRefunded Optional. True, if the giveaway was canceled because the payment for it was refunded
      * @param string|null $prizeDescription Optional. Description of an additional giveaway prize
     */
-    public function __construct
-    (
-         private Chat $chat,
-         private int $giveawayMessageId,
-         private int $winnersSelectionDate,
-         private int $winnerCount,
-         private array $winners,
-         private ?int $additionalChatCount = null,
-         private ?int $prizeStarCount = null,
-         private ?int $premiumSubscriptionMonthCount = null,
-         private ?int $unclaimedPrizeCount = null,
-         private ?true $onlyNewMembers = null,
-         private ?true $wasRefunded = null,
-         private ?string $prizeDescription = null
+    public function __construct(
+        private Chat $chat,
+        private int $giveawayMessageId,
+        private int $winnersSelectionDate,
+        private int $winnerCount,
+        private array $winners,
+        private ?int $additionalChatCount = null,
+        private ?int $prizeStarCount = null,
+        private ?int $premiumSubscriptionMonthCount = null,
+        private ?int $unclaimedPrizeCount = null,
+        private ?true $onlyNewMembers = null,
+        private ?true $wasRefunded = null,
+        private ?string $prizeDescription = null,
     ) {}
 
     /**

@@ -16,11 +16,10 @@ final class ChecklistTasksDone
      * @param Integer[]|null $markedAsDoneTaskIds Optional. Identifiers of the tasks that were marked as done
      * @param Integer[]|null $markedAsNotDoneTaskIds Optional. Identifiers of the tasks that were marked as not done
     */
-    public function __construct
-    (
-         private ?Message $checklistMessage = null,
-         private ?array $markedAsDoneTaskIds = null,
-         private ?array $markedAsNotDoneTaskIds = null
+    public function __construct(
+        private ?Message $checklistMessage = null,
+        private ?array $markedAsDoneTaskIds = null,
+        private ?array $markedAsNotDoneTaskIds = null,
     ) {}
 
     /**

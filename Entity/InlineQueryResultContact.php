@@ -28,18 +28,17 @@ final class InlineQueryResultContact
      * @param int|null $thumbnailWidth Optional. Thumbnail width
      * @param int|null $thumbnailHeight Optional. Thumbnail height
     */
-    public function __construct
-    (
-         private string $id,
-         private string $phoneNumber,
-         private string $firstName,
-         private ?string $lastName = null,
-         private ?string $vcard = null,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null,
-         private ?string $thumbnailUrl = null,
-         private ?int $thumbnailWidth = null,
-         private ?int $thumbnailHeight = null
+    public function __construct(
+        private string $id,
+        private string $phoneNumber,
+        private string $firstName,
+        private ?string $lastName = null,
+        private ?string $vcard = null,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
+        private ?string $thumbnailUrl = null,
+        private ?int $thumbnailWidth = null,
+        private ?int $thumbnailHeight = null,
     ) {}
 
     /**

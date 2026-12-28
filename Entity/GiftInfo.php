@@ -23,18 +23,17 @@ final class GiftInfo
      * @param true|null $isPrivate Optional. True, if the sender and gift text are shown only to the gift receiver; otherwise, everyone will be able to see them
      * @param int|null $uniqueGiftNumber Optional. Unique number reserved for this gift when upgraded. See the number field in UniqueGift.
     */
-    public function __construct
-    (
-         private Gift $gift,
-         private ?string $ownedGiftId = null,
-         private ?int $convertStarCount = null,
-         private ?int $prepaidUpgradeStarCount = null,
-         private ?true $isUpgradeSeparate = null,
-         private ?true $canBeUpgraded = null,
-         private ?string $text = null,
-         private ?array $entities = null,
-         private ?true $isPrivate = null,
-         private ?int $uniqueGiftNumber = null
+    public function __construct(
+        private Gift $gift,
+        private ?string $ownedGiftId = null,
+        private ?int $convertStarCount = null,
+        private ?int $prepaidUpgradeStarCount = null,
+        private ?true $isUpgradeSeparate = null,
+        private ?true $canBeUpgraded = null,
+        private ?string $text = null,
+        private ?array $entities = null,
+        private ?true $isPrivate = null,
+        private ?int $uniqueGiftNumber = null,
     ) {}
 
     /**

@@ -20,10 +20,9 @@ final class RichTextPhoneNumber
      * @param RichText $text The text
      * @param string $phoneNumber The phone number
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $phoneNumber
+    public function __construct(
+        private RichText $text,
+        private string $phoneNumber,
     ) {}
 
     /**

@@ -22,17 +22,16 @@ final class WebhookInfo
      * @param int|null $maxConnections Optional. The maximum allowed number of simultaneous HTTPS connections to the webhook for update delivery
      * @param String[]|null $allowedUpdates Optional. A list of update types the bot is subscribed to. Defaults to all update types except chat_member, message_reaction, and message_reaction_count.
     */
-    public function __construct
-    (
-         private string $url,
-         private bool $hasCustomCertificate,
-         private int $pendingUpdateCount,
-         private ?string $ipAddress = null,
-         private ?int $lastErrorDate = null,
-         private ?string $lastErrorMessage = null,
-         private ?int $lastSynchronizationErrorDate = null,
-         private ?int $maxConnections = null,
-         private ?array $allowedUpdates = null
+    public function __construct(
+        private string $url,
+        private bool $hasCustomCertificate,
+        private int $pendingUpdateCount,
+        private ?string $ipAddress = null,
+        private ?int $lastErrorDate = null,
+        private ?string $lastErrorMessage = null,
+        private ?int $lastSynchronizationErrorDate = null,
+        private ?int $maxConnections = null,
+        private ?array $allowedUpdates = null,
     ) {}
 
     /**

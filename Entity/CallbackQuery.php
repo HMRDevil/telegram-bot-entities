@@ -20,15 +20,14 @@ final class CallbackQuery
      * @param string|null $data Optional. Data associated with the callback button. Be aware that the message that originated the query can contain no callback buttons with this data.
      * @param string|null $gameShortName Optional. Short name of a Game to be returned, serves as the unique identifier for the game
     */
-    public function __construct
-    (
-         private string $id,
-         private User $from,
-         private string $chatInstance,
-         private ?MaybeInaccessibleMessage $message = null,
-         private ?string $inlineMessageId = null,
-         private ?string $data = null,
-         private ?string $gameShortName = null
+    public function __construct(
+        private string $id,
+        private User $from,
+        private string $chatInstance,
+        private ?MaybeInaccessibleMessage $message = null,
+        private ?string $inlineMessageId = null,
+        private ?string $data = null,
+        private ?string $gameShortName = null,
     ) {}
 
     /**

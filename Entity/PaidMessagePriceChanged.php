@@ -14,9 +14,8 @@ final class PaidMessagePriceChanged
     /**
      * @param int $paidMessageStarCount The new number of Telegram Stars that must be paid by non-administrator users of the supergroup chat for each sent message
     */
-    public function __construct
-    (
-         private int $paidMessageStarCount
+    public function __construct(
+        private int $paidMessageStarCount,
     ) {}
 
     /**

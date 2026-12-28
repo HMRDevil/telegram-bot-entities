@@ -15,10 +15,9 @@ final class BusinessOpeningHours
      * @param string $timeZoneName Unique name of the time zone for which the opening hours are defined
      * @param BusinessOpeningHoursInterval[] $openingHours List of time intervals describing business opening hours
     */
-    public function __construct
-    (
-         private string $timeZoneName,
-         private array $openingHours
+    public function __construct(
+        private string $timeZoneName,
+        private array $openingHours,
     ) {}
 
     /**

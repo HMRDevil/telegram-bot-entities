@@ -33,23 +33,22 @@ final class InlineQueryResultVideo
      * @param InlineKeyboardMarkup|null $replyMarkup Optional. Inline keyboard attached to the message
      * @param InputMessageContent|null $inputMessageContent Optional. Content of the message to be sent instead of the video. This field is required if InlineQueryResultVideo is used to send an HTML page as a result (e.g., a YouTube video).
     */
-    public function __construct
-    (
-         private string $id,
-         private string $videoUrl,
-         private string $mimeType,
-         private string $thumbnailUrl,
-         private string $title,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $showCaptionAboveMedia = null,
-         private ?int $videoWidth = null,
-         private ?int $videoHeight = null,
-         private ?int $videoDuration = null,
-         private ?string $description = null,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null
+    public function __construct(
+        private string $id,
+        private string $videoUrl,
+        private string $mimeType,
+        private string $thumbnailUrl,
+        private string $title,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $showCaptionAboveMedia = null,
+        private ?int $videoWidth = null,
+        private ?int $videoHeight = null,
+        private ?int $videoDuration = null,
+        private ?string $description = null,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
     ) {}
 
     /**

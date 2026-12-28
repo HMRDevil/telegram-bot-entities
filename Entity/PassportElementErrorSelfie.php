@@ -21,11 +21,10 @@ final class PassportElementErrorSelfie
      * @param string $fileHash Base64-encoded hash of the file with the selfie
      * @param string $message Error message
     */
-    public function __construct
-    (
-         private string $type,
-         private string $fileHash,
-         private string $message
+    public function __construct(
+        private string $type,
+        private string $fileHash,
+        private string $message,
     ) {}
 
     /**

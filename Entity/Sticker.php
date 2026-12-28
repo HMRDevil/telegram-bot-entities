@@ -28,23 +28,22 @@ final class Sticker
      * @param true|null $needsRepainting Optional. True, if the sticker must be repainted to a text color in messages, the color of the Telegram Premium badge in emoji status, white color on chat photos, or another appropriate color in other places
      * @param int|null $fileSize Optional. File size in bytes
     */
-    public function __construct
-    (
-         private string $fileId,
-         private string $fileUniqueId,
-         private string $type,
-         private int $width,
-         private int $height,
-         private bool $isAnimated,
-         private bool $isVideo,
-         private ?PhotoSize $thumbnail = null,
-         private ?string $emoji = null,
-         private ?string $setName = null,
-         private ?File $premiumAnimation = null,
-         private ?MaskPosition $maskPosition = null,
-         private ?string $customEmojiId = null,
-         private ?true $needsRepainting = null,
-         private ?int $fileSize = null
+    public function __construct(
+        private string $fileId,
+        private string $fileUniqueId,
+        private string $type,
+        private int $width,
+        private int $height,
+        private bool $isAnimated,
+        private bool $isVideo,
+        private ?PhotoSize $thumbnail = null,
+        private ?string $emoji = null,
+        private ?string $setName = null,
+        private ?File $premiumAnimation = null,
+        private ?MaskPosition $maskPosition = null,
+        private ?string $customEmojiId = null,
+        private ?true $needsRepainting = null,
+        private ?int $fileSize = null,
     ) {}
 
     /**

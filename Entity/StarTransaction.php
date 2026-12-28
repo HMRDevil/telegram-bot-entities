@@ -19,14 +19,13 @@ final class StarTransaction
      * @param TransactionPartner|null $source Optional. Source of an incoming transaction (e.g., a user purchasing goods or services, Fragment refunding a failed withdrawal). Only for incoming transactions.
      * @param TransactionPartner|null $receiver Optional. Receiver of an outgoing transaction (e.g., a user for a purchase refund, Fragment for a withdrawal). Only for outgoing transactions.
     */
-    public function __construct
-    (
-         private string $id,
-         private int $amount,
-         private int $date,
-         private ?int $nanostarAmount = null,
-         private ?TransactionPartner $source = null,
-         private ?TransactionPartner $receiver = null
+    public function __construct(
+        private string $id,
+        private int $amount,
+        private int $date,
+        private ?int $nanostarAmount = null,
+        private ?TransactionPartner $source = null,
+        private ?TransactionPartner $receiver = null,
     ) {}
 
     /**

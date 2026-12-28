@@ -15,10 +15,9 @@ final class ReactionCount
      * @param ReactionType $type Type of the reaction
      * @param int $totalCount Number of times the reaction was added
     */
-    public function __construct
-    (
-         private ReactionType $type,
-         private int $totalCount
+    public function __construct(
+        private ReactionType $type,
+        private int $totalCount,
     ) {}
 
     /**

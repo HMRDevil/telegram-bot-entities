@@ -20,10 +20,9 @@ final class BackgroundTypeFill
      * @param BackgroundFill $fill The background fill
      * @param int $darkThemeDimming Dimming of the background in dark themes, as a percentage; 0-100
     */
-    public function __construct
-    (
-         private BackgroundFill $fill,
-         private int $darkThemeDimming
+    public function __construct(
+        private BackgroundFill $fill,
+        private int $darkThemeDimming,
     ) {}
 
     /**

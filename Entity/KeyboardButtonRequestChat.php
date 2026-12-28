@@ -24,19 +24,18 @@ final class KeyboardButtonRequestChat
      * @param bool|null $requestUsername Optional. Pass True to request the chat's username
      * @param bool|null $requestPhoto Optional. Pass True to request the chat's photo
     */
-    public function __construct
-    (
-         private int $requestId,
-         private bool $chatIsChannel,
-         private ?bool $chatIsForum = null,
-         private ?bool $chatHasUsername = null,
-         private ?bool $chatIsCreated = null,
-         private ?ChatAdministratorRights $userAdministratorRights = null,
-         private ?ChatAdministratorRights $botAdministratorRights = null,
-         private ?bool $botIsMember = null,
-         private ?bool $requestTitle = null,
-         private ?bool $requestUsername = null,
-         private ?bool $requestPhoto = null
+    public function __construct(
+        private int $requestId,
+        private bool $chatIsChannel,
+        private ?bool $chatIsForum = null,
+        private ?bool $chatHasUsername = null,
+        private ?bool $chatIsCreated = null,
+        private ?ChatAdministratorRights $userAdministratorRights = null,
+        private ?ChatAdministratorRights $botAdministratorRights = null,
+        private ?bool $botIsMember = null,
+        private ?bool $requestTitle = null,
+        private ?bool $requestUsername = null,
+        private ?bool $requestPhoto = null,
     ) {}
 
     /**

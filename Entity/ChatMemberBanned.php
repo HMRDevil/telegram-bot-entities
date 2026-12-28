@@ -20,10 +20,9 @@ final class ChatMemberBanned
      * @param User $user Information about the user
      * @param int $untilDate Date when restrictions will be lifted for this user; Unix time. If 0, then the user is banned forever.
     */
-    public function __construct
-    (
-         private User $user,
-         private int $untilDate
+    public function __construct(
+        private User $user,
+        private int $untilDate,
     ) {}
 
     /**

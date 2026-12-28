@@ -14,9 +14,8 @@ final class ChatBoostAdded
     /**
      * @param int $boostCount Number of boosts added by the user
     */
-    public function __construct
-    (
-         private int $boostCount
+    public function __construct(
+        private int $boostCount,
     ) {}
 
     /**

@@ -17,12 +17,11 @@ final class UniqueGiftModel
      * @param int $rarityPerMille The number of unique gifts that receive this model for every 1000 gift upgrades. Always 0 for crafted gifts.
      * @param string|null $rarity Optional. Rarity of the model if it is a crafted model. Currently, can be “uncommon”, “rare”, “epic”, or “legendary”.
     */
-    public function __construct
-    (
-         private string $name,
-         private Sticker $sticker,
-         private int $rarityPerMille,
-         private ?string $rarity = null
+    public function __construct(
+        private string $name,
+        private Sticker $sticker,
+        private int $rarityPerMille,
+        private ?string $rarity = null,
     ) {}
 
     /**

@@ -16,11 +16,10 @@ final class BotSubscriptionUpdated
      * @param string $invoicePayload Bot-specified invoice payload
      * @param string $state The new state of the subscription. Currently, it can be one of “canceled” if the user canceled the subscription, “active” if the user re-enabled a previously canceled subscription, or “failed” if payment for the subscription failed.
     */
-    public function __construct
-    (
-         private User $user,
-         private string $invoicePayload,
-         private string $state
+    public function __construct(
+        private User $user,
+        private string $invoicePayload,
+        private string $state,
     ) {}
 
     /**

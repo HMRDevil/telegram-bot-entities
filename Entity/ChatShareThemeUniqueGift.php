@@ -19,9 +19,8 @@ final class ChatShareThemeUniqueGift
     /**
      * @param UniqueGift $gift The gift
     */
-    public function __construct
-    (
-         private UniqueGift $gift
+    public function __construct(
+        private UniqueGift $gift,
     ) {}
 
     /**

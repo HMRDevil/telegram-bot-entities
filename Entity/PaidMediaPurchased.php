@@ -15,10 +15,9 @@ final class PaidMediaPurchased
      * @param User $from User who purchased the media
      * @param string $paidMediaPayload Bot-specified paid media payload
     */
-    public function __construct
-    (
-         private User $from,
-         private string $paidMediaPayload
+    public function __construct(
+        private User $from,
+        private string $paidMediaPayload,
     ) {}
 
     /**

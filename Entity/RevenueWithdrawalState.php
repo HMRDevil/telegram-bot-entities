@@ -9,7 +9,7 @@ namespace Phppride\TelegramBot\Entity;
  * - RevenueWithdrawalStatePending
  * - RevenueWithdrawalStateSucceeded
  * - RevenueWithdrawalStateFailed
- * 
+ *
  * @see https://core.telegram.org/bots/api#revenuewithdrawalstate
  */
 interface RevenueWithdrawalState {}

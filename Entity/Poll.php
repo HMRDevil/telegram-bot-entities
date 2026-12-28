@@ -34,29 +34,28 @@ final class Poll
      * @param MessageEntity[]|null $descriptionEntities Optional. Special entities like usernames, URLs, bot commands, etc. that appear in the description
      * @param PollMedia|null $media Optional. Media added to the poll description; for polls inside the Message object only
     */
-    public function __construct
-    (
-         private string $id,
-         private string $question,
-         private array $options,
-         private int $totalVoterCount,
-         private bool $isClosed,
-         private bool $isAnonymous,
-         private string $type,
-         private bool $allowsMultipleAnswers,
-         private bool $allowsRevoting,
-         private bool $membersOnly,
-         private ?array $questionEntities = null,
-         private ?array $countryCodes = null,
-         private ?array $correctOptionIds = null,
-         private ?string $explanation = null,
-         private ?array $explanationEntities = null,
-         private ?PollMedia $explanationMedia = null,
-         private ?int $openPeriod = null,
-         private ?int $closeDate = null,
-         private ?string $description = null,
-         private ?array $descriptionEntities = null,
-         private ?PollMedia $media = null
+    public function __construct(
+        private string $id,
+        private string $question,
+        private array $options,
+        private int $totalVoterCount,
+        private bool $isClosed,
+        private bool $isAnonymous,
+        private string $type,
+        private bool $allowsMultipleAnswers,
+        private bool $allowsRevoting,
+        private bool $membersOnly,
+        private ?array $questionEntities = null,
+        private ?array $countryCodes = null,
+        private ?array $correctOptionIds = null,
+        private ?string $explanation = null,
+        private ?array $explanationEntities = null,
+        private ?PollMedia $explanationMedia = null,
+        private ?int $openPeriod = null,
+        private ?int $closeDate = null,
+        private ?string $description = null,
+        private ?array $descriptionEntities = null,
+        private ?PollMedia $media = null,
     ) {}
 
     /**

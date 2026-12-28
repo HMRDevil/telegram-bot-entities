@@ -20,10 +20,9 @@ final class MessageOriginUser
      * @param int $date Date the message was sent originally in Unix time
      * @param User $senderUser User that sent the message originally
     */
-    public function __construct
-    (
-         private int $date,
-         private User $senderUser
+    public function __construct(
+        private int $date,
+        private User $senderUser,
     ) {}
 
     /**

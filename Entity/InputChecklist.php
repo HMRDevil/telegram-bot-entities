@@ -19,14 +19,13 @@ final class InputChecklist
      * @param bool|null $othersCanAddTasks Optional. Pass True if other users can add tasks to the checklist
      * @param bool|null $othersCanMarkTasksAsDone Optional. Pass True if other users can mark tasks as done or not done in the checklist
     */
-    public function __construct
-    (
-         private string $title,
-         private array $tasks,
-         private ?string $parseMode = null,
-         private ?array $titleEntities = null,
-         private ?bool $othersCanAddTasks = null,
-         private ?bool $othersCanMarkTasksAsDone = null
+    public function __construct(
+        private string $title,
+        private array $tasks,
+        private ?string $parseMode = null,
+        private ?array $titleEntities = null,
+        private ?bool $othersCanAddTasks = null,
+        private ?bool $othersCanMarkTasksAsDone = null,
     ) {}
 
     /**

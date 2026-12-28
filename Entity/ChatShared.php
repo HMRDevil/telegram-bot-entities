@@ -18,13 +18,12 @@ final class ChatShared
      * @param string|null $username Optional. Username of the chat, if the username was requested by the bot and available
      * @param PhotoSize[]|null $photo Optional. Available sizes of the chat photo, if the photo was requested by the bot
     */
-    public function __construct
-    (
-         private int $requestId,
-         private int $chatId,
-         private ?string $title = null,
-         private ?string $username = null,
-         private ?array $photo = null
+    public function __construct(
+        private int $requestId,
+        private int $chatId,
+        private ?string $title = null,
+        private ?string $username = null,
+        private ?array $photo = null,
     ) {}
 
     /**

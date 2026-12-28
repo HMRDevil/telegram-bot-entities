@@ -20,10 +20,9 @@ final class RichTextCustomEmoji
      * @param string $customEmojiId Unique identifier of the custom emoji. Use getCustomEmojiStickers to get full information about the sticker.
      * @param string $alternativeText Alternative emoji for the custom emoji
     */
-    public function __construct
-    (
-         private string $customEmojiId,
-         private string $alternativeText
+    public function __construct(
+        private string $customEmojiId,
+        private string $alternativeText,
     ) {}
 
     /**

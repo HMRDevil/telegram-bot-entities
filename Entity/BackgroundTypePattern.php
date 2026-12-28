@@ -23,13 +23,12 @@ final class BackgroundTypePattern
      * @param true|null $isInverted Optional. True, if the background fill must be applied only to the pattern itself. All other pixels are black in this case. For dark themes only.
      * @param true|null $isMoving Optional. True, if the background moves slightly when the device is tilted
     */
-    public function __construct
-    (
-         private Document $document,
-         private BackgroundFill $fill,
-         private int $intensity,
-         private ?true $isInverted = null,
-         private ?true $isMoving = null
+    public function __construct(
+        private Document $document,
+        private BackgroundFill $fill,
+        private int $intensity,
+        private ?true $isInverted = null,
+        private ?true $isMoving = null,
     ) {}
 
     /**

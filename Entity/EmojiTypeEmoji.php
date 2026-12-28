@@ -19,9 +19,8 @@ final class EmojiTypeEmoji
     /**
      * @param string $emoji The emoji
     */
-    public function __construct
-    (
-         private string $emoji
+    public function __construct(
+        private string $emoji,
     ) {}
 
     /**

@@ -27,7 +27,7 @@ namespace Phppride\TelegramBot\Entity;
  * - InlineQueryResultVideo
  * - InlineQueryResultVoice
  * Note: All URLs passed in inline query results will be available to end users and therefore must be assumed to be public.
- * 
+ *
  * @see https://core.telegram.org/bots/api#inlinequeryresult
  */
 interface InlineQueryResult {}

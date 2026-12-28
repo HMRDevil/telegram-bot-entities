@@ -20,10 +20,9 @@ final class InputRichBlockVoiceNote
      * @param InputMediaVoiceNote $voiceNote The voice note. Caption is ignored.
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private InputMediaVoiceNote $voiceNote,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private InputMediaVoiceNote $voiceNote,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

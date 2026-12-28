@@ -20,10 +20,9 @@ final class ChatShareThemeEmoji
      * @param EmojiType[] $emojis The emoji; 0-6 regular or custom emoji
      * @param int|null $backgroundBackdropId Optional. Identifier of the backdrop used as the background; omitted if the default background is used. Use getChatShareThemeBackdrops to get details about the backdrop.
     */
-    public function __construct
-    (
-         private array $emojis,
-         private ?int $backgroundBackdropId = null
+    public function __construct(
+        private array $emojis,
+        private ?int $backgroundBackdropId = null,
     ) {}
 
     /**

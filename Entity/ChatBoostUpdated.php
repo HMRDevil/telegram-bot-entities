@@ -15,10 +15,9 @@ final class ChatBoostUpdated
      * @param Chat $chat Chat which was boosted
      * @param ChatBoost $boost Information about the chat boost
     */
-    public function __construct
-    (
-         private Chat $chat,
-         private ChatBoost $boost
+    public function __construct(
+        private Chat $chat,
+        private ChatBoost $boost,
     ) {}
 
     /**

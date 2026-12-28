@@ -16,11 +16,10 @@ final class ChatShareThemeBackdrop
      * @param string $name Name of the backdrop
      * @param UniqueGiftBackdropColors $colors Colors of the backdrop
     */
-    public function __construct
-    (
-         private int $id,
-         private string $name,
-         private UniqueGiftBackdropColors $colors
+    public function __construct(
+        private int $id,
+        private string $name,
+        private UniqueGiftBackdropColors $colors,
     ) {}
 
     /**

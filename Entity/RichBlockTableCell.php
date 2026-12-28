@@ -19,14 +19,13 @@ final class RichBlockTableCell
      * @param int|null $colspan Optional. The number of columns the cell spans if it is bigger than 1
      * @param int|null $rowspan Optional. The number of rows the cell spans if it is bigger than 1
     */
-    public function __construct
-    (
-         private string $align,
-         private string $valign,
-         private ?RichText $text = null,
-         private ?true $isHeader = null,
-         private ?int $colspan = null,
-         private ?int $rowspan = null
+    public function __construct(
+        private string $align,
+        private string $valign,
+        private ?RichText $text = null,
+        private ?true $isHeader = null,
+        private ?int $colspan = null,
+        private ?int $rowspan = null,
     ) {}
 
     /**

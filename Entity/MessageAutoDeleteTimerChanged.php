@@ -14,9 +14,8 @@ final class MessageAutoDeleteTimerChanged
     /**
      * @param int $messageAutoDeleteTime New auto-delete time for messages in the chat; in seconds
     */
-    public function __construct
-    (
-         private int $messageAutoDeleteTime
+    public function __construct(
+        private int $messageAutoDeleteTime,
     ) {}
 
     /**

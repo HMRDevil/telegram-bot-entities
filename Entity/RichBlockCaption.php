@@ -15,10 +15,9 @@ final class RichBlockCaption
      * @param RichText $text Block caption
      * @param RichText|null $credit Optional. Block credit which corresponds to the HTML tag <cite>
     */
-    public function __construct
-    (
-         private RichText $text,
-         private ?RichText $credit = null
+    public function __construct(
+        private RichText $text,
+        private ?RichText $credit = null,
     ) {}
 
     /**

@@ -20,15 +20,14 @@ final class Venue
      * @param string|null $googlePlaceId Optional. Google Places identifier of the venue
      * @param string|null $googlePlaceType Optional. Google Places type of the venue. (See supported types.)
     */
-    public function __construct
-    (
-         private Location $location,
-         private string $title,
-         private string $address,
-         private ?string $foursquareId = null,
-         private ?string $foursquareType = null,
-         private ?string $googlePlaceId = null,
-         private ?string $googlePlaceType = null
+    public function __construct(
+        private Location $location,
+        private string $title,
+        private string $address,
+        private ?string $foursquareId = null,
+        private ?string $foursquareType = null,
+        private ?string $googlePlaceId = null,
+        private ?string $googlePlaceType = null,
     ) {}
 
     /**

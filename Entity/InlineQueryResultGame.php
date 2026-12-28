@@ -21,11 +21,10 @@ final class InlineQueryResultGame
      * @param string $gameShortName Short name of the game
      * @param InlineKeyboardMarkup|null $replyMarkup Optional. Inline keyboard attached to the message
     */
-    public function __construct
-    (
-         private string $id,
-         private string $gameShortName,
-         private ?InlineKeyboardMarkup $replyMarkup = null
+    public function __construct(
+        private string $id,
+        private string $gameShortName,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
     ) {}
 
     /**

@@ -15,10 +15,9 @@ final class ChatLocation
      * @param Location $location The location to which the supergroup is connected. Can't be a live location.
      * @param string $address Location address; 1-64 characters, as defined by the chat owner
     */
-    public function __construct
-    (
-         private Location $location,
-         private string $address
+    public function __construct(
+        private Location $location,
+        private string $address,
     ) {}
 
     /**

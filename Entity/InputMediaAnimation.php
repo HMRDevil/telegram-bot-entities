@@ -28,18 +28,17 @@ final class InputMediaAnimation
      * @param int|null $duration Optional. Animation duration in seconds
      * @param bool|null $hasSpoiler Optional. Pass True if the animation needs to be covered with a spoiler animation
     */
-    public function __construct
-    (
-         private string $media,
-         private ?string $thumbnail = null,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $showCaptionAboveMedia = null,
-         private ?int $width = null,
-         private ?int $height = null,
-         private ?int $duration = null,
-         private ?bool $hasSpoiler = null
+    public function __construct(
+        private string $media,
+        private ?string $thumbnail = null,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $showCaptionAboveMedia = null,
+        private ?int $width = null,
+        private ?int $height = null,
+        private ?int $duration = null,
+        private ?bool $hasSpoiler = null,
     ) {}
 
     /**

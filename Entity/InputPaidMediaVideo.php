@@ -26,16 +26,15 @@ final class InputPaidMediaVideo
      * @param int|null $duration Optional. Video duration in seconds
      * @param bool|null $supportsStreaming Optional. Pass True if the uploaded video is suitable for streaming
     */
-    public function __construct
-    (
-         private string $media,
-         private ?string $thumbnail = null,
-         private ?string $cover = null,
-         private ?int $startTimestamp = null,
-         private ?int $width = null,
-         private ?int $height = null,
-         private ?int $duration = null,
-         private ?bool $supportsStreaming = null
+    public function __construct(
+        private string $media,
+        private ?string $thumbnail = null,
+        private ?string $cover = null,
+        private ?int $startTimestamp = null,
+        private ?int $width = null,
+        private ?int $height = null,
+        private ?int $duration = null,
+        private ?bool $supportsStreaming = null,
     ) {}
 
     /**

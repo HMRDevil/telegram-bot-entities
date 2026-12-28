@@ -23,13 +23,12 @@ final class InputRichBlockTable
      * @param true|null $isCompact Optional. Pass True if table cells must have smaller indents
      * @param RichText|null $caption Optional. Caption of the table
     */
-    public function __construct
-    (
-         private array $cells,
-         private ?true $isBordered = null,
-         private ?true $isStriped = null,
-         private ?true $isCompact = null,
-         private ?RichText $caption = null
+    public function __construct(
+        private array $cells,
+        private ?true $isBordered = null,
+        private ?true $isStriped = null,
+        private ?true $isCompact = null,
+        private ?RichText $caption = null,
     ) {}
 
     /**

@@ -14,9 +14,8 @@ final class CommunityChatAdded
     /**
      * @param Community $community The new community to which the chat or the bot belongs
     */
-    public function __construct
-    (
-         private Community $community
+    public function __construct(
+        private Community $community,
     ) {}
 
     /**

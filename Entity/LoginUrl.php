@@ -17,12 +17,11 @@ final class LoginUrl
      * @param string|null $botUsername Optional. Username of a bot, which will be used for user authorization; not supported in RichMessageButton. See Setting up a bot for more details. If not specified, the current bot's username will be assumed. The url's domain must be the same as the domain linked with the bot. See Linking your domain to the bot for more details.
      * @param bool|null $requestWriteAccess Optional. Pass True to request the permission for your bot to send messages to the user
     */
-    public function __construct
-    (
-         private string $url,
-         private ?string $forwardText = null,
-         private ?string $botUsername = null,
-         private ?bool $requestWriteAccess = null
+    public function __construct(
+        private string $url,
+        private ?string $forwardText = null,
+        private ?string $botUsername = null,
+        private ?bool $requestWriteAccess = null,
     ) {}
 
     /**

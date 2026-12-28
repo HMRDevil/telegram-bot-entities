@@ -16,11 +16,10 @@ final class SuggestedPostInfo
      * @param SuggestedPostPrice|null $price Optional. Proposed price of the post. If the field is omitted, then the post is unpaid.
      * @param int|null $sendDate Optional. Proposed send date of the post. If the field is omitted, then the post can be published at any time within 30 days at the sole discretion of the user or administrator who approves it.
     */
-    public function __construct
-    (
-         private string $state,
-         private ?SuggestedPostPrice $price = null,
-         private ?int $sendDate = null
+    public function __construct(
+        private string $state,
+        private ?SuggestedPostPrice $price = null,
+        private ?int $sendDate = null,
     ) {}
 
     /**

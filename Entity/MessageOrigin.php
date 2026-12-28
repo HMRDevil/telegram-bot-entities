@@ -10,7 +10,7 @@ namespace Phppride\TelegramBot\Entity;
  * - MessageOriginHiddenUser
  * - MessageOriginChat
  * - MessageOriginChannel
- * 
+ *
  * @see https://core.telegram.org/bots/api#messageorigin
  */
 interface MessageOrigin {}

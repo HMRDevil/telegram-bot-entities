@@ -14,9 +14,8 @@ final class Gifts
     /**
      * @param Gift[] $gifts The list of gifts
     */
-    public function __construct
-    (
-         private array $gifts
+    public function __construct(
+        private array $gifts,
     ) {}
 
     /**

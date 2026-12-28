@@ -21,11 +21,10 @@ final class StoryAreaTypeWeather
      * @param string $emoji Emoji representing the weather
      * @param int $backgroundColor A color of the area background in the ARGB format
     */
-    public function __construct
-    (
-         private float $temperature,
-         private string $emoji,
-         private int $backgroundColor
+    public function __construct(
+        private float $temperature,
+        private string $emoji,
+        private int $backgroundColor,
     ) {}
 
     /**

@@ -16,11 +16,10 @@ final class EphemeralMessageParameters
      * @param string|null $callbackQueryId Optional. Identifier of the callback query which triggered the message, if any. If specified and receiver_user_id is omitted, then the message is sent as an ephemeral reply to the callback query and will be shown only to the user who pressed the button. Ephemeral replies can't be sent to callback queries from messages in channel direct messages chats. The bot must still answer the callback query using answerCallbackQuery.
      * @param bool|null $replaceCallbackQueryMessage Optional. Pass True if the ephemeral message must be shown in place of the original message. Must be False for callback queries from ephemeral messages, which must be edited using regular editEphemeralMessage… methods.
     */
-    public function __construct
-    (
-         private ?int $receiverUserId = null,
-         private ?string $callbackQueryId = null,
-         private ?bool $replaceCallbackQueryMessage = null
+    public function __construct(
+        private ?int $receiverUserId = null,
+        private ?string $callbackQueryId = null,
+        private ?bool $replaceCallbackQueryMessage = null,
     ) {}
 
     /**

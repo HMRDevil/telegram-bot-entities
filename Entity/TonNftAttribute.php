@@ -15,10 +15,9 @@ final class TonNftAttribute
      * @param string $traitType Trait type of the attribute
      * @param string $value Value of the attribute
     */
-    public function __construct
-    (
-         private string $traitType,
-         private string $value
+    public function __construct(
+        private string $traitType,
+        private string $value,
     ) {}
 
     /**

@@ -15,10 +15,9 @@ final class TonWalletCardSticker
      * @param AreaPosition $position Position of the sticker on the card
      * @param TonNft $nft The NFT shown as the sticker
     */
-    public function __construct
-    (
-         private AreaPosition $position,
-         private TonNft $nft
+    public function __construct(
+        private AreaPosition $position,
+        private TonNft $nft,
     ) {}
 
     /**

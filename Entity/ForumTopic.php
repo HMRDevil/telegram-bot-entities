@@ -18,13 +18,12 @@ final class ForumTopic
      * @param string|null $iconCustomEmojiId Optional. Unique identifier of the custom emoji shown as the topic icon
      * @param true|null $isNameImplicit Optional. True, if the name of the topic wasn't specified explicitly by its creator and likely needs to be changed by the bot
     */
-    public function __construct
-    (
-         private int $messageThreadId,
-         private string $name,
-         private int $iconColor,
-         private ?string $iconCustomEmojiId = null,
-         private ?true $isNameImplicit = null
+    public function __construct(
+        private int $messageThreadId,
+        private string $name,
+        private int $iconColor,
+        private ?string $iconCustomEmojiId = null,
+        private ?true $isNameImplicit = null,
     ) {}
 
     /**

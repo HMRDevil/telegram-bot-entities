@@ -17,12 +17,11 @@ final class OrderInfo
      * @param string|null $email Optional. User email
      * @param ShippingAddress|null $shippingAddress Optional. User shipping address
     */
-    public function __construct
-    (
-         private ?string $name = null,
-         private ?string $phoneNumber = null,
-         private ?string $email = null,
-         private ?ShippingAddress $shippingAddress = null
+    public function __construct(
+        private ?string $name = null,
+        private ?string $phoneNumber = null,
+        private ?string $email = null,
+        private ?ShippingAddress $shippingAddress = null,
     ) {}
 
     /**

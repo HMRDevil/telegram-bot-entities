@@ -14,9 +14,8 @@ final class InputRichMessageContent
     /**
      * @param InputRichMessage $richMessage The message to be sent. Only previously uploaded files may be used in the message.
     */
-    public function __construct
-    (
-         private InputRichMessage $richMessage
+    public function __construct(
+        private InputRichMessage $richMessage,
     ) {}
 
     /**

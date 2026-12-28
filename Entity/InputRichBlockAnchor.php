@@ -19,9 +19,8 @@ final class InputRichBlockAnchor
     /**
      * @param string $name The name of the anchor
     */
-    public function __construct
-    (
-         private string $name
+    public function __construct(
+        private string $name,
     ) {}
 
     /**

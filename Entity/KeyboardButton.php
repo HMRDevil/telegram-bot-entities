@@ -23,18 +23,17 @@ final class KeyboardButton
      * @param KeyboardButtonPollType|null $requestPoll Optional. If specified, the user will be asked to create a poll and send it to the bot when the button is pressed. Available in private chats only.
      * @param WebAppInfo|null $webApp Optional. If specified, the described Web App will be launched when the button is pressed. The Web App will be able to send a “web_app_data” service message. Available in private chats only.
     */
-    public function __construct
-    (
-         private string $text,
-         private ?string $iconCustomEmojiId = null,
-         private ?string $style = null,
-         private ?KeyboardButtonRequestUsers $requestUsers = null,
-         private ?KeyboardButtonRequestChat $requestChat = null,
-         private ?KeyboardButtonRequestManagedBot $requestManagedBot = null,
-         private ?bool $requestContact = null,
-         private ?bool $requestLocation = null,
-         private ?KeyboardButtonPollType $requestPoll = null,
-         private ?WebAppInfo $webApp = null
+    public function __construct(
+        private string $text,
+        private ?string $iconCustomEmojiId = null,
+        private ?string $style = null,
+        private ?KeyboardButtonRequestUsers $requestUsers = null,
+        private ?KeyboardButtonRequestChat $requestChat = null,
+        private ?KeyboardButtonRequestManagedBot $requestManagedBot = null,
+        private ?bool $requestContact = null,
+        private ?bool $requestLocation = null,
+        private ?KeyboardButtonPollType $requestPoll = null,
+        private ?WebAppInfo $webApp = null,
     ) {}
 
     /**

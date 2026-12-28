@@ -17,12 +17,11 @@ final class InputTextMessageContent
      * @param MessageEntity[]|null $entities Optional. List of special entities that appear in message text, which can be specified instead of parse_mode
      * @param LinkPreviewOptions|null $linkPreviewOptions Optional. Link preview generation options for the message
     */
-    public function __construct
-    (
-         private string $messageText,
-         private ?string $parseMode = null,
-         private ?array $entities = null,
-         private ?LinkPreviewOptions $linkPreviewOptions = null
+    public function __construct(
+        private string $messageText,
+        private ?string $parseMode = null,
+        private ?array $entities = null,
+        private ?LinkPreviewOptions $linkPreviewOptions = null,
     ) {}
 
     /**

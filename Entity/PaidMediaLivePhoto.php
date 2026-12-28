@@ -19,9 +19,8 @@ final class PaidMediaLivePhoto
     /**
      * @param LivePhoto $livePhoto The photo
     */
-    public function __construct
-    (
-         private LivePhoto $livePhoto
+    public function __construct(
+        private LivePhoto $livePhoto,
     ) {}
 
     /**

@@ -24,19 +24,18 @@ final class RichMessageButton
      * @param CopyTextButton|null $copyText Optional. A button that copies the specified text to the clipboard
      * @param DisabledButton|null $disabled Optional. If set, then the button is disabled and does nothing
     */
-    public function __construct
-    (
-         private RichText $text,
-         private ?string $style = null,
-         private ?string $url = null,
-         private ?string $callbackData = null,
-         private ?WebAppInfo $webApp = null,
-         private ?LoginUrl $loginUrl = null,
-         private ?string $switchInlineQuery = null,
-         private ?string $switchInlineQueryCurrentChat = null,
-         private ?SwitchInlineQueryChosenChat $switchInlineQueryChosenChat = null,
-         private ?CopyTextButton $copyText = null,
-         private ?DisabledButton $disabled = null
+    public function __construct(
+        private RichText $text,
+        private ?string $style = null,
+        private ?string $url = null,
+        private ?string $callbackData = null,
+        private ?WebAppInfo $webApp = null,
+        private ?LoginUrl $loginUrl = null,
+        private ?string $switchInlineQuery = null,
+        private ?string $switchInlineQueryCurrentChat = null,
+        private ?SwitchInlineQueryChosenChat $switchInlineQueryChosenChat = null,
+        private ?CopyTextButton $copyText = null,
+        private ?DisabledButton $disabled = null,
     ) {}
 
     /**

@@ -18,13 +18,12 @@ final class InputSticker
      * @param MaskPosition|null $maskPosition Optional. Position where the mask should be placed on faces. For “mask” stickers only.
      * @param String[]|null $keywords Optional. List of 0-20 search keywords for the sticker with a total length of up to 64 characters. For “regular” and “custom_emoji” stickers only.
     */
-    public function __construct
-    (
-         private string $sticker,
-         private string $format,
-         private array $emojiList,
-         private ?MaskPosition $maskPosition = null,
-         private ?array $keywords = null
+    public function __construct(
+        private string $sticker,
+        private string $format,
+        private array $emojiList,
+        private ?MaskPosition $maskPosition = null,
+        private ?array $keywords = null,
     ) {}
 
     /**

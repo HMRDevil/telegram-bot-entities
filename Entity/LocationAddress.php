@@ -17,12 +17,11 @@ final class LocationAddress
      * @param string|null $city Optional. City of the location
      * @param string|null $street Optional. Street address of the location
     */
-    public function __construct
-    (
-         private string $countryCode,
-         private ?string $state = null,
-         private ?string $city = null,
-         private ?string $street = null
+    public function __construct(
+        private string $countryCode,
+        private ?string $state = null,
+        private ?string $city = null,
+        private ?string $street = null,
     ) {}
 
     /**

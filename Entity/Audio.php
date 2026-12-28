@@ -22,17 +22,16 @@ final class Audio
      * @param int|null $fileSize Optional. File size in bytes. It can be bigger than 2^31 and some programming languages may have difficulty/silent defects in interpreting it. But it has at most 52 significant bits, so a signed 64-bit integer or double-precision float type is safe for storing this value.
      * @param PhotoSize|null $thumbnail Optional. Thumbnail of the album cover to which the music file belongs
     */
-    public function __construct
-    (
-         private string $fileId,
-         private string $fileUniqueId,
-         private int $duration,
-         private ?string $performer = null,
-         private ?string $title = null,
-         private ?string $fileName = null,
-         private ?string $mimeType = null,
-         private ?int $fileSize = null,
-         private ?PhotoSize $thumbnail = null
+    public function __construct(
+        private string $fileId,
+        private string $fileUniqueId,
+        private int $duration,
+        private ?string $performer = null,
+        private ?string $title = null,
+        private ?string $fileName = null,
+        private ?string $mimeType = null,
+        private ?int $fileSize = null,
+        private ?PhotoSize $thumbnail = null,
     ) {}
 
     /**

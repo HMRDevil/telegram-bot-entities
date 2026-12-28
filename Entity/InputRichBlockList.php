@@ -19,9 +19,8 @@ final class InputRichBlockList
     /**
      * @param InputRichBlockListItem[] $items Items of the list
     */
-    public function __construct
-    (
-         private array $items
+    public function __construct(
+        private array $items,
     ) {}
 
     /**

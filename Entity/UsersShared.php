@@ -15,10 +15,9 @@ final class UsersShared
      * @param int $requestId Identifier of the request
      * @param SharedUser[] $users Information about users shared with the bot
     */
-    public function __construct
-    (
-         private int $requestId,
-         private array $users
+    public function __construct(
+        private int $requestId,
+        private array $users,
     ) {}
 
     /**

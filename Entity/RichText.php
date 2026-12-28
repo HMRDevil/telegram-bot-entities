@@ -33,7 +33,7 @@ namespace Phppride\TelegramBot\Entity;
  * - RichTextAnchorLink
  * - RichTextReference
  * - RichTextReferenceLink
- * 
+ *
  * @see https://core.telegram.org/bots/api#richtext
  */
 interface RichText {}

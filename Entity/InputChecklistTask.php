@@ -17,12 +17,11 @@ final class InputChecklistTask
      * @param string|null $parseMode Optional. Mode for parsing entities in the text. See formatting options for more details.
      * @param MessageEntity[]|null $textEntities Optional. List of special entities that appear in the text, which can be specified instead of parse_mode. Currently, only bold, italic, underline, strikethrough, spoiler, custom_emoji, and date_time entities are allowed.
     */
-    public function __construct
-    (
-         private int $id,
-         private string $text,
-         private ?string $parseMode = null,
-         private ?array $textEntities = null
+    public function __construct(
+        private int $id,
+        private string $text,
+        private ?string $parseMode = null,
+        private ?array $textEntities = null,
     ) {}
 
     /**

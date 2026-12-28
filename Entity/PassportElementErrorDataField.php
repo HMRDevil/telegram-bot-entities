@@ -22,12 +22,11 @@ final class PassportElementErrorDataField
      * @param string $dataHash Base64-encoded data hash
      * @param string $message Error message
     */
-    public function __construct
-    (
-         private string $type,
-         private string $fieldName,
-         private string $dataHash,
-         private string $message
+    public function __construct(
+        private string $type,
+        private string $fieldName,
+        private string $dataHash,
+        private string $message,
     ) {}
 
     /**

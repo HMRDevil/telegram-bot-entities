@@ -20,10 +20,9 @@ final class RichTextReferenceLink
      * @param RichText $text The link text
      * @param string $referenceName The name of the reference
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $referenceName
+    public function __construct(
+        private RichText $text,
+        private string $referenceName,
     ) {}
 
     /**

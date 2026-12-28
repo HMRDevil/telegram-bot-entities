@@ -14,9 +14,8 @@ final class GiveawayCreated
     /**
      * @param int|null $prizeStarCount Optional. The number of Telegram Stars to be split between giveaway winners; for Telegram Star giveaways only
     */
-    public function __construct
-    (
-         private ?int $prizeStarCount = null
+    public function __construct(
+        private ?int $prizeStarCount = null,
     ) {}
 
     /**

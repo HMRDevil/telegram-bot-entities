@@ -14,9 +14,8 @@ final class ChatShareThemeBackdrops
     /**
      * @param ChatShareThemeBackdrop[] $backdrops The list of backdrops
     */
-    public function __construct
-    (
-         private array $backdrops
+    public function __construct(
+        private array $backdrops,
     ) {}
 
     /**

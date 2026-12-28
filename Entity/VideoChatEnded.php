@@ -14,9 +14,8 @@ final class VideoChatEnded
     /**
      * @param int $duration Video chat duration in seconds
     */
-    public function __construct
-    (
-         private int $duration
+    public function __construct(
+        private int $duration,
     ) {}
 
     /**

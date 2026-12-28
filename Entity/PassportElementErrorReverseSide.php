@@ -21,11 +21,10 @@ final class PassportElementErrorReverseSide
      * @param string $fileHash Base64-encoded hash of the file with the reverse side of the document
      * @param string $message Error message
     */
-    public function __construct
-    (
-         private string $type,
-         private string $fileHash,
-         private string $message
+    public function __construct(
+        private string $type,
+        private string $fileHash,
+        private string $message,
     ) {}
 
     /**

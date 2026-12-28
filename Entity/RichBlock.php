@@ -30,7 +30,7 @@ namespace Phppride\TelegramBot\Entity;
  * - RichBlockVideo
  * - RichBlockVoiceNote
  * - RichBlockThinking
- * 
+ *
  * @see https://core.telegram.org/bots/api#richblock
  */
 interface RichBlock {}

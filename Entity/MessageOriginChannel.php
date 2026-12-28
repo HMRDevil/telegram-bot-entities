@@ -22,12 +22,11 @@ final class MessageOriginChannel
      * @param int $messageId Unique message identifier inside the chat
      * @param string|null $authorSignature Optional. Signature of the original post author
     */
-    public function __construct
-    (
-         private int $date,
-         private Chat $chat,
-         private int $messageId,
-         private ?string $authorSignature = null
+    public function __construct(
+        private int $date,
+        private Chat $chat,
+        private int $messageId,
+        private ?string $authorSignature = null,
     ) {}
 
     /**

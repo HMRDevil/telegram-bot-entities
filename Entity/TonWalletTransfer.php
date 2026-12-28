@@ -17,12 +17,11 @@ final class TonWalletTransfer
      * @param string $amount The amount of transferred cryptocurrency, in the smallest units of the cryptocurrency, as a decimal number; negative for outgoing transfers
      * @param string|null $comment Optional. Comment added to the transfer; omitted if the comment is encrypted
     */
-    public function __construct
-    (
-         private string $transactionId,
-         private string $peerAddress,
-         private string $amount,
-         private ?string $comment = null
+    public function __construct(
+        private string $transactionId,
+        private string $peerAddress,
+        private string $amount,
+        private ?string $comment = null,
     ) {}
 
     /**

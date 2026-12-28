@@ -17,12 +17,11 @@ final class InputContactMessageContent
      * @param string|null $lastName Optional. Contact's last name
      * @param string|null $vcard Optional. Additional data about the contact in the form of a vCard, 0-2048 bytes
     */
-    public function __construct
-    (
-         private string $phoneNumber,
-         private string $firstName,
-         private ?string $lastName = null,
-         private ?string $vcard = null
+    public function __construct(
+        private string $phoneNumber,
+        private string $firstName,
+        private ?string $lastName = null,
+        private ?string $vcard = null,
     ) {}
 
     /**

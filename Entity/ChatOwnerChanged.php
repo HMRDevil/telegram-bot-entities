@@ -14,9 +14,8 @@ final class ChatOwnerChanged
     /**
      * @param User $newOwner The new owner of the chat
     */
-    public function __construct
-    (
-         private User $newOwner
+    public function __construct(
+        private User $newOwner,
     ) {}
 
     /**

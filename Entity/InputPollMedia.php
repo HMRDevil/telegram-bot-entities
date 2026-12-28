@@ -14,7 +14,7 @@ namespace Phppride\TelegramBot\Entity;
  * - InputMediaPhoto
  * - InputMediaVenue
  * - InputMediaVideo
- * 
+ *
  * @see https://core.telegram.org/bots/api#inputpollmedia
  */
 interface InputPollMedia {}

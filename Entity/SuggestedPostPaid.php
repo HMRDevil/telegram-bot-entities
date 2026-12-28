@@ -17,12 +17,11 @@ final class SuggestedPostPaid
      * @param int|null $amount Optional. The amount of the currency that was received by the channel in nanograms; for payments in TON grams only
      * @param StarAmount|null $starAmount Optional. The amount of Telegram Stars that was received by the channel; for payments in Telegram Stars only
     */
-    public function __construct
-    (
-         private string $currency,
-         private ?Message $suggestedPostMessage = null,
-         private ?int $amount = null,
-         private ?StarAmount $starAmount = null
+    public function __construct(
+        private string $currency,
+        private ?Message $suggestedPostMessage = null,
+        private ?int $amount = null,
+        private ?StarAmount $starAmount = null,
     ) {}
 
     /**

@@ -20,10 +20,9 @@ final class RichBlockButtons
      * @param RichMessageButton[] $buttons The buttons
      * @param string|null $align Optional. Horizontal alignment of the buttons. Currently, must be one of “left”, “center”, or “right”.
     */
-    public function __construct
-    (
-         private array $buttons,
-         private ?string $align = null
+    public function __construct(
+        private array $buttons,
+        private ?string $align = null,
     ) {}
 
     /**

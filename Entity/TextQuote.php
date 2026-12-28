@@ -18,13 +18,12 @@ final class TextQuote
      * @param RichText[]|null $richTexts Optional. Rich text of the quote if it was chosen from a rich message. May contain only plain text, RichTextBold, RichTextItalic, RichTextUnderline, RichTextStrikethrough, RichTextSpoiler, RichTextSubscript, RichTextSuperscript, RichTextDateTime, RichTextCustomEmoji, RichTextMathematicalExpression, and arrays of them.
      * @param true|null $isManual Optional. True, if the quote was chosen manually by the message sender. Otherwise, the quote was added automatically by the server.
     */
-    public function __construct
-    (
-         private string $text,
-         private int $position,
-         private ?array $entities = null,
-         private ?array $richTexts = null,
-         private ?true $isManual = null
+    public function __construct(
+        private string $text,
+        private int $position,
+        private ?array $entities = null,
+        private ?array $richTexts = null,
+        private ?true $isManual = null,
     ) {}
 
     /**

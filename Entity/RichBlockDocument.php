@@ -20,10 +20,9 @@ final class RichBlockDocument
      * @param Document $document The document
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private Document $document,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private Document $document,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

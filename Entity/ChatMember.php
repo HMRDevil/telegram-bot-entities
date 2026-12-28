@@ -12,7 +12,7 @@ namespace Phppride\TelegramBot\Entity;
  * - ChatMemberRestricted
  * - ChatMemberLeft
  * - ChatMemberBanned
- * 
+ *
  * @see https://core.telegram.org/bots/api#chatmember
  */
 interface ChatMember {}

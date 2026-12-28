@@ -9,7 +9,7 @@ namespace Phppride\TelegramBot\Entity;
  * - WidgetQueryTypeData
  * - WidgetQueryTypeSignData
  * - WidgetQueryTypeSentTransaction
- * 
+ *
  * @see https://core.telegram.org/bots/api#widgetquerytype
  */
 interface WidgetQueryType {}

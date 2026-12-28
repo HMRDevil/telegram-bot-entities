@@ -19,9 +19,8 @@ final class PaidMediaVideo
     /**
      * @param Video $video The video
     */
-    public function __construct
-    (
-         private Video $video
+    public function __construct(
+        private Video $video,
     ) {}
 
     /**

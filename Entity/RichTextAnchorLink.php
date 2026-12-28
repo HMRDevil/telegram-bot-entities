@@ -20,10 +20,9 @@ final class RichTextAnchorLink
      * @param RichText $text The link text
      * @param string $anchorName The name of the anchor. If the name is empty, then the link brings the user back to the top of the message.
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $anchorName
+    public function __construct(
+        private RichText $text,
+        private string $anchorName,
     ) {}
 
     /**

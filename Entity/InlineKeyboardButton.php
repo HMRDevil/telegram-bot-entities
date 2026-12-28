@@ -27,22 +27,21 @@ final class InlineKeyboardButton
      * @param bool|null $pay Optional. Specify True to send a Pay button. Substrings “⭐” and “XTR” in the button's text will be replaced with a Telegram Star icon.NOTE: This type of button must always be the first button in the first row and can only be used in invoice messages.
      * @param DisabledButton|null $disabled Optional. If set, then the button is disabled and does nothing
     */
-    public function __construct
-    (
-         private string $text,
-         private ?string $iconCustomEmojiId = null,
-         private ?string $style = null,
-         private ?string $url = null,
-         private ?string $callbackData = null,
-         private ?WebAppInfo $webApp = null,
-         private ?LoginUrl $loginUrl = null,
-         private ?string $switchInlineQuery = null,
-         private ?string $switchInlineQueryCurrentChat = null,
-         private ?SwitchInlineQueryChosenChat $switchInlineQueryChosenChat = null,
-         private ?CopyTextButton $copyText = null,
-         private ?CallbackGame $callbackGame = null,
-         private ?bool $pay = null,
-         private ?DisabledButton $disabled = null
+    public function __construct(
+        private string $text,
+        private ?string $iconCustomEmojiId = null,
+        private ?string $style = null,
+        private ?string $url = null,
+        private ?string $callbackData = null,
+        private ?WebAppInfo $webApp = null,
+        private ?LoginUrl $loginUrl = null,
+        private ?string $switchInlineQuery = null,
+        private ?string $switchInlineQueryCurrentChat = null,
+        private ?SwitchInlineQueryChosenChat $switchInlineQueryChosenChat = null,
+        private ?CopyTextButton $copyText = null,
+        private ?CallbackGame $callbackGame = null,
+        private ?bool $pay = null,
+        private ?DisabledButton $disabled = null,
     ) {}
 
     /**

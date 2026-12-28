@@ -20,10 +20,9 @@ final class InputRichBlockVideo
      * @param InputMediaVideo $video The video. Caption is ignored.
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private InputMediaVideo $video,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private InputMediaVideo $video,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

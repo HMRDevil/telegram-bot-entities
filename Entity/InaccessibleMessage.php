@@ -16,11 +16,10 @@ final class InaccessibleMessage
      * @param int $messageId Unique message identifier inside the chat
      * @param int $date Always 0. The field can be used to differentiate regular and inaccessible messages.
     */
-    public function __construct
-    (
-         private Chat $chat,
-         private int $messageId,
-         private int $date
+    public function __construct(
+        private Chat $chat,
+        private int $messageId,
+        private int $date,
     ) {}
 
     /**

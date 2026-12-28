@@ -15,10 +15,9 @@ final class UserProfileAudios
      * @param int $totalCount Total number of profile audios for the target user
      * @param Audio[] $audios Requested profile audios
     */
-    public function __construct
-    (
-         private int $totalCount,
-         private array $audios
+    public function __construct(
+        private int $totalCount,
+        private array $audios,
     ) {}
 
     /**

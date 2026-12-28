@@ -18,13 +18,12 @@ final class LinkPreviewOptions
      * @param bool|null $preferLargeMedia Optional. True, if the media in the link preview is supposed to be enlarged; ignored if the URL isn't explicitly specified or media size change isn't supported for the preview
      * @param bool|null $showAboveText Optional. True, if the link preview must be shown above the message text; otherwise, the link preview will be shown below the message text
     */
-    public function __construct
-    (
-         private ?bool $isDisabled = null,
-         private ?string $url = null,
-         private ?bool $preferSmallMedia = null,
-         private ?bool $preferLargeMedia = null,
-         private ?bool $showAboveText = null
+    public function __construct(
+        private ?bool $isDisabled = null,
+        private ?string $url = null,
+        private ?bool $preferSmallMedia = null,
+        private ?bool $preferLargeMedia = null,
+        private ?bool $showAboveText = null,
     ) {}
 
     /**

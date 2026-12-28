@@ -17,12 +17,11 @@ final class MaskPosition
      * @param float $yShift Shift by Y-axis measured in heights of the mask scaled to the face size, from top to bottom. For example, 1.0 will place the mask just below the default mask position.
      * @param float $scale Mask scaling coefficient. For example, 2.0 means double size.
     */
-    public function __construct
-    (
-         private string $point,
-         private float $xShift,
-         private float $yShift,
-         private float $scale
+    public function __construct(
+        private string $point,
+        private float $xShift,
+        private float $yShift,
+        private float $scale,
     ) {}
 
     /**

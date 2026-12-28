@@ -23,18 +23,17 @@ final class SuccessfulPayment
      * @param string|null $shippingOptionId Optional. Identifier of the shipping option chosen by the user
      * @param OrderInfo|null $orderInfo Optional. Order information provided by the user
     */
-    public function __construct
-    (
-         private string $currency,
-         private int $totalAmount,
-         private string $invoicePayload,
-         private string $telegramPaymentChargeId,
-         private string $providerPaymentChargeId,
-         private ?int $subscriptionExpirationDate = null,
-         private ?true $isRecurring = null,
-         private ?true $isFirstRecurring = null,
-         private ?string $shippingOptionId = null,
-         private ?OrderInfo $orderInfo = null
+    public function __construct(
+        private string $currency,
+        private int $totalAmount,
+        private string $invoicePayload,
+        private string $telegramPaymentChargeId,
+        private string $providerPaymentChargeId,
+        private ?int $subscriptionExpirationDate = null,
+        private ?true $isRecurring = null,
+        private ?true $isFirstRecurring = null,
+        private ?string $shippingOptionId = null,
+        private ?OrderInfo $orderInfo = null,
     ) {}
 
     /**

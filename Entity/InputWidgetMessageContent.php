@@ -24,19 +24,18 @@ final class InputWidgetMessageContent
      * @param bool|null $allowQueries Optional. Pass True to allow the widget to send queries to the bot
      * @param bool|null $isShared Optional. Pass True to create a shared widget. Each message sent from the result creates a separate shared widget, whose identifier is received by the bot only in the field widget_id of queries from the widget. To send an existing shared widget in response to an inline query, use InputSharedWidgetMessageContent instead.
     */
-    public function __construct
-    (
-         private string $html,
-         private ?int $width = null,
-         private ?int $height = null,
-         private ?string $publicData = null,
-         private ?string $chatData = null,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $showCaptionAboveMedia = null,
-         private ?bool $allowQueries = null,
-         private ?bool $isShared = null
+    public function __construct(
+        private string $html,
+        private ?int $width = null,
+        private ?int $height = null,
+        private ?string $publicData = null,
+        private ?string $chatData = null,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $showCaptionAboveMedia = null,
+        private ?bool $allowQueries = null,
+        private ?bool $isShared = null,
     ) {}
 
     /**

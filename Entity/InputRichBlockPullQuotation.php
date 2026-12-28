@@ -20,10 +20,9 @@ final class InputRichBlockPullQuotation
      * @param RichText $text Text of the block
      * @param RichText|null $credit Optional. Credit of the block
     */
-    public function __construct
-    (
-         private RichText $text,
-         private ?RichText $credit = null
+    public function __construct(
+        private RichText $text,
+        private ?RichText $credit = null,
     ) {}
 
     /**

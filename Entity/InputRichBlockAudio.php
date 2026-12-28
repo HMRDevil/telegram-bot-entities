@@ -20,10 +20,9 @@ final class InputRichBlockAudio
      * @param InputMediaAudio $audio The audio. Caption is ignored.
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private InputMediaAudio $audio,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private InputMediaAudio $audio,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

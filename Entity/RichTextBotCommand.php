@@ -20,10 +20,9 @@ final class RichTextBotCommand
      * @param RichText $text The text
      * @param string $botCommand The bot command
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $botCommand
+    public function __construct(
+        private RichText $text,
+        private string $botCommand,
     ) {}
 
     /**

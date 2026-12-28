@@ -19,9 +19,8 @@ final class BackgroundTypeChatTheme
     /**
      * @param string $themeName Name of the chat theme, which is usually an emoji
     */
-    public function __construct
-    (
-         private string $themeName
+    public function __construct(
+        private string $themeName,
     ) {}
 
     /**

@@ -14,9 +14,8 @@ final class BotName
     /**
      * @param string $name The bot's name
     */
-    public function __construct
-    (
-         private string $name
+    public function __construct(
+        private string $name,
     ) {}
 
     /**

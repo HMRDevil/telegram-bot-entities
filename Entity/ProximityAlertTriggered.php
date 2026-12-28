@@ -16,11 +16,10 @@ final class ProximityAlertTriggered
      * @param User $watcher User that set the alert
      * @param int $distance The distance between the users
     */
-    public function __construct
-    (
-         private User $traveler,
-         private User $watcher,
-         private int $distance
+    public function __construct(
+        private User $traveler,
+        private User $watcher,
+        private int $distance,
     ) {}
 
     /**

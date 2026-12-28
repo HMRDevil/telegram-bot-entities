@@ -19,9 +19,8 @@ final class RichTextButton
     /**
      * @param RichMessageButton $button The button
     */
-    public function __construct
-    (
-         private RichMessageButton $button
+    public function __construct(
+        private RichMessageButton $button,
     ) {}
 
     /**

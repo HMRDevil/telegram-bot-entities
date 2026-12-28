@@ -20,10 +20,9 @@ final class WidgetQueryTypeSignData
      * @param WidgetQueryWallet $wallet The wallet that signed the data
      * @param string $signData JSON-serialized signed data
     */
-    public function __construct
-    (
-         private WidgetQueryWallet $wallet,
-         private string $signData
+    public function __construct(
+        private WidgetQueryWallet $wallet,
+        private string $signData,
     ) {}
 
     /**

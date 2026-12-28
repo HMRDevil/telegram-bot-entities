@@ -21,11 +21,10 @@ final class PassportElementErrorTranslationFiles
      * @param String[] $fileHashes List of base64-encoded file hashes
      * @param string $message Error message
     */
-    public function __construct
-    (
-         private string $type,
-         private array $fileHashes,
-         private string $message
+    public function __construct(
+        private string $type,
+        private array $fileHashes,
+        private string $message,
     ) {}
 
     /**

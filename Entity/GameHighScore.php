@@ -17,11 +17,10 @@ final class GameHighScore
      * @param User $user User
      * @param int $score Score
     */
-    public function __construct
-    (
-         private int $position,
-         private User $user,
-         private int $score
+    public function __construct(
+        private int $position,
+        private User $user,
+        private int $score,
     ) {}
 
     /**

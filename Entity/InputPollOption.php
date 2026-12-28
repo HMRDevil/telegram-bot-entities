@@ -17,12 +17,11 @@ final class InputPollOption
      * @param MessageEntity[]|null $textEntities Optional. A JSON-serialized list of special entities that appear in the poll option text. It can be specified instead of text_parse_mode.
      * @param InputPollOptionMedia|null $media Optional. Media added to the poll option
     */
-    public function __construct
-    (
-         private string $text,
-         private ?string $textParseMode = null,
-         private ?array $textEntities = null,
-         private ?InputPollOptionMedia $media = null
+    public function __construct(
+        private string $text,
+        private ?string $textParseMode = null,
+        private ?array $textEntities = null,
+        private ?InputPollOptionMedia $media = null,
     ) {}
 
     /**

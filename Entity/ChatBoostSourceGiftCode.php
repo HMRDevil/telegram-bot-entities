@@ -19,9 +19,8 @@ final class ChatBoostSourceGiftCode
     /**
      * @param User $user User for which the gift code was created
     */
-    public function __construct
-    (
-         private User $user
+    public function __construct(
+        private User $user,
     ) {}
 
     /**

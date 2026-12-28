@@ -21,11 +21,10 @@ final class PaidMediaPreview
      * @param int|null $height Optional. Media height as defined by the sender
      * @param int|null $duration Optional. Duration of the media in seconds as defined by the sender
     */
-    public function __construct
-    (
-         private ?int $width = null,
-         private ?int $height = null,
-         private ?int $duration = null
+    public function __construct(
+        private ?int $width = null,
+        private ?int $height = null,
+        private ?int $duration = null,
     ) {}
 
     /**

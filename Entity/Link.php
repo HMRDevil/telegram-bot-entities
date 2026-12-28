@@ -14,9 +14,8 @@ final class Link
     /**
      * @param string $url URL of the link
     */
-    public function __construct
-    (
-         private string $url
+    public function __construct(
+        private string $url,
     ) {}
 
     /**

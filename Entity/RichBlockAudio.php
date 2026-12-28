@@ -20,10 +20,9 @@ final class RichBlockAudio
      * @param Audio $audio The audio
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private Audio $audio,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private Audio $audio,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

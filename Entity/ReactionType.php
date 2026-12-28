@@ -9,7 +9,7 @@ namespace Phppride\TelegramBot\Entity;
  * - ReactionTypeEmoji
  * - ReactionTypeCustomEmoji
  * - ReactionTypePaid
- * 
+ *
  * @see https://core.telegram.org/bots/api#reactiontype
  */
 interface ReactionType {}

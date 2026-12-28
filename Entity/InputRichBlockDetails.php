@@ -21,11 +21,10 @@ final class InputRichBlockDetails
      * @param InputRichBlock[] $blocks Content of the block
      * @param true|null $isOpen Optional. Pass True if the content of the block is visible by default
     */
-    public function __construct
-    (
-         private RichText $summary,
-         private array $blocks,
-         private ?true $isOpen = null
+    public function __construct(
+        private RichText $summary,
+        private array $blocks,
+        private ?true $isOpen = null,
     ) {}
 
     /**

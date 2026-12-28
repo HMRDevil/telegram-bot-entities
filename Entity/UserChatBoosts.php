@@ -14,9 +14,8 @@ final class UserChatBoosts
     /**
      * @param ChatBoost[] $boosts The list of boosts added to the chat by the user
     */
-    public function __construct
-    (
-         private array $boosts
+    public function __construct(
+        private array $boosts,
     ) {}
 
     /**

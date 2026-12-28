@@ -23,13 +23,12 @@ final class InputMediaVoiceNote
      * @param MessageEntity[]|null $captionEntities Optional. List of special entities that appear in the caption, which can be specified instead of parse_mode
      * @param int|null $duration Optional. Duration of the voice message in seconds
     */
-    public function __construct
-    (
-         private string $media,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?int $duration = null
+    public function __construct(
+        private string $media,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?int $duration = null,
     ) {}
 
     /**

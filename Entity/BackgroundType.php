@@ -10,7 +10,7 @@ namespace Phppride\TelegramBot\Entity;
  * - BackgroundTypeWallpaper
  * - BackgroundTypePattern
  * - BackgroundTypeChatTheme
- * 
+ *
  * @see https://core.telegram.org/bots/api#backgroundtype
  */
 interface BackgroundType {}

@@ -19,9 +19,8 @@ final class ChatMemberLeft
     /**
      * @param User $user Information about the user
     */
-    public function __construct
-    (
-         private User $user
+    public function __construct(
+        private User $user,
     ) {}
 
     /**

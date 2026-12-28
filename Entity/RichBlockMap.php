@@ -23,13 +23,12 @@ final class RichBlockMap
      * @param int $height Expected height of the map
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private Location $location,
-         private int $zoom,
-         private int $width,
-         private int $height,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private Location $location,
+        private int $zoom,
+        private int $width,
+        private int $height,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

@@ -17,12 +17,11 @@ final class WidgetQueryWallet
      * @param string|null $publicKey Optional. Hex-encoded public key of the wallet; omitted if unknown
      * @param string|null $stateInit Optional. Base64-encoded serialized StateInit of the wallet contract; omitted if and only if public_key is omitted
     */
-    public function __construct
-    (
-         private string $address,
-         private string $amount,
-         private ?string $publicKey = null,
-         private ?string $stateInit = null
+    public function __construct(
+        private string $address,
+        private string $amount,
+        private ?string $publicKey = null,
+        private ?string $stateInit = null,
     ) {}
 
     /**

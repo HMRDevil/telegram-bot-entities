@@ -25,15 +25,14 @@ final class InlineQueryResultCachedAudio
      * @param InlineKeyboardMarkup|null $replyMarkup Optional. Inline keyboard attached to the message
      * @param InputMessageContent|null $inputMessageContent Optional. Content of the message to be sent instead of the audio
     */
-    public function __construct
-    (
-         private string $id,
-         private string $audioFileId,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null
+    public function __construct(
+        private string $id,
+        private string $audioFileId,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
     ) {}
 
     /**

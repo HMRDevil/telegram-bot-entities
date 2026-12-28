@@ -19,9 +19,8 @@ final class BackgroundFillSolid
     /**
      * @param int $color The color of the background fill in the RGB24 format
     */
-    public function __construct
-    (
-         private int $color
+    public function __construct(
+        private int $color,
     ) {}
 
     /**

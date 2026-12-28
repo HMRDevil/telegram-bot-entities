@@ -17,12 +17,11 @@ final class WriteAccessAllowed
      * @param bool|null $fromAttachmentMenu Optional. True, if the access was granted when the bot was added to the attachment or side menu
      * @param User|null $inviter Optional. The owner of the bot, if the access was granted when the owner invited the user to the private chat with the bot. Bot owners can invite up to 10 users at once by pressing the link https://t.me/botinvite/<bot_username>.
     */
-    public function __construct
-    (
-         private ?bool $fromRequest = null,
-         private ?string $webAppName = null,
-         private ?bool $fromAttachmentMenu = null,
-         private ?User $inviter = null
+    public function __construct(
+        private ?bool $fromRequest = null,
+        private ?string $webAppName = null,
+        private ?bool $fromAttachmentMenu = null,
+        private ?User $inviter = null,
     ) {}
 
     /**

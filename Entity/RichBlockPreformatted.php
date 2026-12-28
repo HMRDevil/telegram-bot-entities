@@ -20,10 +20,9 @@ final class RichBlockPreformatted
      * @param RichText $text Text of the block
      * @param string|null $language Optional. The programming language of the text
     */
-    public function __construct
-    (
-         private RichText $text,
-         private ?string $language = null
+    public function __construct(
+        private RichText $text,
+        private ?string $language = null,
     ) {}
 
     /**

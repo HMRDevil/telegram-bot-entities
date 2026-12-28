@@ -18,13 +18,12 @@ final class SharedWidgetQuery
      * @param string $data Data of the query, 1-64 bytes
      * @param string $widgetId Unique identifier of the shared widget, which sent the query
     */
-    public function __construct
-    (
-         private string $id,
-         private User $from,
-         private WidgetQueryType $type,
-         private string $data,
-         private string $widgetId
+    public function __construct(
+        private string $id,
+        private User $from,
+        private WidgetQueryType $type,
+        private string $data,
+        private string $widgetId,
     ) {}
 
     /**

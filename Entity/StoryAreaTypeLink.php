@@ -19,9 +19,8 @@ final class StoryAreaTypeLink
     /**
      * @param string $url HTTP or tg:// URL to be opened when the area is clicked
     */
-    public function __construct
-    (
-         private string $url
+    public function __construct(
+        private string $url,
     ) {}
 
     /**

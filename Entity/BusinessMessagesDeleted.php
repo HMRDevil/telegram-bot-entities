@@ -16,11 +16,10 @@ final class BusinessMessagesDeleted
      * @param Chat $chat Information about a chat in the business account. The bot may not have access to the chat or the corresponding user.
      * @param Integer[] $messageIds The list of identifiers of deleted messages in the chat of the business account
     */
-    public function __construct
-    (
-         private string $businessConnectionId,
-         private Chat $chat,
-         private array $messageIds
+    public function __construct(
+        private string $businessConnectionId,
+        private Chat $chat,
+        private array $messageIds,
     ) {}
 
     /**

@@ -18,13 +18,12 @@ final class SwitchInlineQueryChosenChat
      * @param bool|null $allowGroupChats Optional. True, if group and supergroup chats can be chosen
      * @param bool|null $allowChannelChats Optional. True, if channel chats can be chosen
     */
-    public function __construct
-    (
-         private ?string $query = null,
-         private ?bool $allowUserChats = null,
-         private ?bool $allowBotChats = null,
-         private ?bool $allowGroupChats = null,
-         private ?bool $allowChannelChats = null
+    public function __construct(
+        private ?string $query = null,
+        private ?bool $allowUserChats = null,
+        private ?bool $allowBotChats = null,
+        private ?bool $allowGroupChats = null,
+        private ?bool $allowChannelChats = null,
     ) {}
 
     /**

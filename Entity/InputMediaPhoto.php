@@ -24,14 +24,13 @@ final class InputMediaPhoto
      * @param bool|null $showCaptionAboveMedia Optional. Pass True if the caption must be shown above the message media
      * @param bool|null $hasSpoiler Optional. Pass True if the photo needs to be covered with a spoiler animation
     */
-    public function __construct
-    (
-         private string $media,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $showCaptionAboveMedia = null,
-         private ?bool $hasSpoiler = null
+    public function __construct(
+        private string $media,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $showCaptionAboveMedia = null,
+        private ?bool $hasSpoiler = null,
     ) {}
 
     /**

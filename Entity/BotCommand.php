@@ -16,11 +16,10 @@ final class BotCommand
      * @param string $description Description of the command; 1-256 characters
      * @param bool|null $isEphemeral Optional. True, if the command sends an ephemeral message, which can be seen only by the sender of the message and the bot
     */
-    public function __construct
-    (
-         private string $command,
-         private string $description,
-         private ?bool $isEphemeral = null
+    public function __construct(
+        private string $command,
+        private string $description,
+        private ?bool $isEphemeral = null,
     ) {}
 
     /**

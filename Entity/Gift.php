@@ -26,21 +26,20 @@ final class Gift
      * @param int|null $uniqueGiftVariantCount Optional. The total number of different unique gifts that can be obtained by upgrading the gift
      * @param Chat|null $publisherChat Optional. Information about the chat that published the gift
     */
-    public function __construct
-    (
-         private string $id,
-         private Sticker $sticker,
-         private int $starCount,
-         private ?int $upgradeStarCount = null,
-         private ?true $isPremium = null,
-         private ?true $hasColors = null,
-         private ?int $totalCount = null,
-         private ?int $remainingCount = null,
-         private ?int $personalTotalCount = null,
-         private ?int $personalRemainingCount = null,
-         private ?GiftBackground $background = null,
-         private ?int $uniqueGiftVariantCount = null,
-         private ?Chat $publisherChat = null
+    public function __construct(
+        private string $id,
+        private Sticker $sticker,
+        private int $starCount,
+        private ?int $upgradeStarCount = null,
+        private ?true $isPremium = null,
+        private ?true $hasColors = null,
+        private ?int $totalCount = null,
+        private ?int $remainingCount = null,
+        private ?int $personalTotalCount = null,
+        private ?int $personalRemainingCount = null,
+        private ?GiftBackground $background = null,
+        private ?int $uniqueGiftVariantCount = null,
+        private ?Chat $publisherChat = null,
     ) {}
 
     /**

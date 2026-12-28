@@ -27,17 +27,16 @@ final class InlineQueryResultArticle
      * @param int|null $thumbnailWidth Optional. Thumbnail width
      * @param int|null $thumbnailHeight Optional. Thumbnail height
     */
-    public function __construct
-    (
-         private string $id,
-         private string $title,
-         private InputMessageContent $inputMessageContent,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?string $url = null,
-         private ?string $description = null,
-         private ?string $thumbnailUrl = null,
-         private ?int $thumbnailWidth = null,
-         private ?int $thumbnailHeight = null
+    public function __construct(
+        private string $id,
+        private string $title,
+        private InputMessageContent $inputMessageContent,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?string $url = null,
+        private ?string $description = null,
+        private ?string $thumbnailUrl = null,
+        private ?int $thumbnailWidth = null,
+        private ?int $thumbnailHeight = null,
     ) {}
 
     /**

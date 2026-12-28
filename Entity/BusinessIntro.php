@@ -16,11 +16,10 @@ final class BusinessIntro
      * @param string|null $message Optional. Message text of the business intro
      * @param Sticker|null $sticker Optional. Sticker of the business intro
     */
-    public function __construct
-    (
-         private ?string $title = null,
-         private ?string $message = null,
-         private ?Sticker $sticker = null
+    public function __construct(
+        private ?string $title = null,
+        private ?string $message = null,
+        private ?Sticker $sticker = null,
     ) {}
 
     /**

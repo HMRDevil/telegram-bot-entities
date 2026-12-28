@@ -21,11 +21,10 @@ final class RichTextDateTime
      * @param int $unixTime The Unix time associated with the entity
      * @param string $dateTimeFormat The string that defines the formatting of the date and time. See date-time entity formatting for more details.
     */
-    public function __construct
-    (
-         private RichText $text,
-         private int $unixTime,
-         private string $dateTimeFormat
+    public function __construct(
+        private RichText $text,
+        private int $unixTime,
+        private string $dateTimeFormat,
     ) {}
 
     /**

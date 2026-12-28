@@ -16,11 +16,10 @@ final class UniqueGiftSymbol
      * @param Sticker $sticker The sticker that represents the unique gift
      * @param int $rarityPerMille The number of unique gifts that receive this symbol for every 1000 gifts upgraded
     */
-    public function __construct
-    (
-         private string $name,
-         private Sticker $sticker,
-         private int $rarityPerMille
+    public function __construct(
+        private string $name,
+        private Sticker $sticker,
+        private int $rarityPerMille,
     ) {}
 
     /**

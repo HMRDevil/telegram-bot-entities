@@ -20,10 +20,9 @@ final class BotCommandScopeChatMember
      * @param int|string $chatId Unique identifier for the target chat or username of the target supergroup in the format @username. Channel direct messages chats and channel chats aren't supported.
      * @param int $userId Unique identifier of the target user
     */
-    public function __construct
-    (
-         private int|string $chatId,
-         private int $userId
+    public function __construct(
+        private int|string $chatId,
+        private int $userId,
     ) {}
 
     /**

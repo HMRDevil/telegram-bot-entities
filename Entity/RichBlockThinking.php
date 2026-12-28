@@ -19,9 +19,8 @@ final class RichBlockThinking
     /**
      * @param RichText $text Text of the block. See https://t.me/addemoji/AIActions for examples of custom emoji that are recommended for usage in the block.
     */
-    public function __construct
-    (
-         private RichText $text
+    public function __construct(
+        private RichText $text,
     ) {}
 
     /**

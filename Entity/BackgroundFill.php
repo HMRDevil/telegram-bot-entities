@@ -9,7 +9,7 @@ namespace Phppride\TelegramBot\Entity;
  * - BackgroundFillSolid
  * - BackgroundFillGradient
  * - BackgroundFillFreeformGradient
- * 
+ *
  * @see https://core.telegram.org/bots/api#backgroundfill
  */
 interface BackgroundFill {}

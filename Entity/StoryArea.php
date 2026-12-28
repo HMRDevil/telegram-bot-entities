@@ -15,10 +15,9 @@ final class StoryArea
      * @param AreaPosition $position Position of the area
      * @param StoryAreaType $type Type of the area
     */
-    public function __construct
-    (
-         private AreaPosition $position,
-         private StoryAreaType $type
+    public function __construct(
+        private AreaPosition $position,
+        private StoryAreaType $type,
     ) {}
 
     /**

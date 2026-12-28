@@ -27,22 +27,21 @@ final class BusinessBotRights
      * @param true|null $canTransferStars Optional. True, if the bot can transfer Telegram Stars received by the business account to its own account, or use them to upgrade and transfer gifts
      * @param true|null $canManageStories Optional. True, if the bot can post, edit and delete stories on behalf of the business account
     */
-    public function __construct
-    (
-         private ?true $canReply = null,
-         private ?true $canReadMessages = null,
-         private ?true $canDeleteSentMessages = null,
-         private ?true $canDeleteAllMessages = null,
-         private ?true $canEditName = null,
-         private ?true $canEditBio = null,
-         private ?true $canEditProfilePhoto = null,
-         private ?true $canEditUsername = null,
-         private ?true $canChangeGiftSettings = null,
-         private ?true $canViewGiftsAndStars = null,
-         private ?true $canConvertGiftsToStars = null,
-         private ?true $canTransferAndUpgradeGifts = null,
-         private ?true $canTransferStars = null,
-         private ?true $canManageStories = null
+    public function __construct(
+        private ?true $canReply = null,
+        private ?true $canReadMessages = null,
+        private ?true $canDeleteSentMessages = null,
+        private ?true $canDeleteAllMessages = null,
+        private ?true $canEditName = null,
+        private ?true $canEditBio = null,
+        private ?true $canEditProfilePhoto = null,
+        private ?true $canEditUsername = null,
+        private ?true $canChangeGiftSettings = null,
+        private ?true $canViewGiftsAndStars = null,
+        private ?true $canConvertGiftsToStars = null,
+        private ?true $canTransferAndUpgradeGifts = null,
+        private ?true $canTransferStars = null,
+        private ?true $canManageStories = null,
     ) {}
 
     /**

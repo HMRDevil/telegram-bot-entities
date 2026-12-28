@@ -32,22 +32,21 @@ final class OwnedGiftRegular
      * @param true|null $isUpgradeSeparate Optional. True, if the gift's upgrade was purchased after the gift was sent; for gifts received on behalf of business accounts only
      * @param int|null $uniqueGiftNumber Optional. Unique number reserved for this gift when upgraded. See the number field in UniqueGift.
     */
-    public function __construct
-    (
-         private Gift $gift,
-         private int $sendDate,
-         private ?string $ownedGiftId = null,
-         private ?User $senderUser = null,
-         private ?string $text = null,
-         private ?array $entities = null,
-         private ?true $isPrivate = null,
-         private ?true $isSaved = null,
-         private ?true $canBeUpgraded = null,
-         private ?true $wasRefunded = null,
-         private ?int $convertStarCount = null,
-         private ?int $prepaidUpgradeStarCount = null,
-         private ?true $isUpgradeSeparate = null,
-         private ?int $uniqueGiftNumber = null
+    public function __construct(
+        private Gift $gift,
+        private int $sendDate,
+        private ?string $ownedGiftId = null,
+        private ?User $senderUser = null,
+        private ?string $text = null,
+        private ?array $entities = null,
+        private ?true $isPrivate = null,
+        private ?true $isSaved = null,
+        private ?true $canBeUpgraded = null,
+        private ?true $wasRefunded = null,
+        private ?int $convertStarCount = null,
+        private ?int $prepaidUpgradeStarCount = null,
+        private ?true $isUpgradeSeparate = null,
+        private ?int $uniqueGiftNumber = null,
     ) {}
 
     /**

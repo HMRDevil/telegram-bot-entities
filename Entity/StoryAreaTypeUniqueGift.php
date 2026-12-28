@@ -19,9 +19,8 @@ final class StoryAreaTypeUniqueGift
     /**
      * @param string $name Unique name of the gift
     */
-    public function __construct
-    (
-         private string $name
+    public function __construct(
+        private string $name,
     ) {}
 
     /**

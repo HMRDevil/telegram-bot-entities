@@ -16,11 +16,10 @@ final class SuggestedPostApproved
      * @param Message|null $suggestedPostMessage Optional. Message containing the suggested post. Note that the Message object in this field will not contain the reply_to_message field even if it itself is a reply.
      * @param SuggestedPostPrice|null $price Optional. Amount paid for the post
     */
-    public function __construct
-    (
-         private int $sendDate,
-         private ?Message $suggestedPostMessage = null,
-         private ?SuggestedPostPrice $price = null
+    public function __construct(
+        private int $sendDate,
+        private ?Message $suggestedPostMessage = null,
+        private ?SuggestedPostPrice $price = null,
     ) {}
 
     /**

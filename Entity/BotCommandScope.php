@@ -13,7 +13,7 @@ namespace Phppride\TelegramBot\Entity;
  * - BotCommandScopeChat
  * - BotCommandScopeChatAdministrators
  * - BotCommandScopeChatMember
- * 
+ *
  * @see https://core.telegram.org/bots/api#botcommandscope
  */
 interface BotCommandScope {}

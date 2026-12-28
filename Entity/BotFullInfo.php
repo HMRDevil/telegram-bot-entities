@@ -31,26 +31,25 @@ final class BotFullInfo
      * @param String[]|null $activeUsernames Optional. If non-empty, the list of all active usernames of the bot
      * @param string|null $inlineQueryPlaceholder Optional. Placeholder for inline queries, which is shown in the input field after the bot's username; omitted if the default placeholder is used
     */
-    public function __construct
-    (
-         private int $id,
-         private true $isBot,
-         private string $firstName,
-         private bool $canJoinGroups,
-         private bool $canReadAllGroupMessages,
-         private bool $supportsGuestQueries,
-         private bool $supportsInlineQueries,
-         private bool $needsInlineQueryLocation,
-         private bool $canConnectToBusiness,
-         private bool $hasMainWebApp,
-         private bool $hasTopicsEnabled,
-         private bool $allowsUsersToCreateTopics,
-         private bool $hasTopicSidebar,
-         private bool $canManageBots,
-         private bool $supportsJoinRequestQueries,
-         private ?string $username = null,
-         private ?array $activeUsernames = null,
-         private ?string $inlineQueryPlaceholder = null
+    public function __construct(
+        private int $id,
+        private true $isBot,
+        private string $firstName,
+        private bool $canJoinGroups,
+        private bool $canReadAllGroupMessages,
+        private bool $supportsGuestQueries,
+        private bool $supportsInlineQueries,
+        private bool $needsInlineQueryLocation,
+        private bool $canConnectToBusiness,
+        private bool $hasMainWebApp,
+        private bool $hasTopicsEnabled,
+        private bool $allowsUsersToCreateTopics,
+        private bool $hasTopicSidebar,
+        private bool $canManageBots,
+        private bool $supportsJoinRequestQueries,
+        private ?string $username = null,
+        private ?array $activeUsernames = null,
+        private ?string $inlineQueryPlaceholder = null,
     ) {}
 
     /**

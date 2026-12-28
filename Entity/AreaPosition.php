@@ -19,14 +19,13 @@ final class AreaPosition
      * @param float $rotationAngle The clockwise rotation angle of the rectangle, in degrees; 0-360
      * @param float $cornerRadiusPercentage The radius of the rectangle corner rounding, as a percentage of the media or the card width
     */
-    public function __construct
-    (
-         private float $xPercentage,
-         private float $yPercentage,
-         private float $widthPercentage,
-         private float $heightPercentage,
-         private float $rotationAngle,
-         private float $cornerRadiusPercentage
+    public function __construct(
+        private float $xPercentage,
+        private float $yPercentage,
+        private float $widthPercentage,
+        private float $heightPercentage,
+        private float $rotationAngle,
+        private float $cornerRadiusPercentage,
     ) {}
 
     /**

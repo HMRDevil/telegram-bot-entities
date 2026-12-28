@@ -29,24 +29,23 @@ final class ChatPermissions
      * @param bool|null $canPinMessages Optional. True, if the user is allowed to pin messages. Ignored in public supergroups.
      * @param bool|null $canManageTopics Optional. True, if the user is allowed to create forum topics. If omitted, defaults to the value of can_pin_messages.
     */
-    public function __construct
-    (
-         private ?bool $canSendMessages = null,
-         private ?bool $canSendAudios = null,
-         private ?bool $canSendDocuments = null,
-         private ?bool $canSendPhotos = null,
-         private ?bool $canSendVideos = null,
-         private ?bool $canSendVideoNotes = null,
-         private ?bool $canSendVoiceNotes = null,
-         private ?bool $canSendPolls = null,
-         private ?bool $canSendOtherMessages = null,
-         private ?bool $canAddWebPagePreviews = null,
-         private ?bool $canReactToMessages = null,
-         private ?bool $canEditTag = null,
-         private ?bool $canChangeInfo = null,
-         private ?bool $canInviteUsers = null,
-         private ?bool $canPinMessages = null,
-         private ?bool $canManageTopics = null
+    public function __construct(
+        private ?bool $canSendMessages = null,
+        private ?bool $canSendAudios = null,
+        private ?bool $canSendDocuments = null,
+        private ?bool $canSendPhotos = null,
+        private ?bool $canSendVideos = null,
+        private ?bool $canSendVideoNotes = null,
+        private ?bool $canSendVoiceNotes = null,
+        private ?bool $canSendPolls = null,
+        private ?bool $canSendOtherMessages = null,
+        private ?bool $canAddWebPagePreviews = null,
+        private ?bool $canReactToMessages = null,
+        private ?bool $canEditTag = null,
+        private ?bool $canChangeInfo = null,
+        private ?bool $canInviteUsers = null,
+        private ?bool $canPinMessages = null,
+        private ?bool $canManageTopics = null,
     ) {}
 
     /**

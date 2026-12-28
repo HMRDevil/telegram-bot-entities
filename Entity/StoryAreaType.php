@@ -11,7 +11,7 @@ namespace Phppride\TelegramBot\Entity;
  * - StoryAreaTypeLink
  * - StoryAreaTypeWeather
  * - StoryAreaTypeUniqueGift
- * 
+ *
  * @see https://core.telegram.org/bots/api#storyareatype
  */
 interface StoryAreaType {}

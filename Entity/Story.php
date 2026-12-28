@@ -15,10 +15,9 @@ final class Story
      * @param Chat $chat Chat that posted the story
      * @param int $id Unique identifier for the story in the chat
     */
-    public function __construct
-    (
-         private Chat $chat,
-         private int $id
+    public function __construct(
+        private Chat $chat,
+        private int $id,
     ) {}
 
     /**

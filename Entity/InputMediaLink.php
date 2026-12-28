@@ -19,9 +19,8 @@ final class InputMediaLink
     /**
      * @param string $url HTTP URL of the link
     */
-    public function __construct
-    (
-         private string $url
+    public function __construct(
+        private string $url,
     ) {}
 
     /**

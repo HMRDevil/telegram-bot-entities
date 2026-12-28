@@ -19,9 +19,8 @@ final class TransactionPartnerTelegramApi
     /**
      * @param int $requestCount The number of successful requests that exceeded regular limits and were therefore billed
     */
-    public function __construct
-    (
-         private int $requestCount
+    public function __construct(
+        private int $requestCount,
     ) {}
 
     /**

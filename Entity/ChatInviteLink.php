@@ -24,19 +24,18 @@ final class ChatInviteLink
      * @param int|null $subscriptionPeriod Optional. The number of seconds the subscription will be active for before the next payment
      * @param int|null $subscriptionPrice Optional. The amount of Telegram Stars a user must pay initially and after each subsequent subscription period to be a member of the chat using the link
     */
-    public function __construct
-    (
-         private string $inviteLink,
-         private User $creator,
-         private bool $createsJoinRequest,
-         private bool $isPrimary,
-         private bool $isRevoked,
-         private ?string $name = null,
-         private ?int $expireDate = null,
-         private ?int $memberLimit = null,
-         private ?int $pendingJoinRequestCount = null,
-         private ?int $subscriptionPeriod = null,
-         private ?int $subscriptionPrice = null
+    public function __construct(
+        private string $inviteLink,
+        private User $creator,
+        private bool $createsJoinRequest,
+        private bool $isPrimary,
+        private bool $isRevoked,
+        private ?string $name = null,
+        private ?int $expireDate = null,
+        private ?int $memberLimit = null,
+        private ?int $pendingJoinRequestCount = null,
+        private ?int $subscriptionPeriod = null,
+        private ?int $subscriptionPrice = null,
     ) {}
 
     /**

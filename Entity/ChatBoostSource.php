@@ -9,7 +9,7 @@ namespace Phppride\TelegramBot\Entity;
  * - ChatBoostSourcePremium
  * - ChatBoostSourceGiftCode
  * - ChatBoostSourceGiveaway
- * 
+ *
  * @see https://core.telegram.org/bots/api#chatboostsource
  */
 interface ChatBoostSource {}

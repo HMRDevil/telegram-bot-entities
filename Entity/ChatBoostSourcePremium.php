@@ -19,9 +19,8 @@ final class ChatBoostSourcePremium
     /**
      * @param User $user User that boosted the chat
     */
-    public function __construct
-    (
-         private User $user
+    public function __construct(
+        private User $user,
     ) {}
 
     /**

@@ -23,18 +23,17 @@ final class PollMedia
      * @param Venue|null $venue Optional. Media is a venue, information about the venue
      * @param Video|null $video Optional. Media is a video, information about the video
     */
-    public function __construct
-    (
-         private ?Animation $animation = null,
-         private ?Audio $audio = null,
-         private ?Document $document = null,
-         private ?Link $link = null,
-         private ?LivePhoto $livePhoto = null,
-         private ?Location $location = null,
-         private ?array $photo = null,
-         private ?Sticker $sticker = null,
-         private ?Venue $venue = null,
-         private ?Video $video = null
+    public function __construct(
+        private ?Animation $animation = null,
+        private ?Audio $audio = null,
+        private ?Document $document = null,
+        private ?Link $link = null,
+        private ?LivePhoto $livePhoto = null,
+        private ?Location $location = null,
+        private ?array $photo = null,
+        private ?Sticker $sticker = null,
+        private ?Venue $venue = null,
+        private ?Video $video = null,
     ) {}
 
     /**

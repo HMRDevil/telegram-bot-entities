@@ -16,11 +16,10 @@ final class Birthdate
      * @param int $month Month of the user's birth; 1-12
      * @param int|null $year Optional. Year of the user's birth
     */
-    public function __construct
-    (
-         private int $day,
-         private int $month,
-         private ?int $year = null
+    public function __construct(
+        private int $day,
+        private int $month,
+        private ?int $year = null,
     ) {}
 
     /**

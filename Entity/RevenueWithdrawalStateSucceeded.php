@@ -20,10 +20,9 @@ final class RevenueWithdrawalStateSucceeded
      * @param int $date Date the withdrawal was completed in Unix time
      * @param string $url An HTTPS URL that can be used to see transaction details
     */
-    public function __construct
-    (
-         private int $date,
-         private string $url
+    public function __construct(
+        private int $date,
+        private string $url,
     ) {}
 
     /**

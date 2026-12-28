@@ -19,14 +19,13 @@ final class Game
      * @param MessageEntity[]|null $textEntities Optional. Special entities that appear in text, such as usernames, URLs, bot commands, etc.
      * @param Animation|null $animation Optional. Animation that will be displayed in the game message in chats. Upload via BotFather.
     */
-    public function __construct
-    (
-         private string $title,
-         private string $description,
-         private array $photo,
-         private ?string $text = null,
-         private ?array $textEntities = null,
-         private ?Animation $animation = null
+    public function __construct(
+        private string $title,
+        private string $description,
+        private array $photo,
+        private ?string $text = null,
+        private ?array $textEntities = null,
+        private ?Animation $animation = null,
     ) {}
 
     /**

@@ -21,16 +21,15 @@ final class User
      * @param true|null $isPremium Optional. True, if this user is a Telegram Premium user
      * @param true|null $addedToAttachmentMenu Optional. True, if this user added the bot to the attachment menu
     */
-    public function __construct
-    (
-         private int $id,
-         private bool $isBot,
-         private string $firstName,
-         private ?string $lastName = null,
-         private ?string $username = null,
-         private ?string $languageCode = null,
-         private ?true $isPremium = null,
-         private ?true $addedToAttachmentMenu = null
+    public function __construct(
+        private int $id,
+        private bool $isBot,
+        private string $firstName,
+        private ?string $lastName = null,
+        private ?string $username = null,
+        private ?string $languageCode = null,
+        private ?true $isPremium = null,
+        private ?true $addedToAttachmentMenu = null,
     ) {}
 
     /**

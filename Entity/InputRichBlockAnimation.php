@@ -20,10 +20,9 @@ final class InputRichBlockAnimation
      * @param InputMediaAnimation $animation The animation. Caption is ignored.
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private InputMediaAnimation $animation,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private InputMediaAnimation $animation,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

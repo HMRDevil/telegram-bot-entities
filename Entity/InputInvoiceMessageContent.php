@@ -33,28 +33,27 @@ final class InputInvoiceMessageContent
      * @param bool|null $sendEmailToProvider Optional. Pass True if the user's email address should be sent to the provider. Ignored for payments in Telegram Stars.
      * @param bool|null $isFlexible Optional. Pass True if the final price depends on the shipping method. Ignored for payments in Telegram Stars.
     */
-    public function __construct
-    (
-         private string $title,
-         private string $description,
-         private string $payload,
-         private string $currency,
-         private array $prices,
-         private ?string $providerToken = null,
-         private ?int $maxTipAmount = null,
-         private ?array $suggestedTipAmounts = null,
-         private ?string $providerData = null,
-         private ?string $photoUrl = null,
-         private ?int $photoSize = null,
-         private ?int $photoWidth = null,
-         private ?int $photoHeight = null,
-         private ?bool $needName = null,
-         private ?bool $needPhoneNumber = null,
-         private ?bool $needEmail = null,
-         private ?bool $needShippingAddress = null,
-         private ?bool $sendPhoneNumberToProvider = null,
-         private ?bool $sendEmailToProvider = null,
-         private ?bool $isFlexible = null
+    public function __construct(
+        private string $title,
+        private string $description,
+        private string $payload,
+        private string $currency,
+        private array $prices,
+        private ?string $providerToken = null,
+        private ?int $maxTipAmount = null,
+        private ?array $suggestedTipAmounts = null,
+        private ?string $providerData = null,
+        private ?string $photoUrl = null,
+        private ?int $photoSize = null,
+        private ?int $photoWidth = null,
+        private ?int $photoHeight = null,
+        private ?bool $needName = null,
+        private ?bool $needPhoneNumber = null,
+        private ?bool $needEmail = null,
+        private ?bool $needShippingAddress = null,
+        private ?bool $sendPhoneNumberToProvider = null,
+        private ?bool $sendEmailToProvider = null,
+        private ?bool $isFlexible = null,
     ) {}
 
     /**

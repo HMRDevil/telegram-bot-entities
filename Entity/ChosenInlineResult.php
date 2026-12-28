@@ -19,13 +19,12 @@ final class ChosenInlineResult
      * @param Location|null $location Optional. Sender location, only for bots that enabled user location requests via @BotFather or using the parameter needs_inline_query_location of the method setMySettings
      * @param string|null $inlineMessageId Optional. Identifier of the sent inline message. Available only if there is an inline keyboard attached to the message. Will also be received in callback queries and can be used to edit the message.
     */
-    public function __construct
-    (
-         private string $resultId,
-         private User $from,
-         private string $query,
-         private ?Location $location = null,
-         private ?string $inlineMessageId = null
+    public function __construct(
+        private string $resultId,
+        private User $from,
+        private string $query,
+        private ?Location $location = null,
+        private ?string $inlineMessageId = null,
     ) {}
 
     /**

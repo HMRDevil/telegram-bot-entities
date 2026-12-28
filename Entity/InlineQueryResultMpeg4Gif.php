@@ -32,22 +32,21 @@ final class InlineQueryResultMpeg4Gif
      * @param InlineKeyboardMarkup|null $replyMarkup Optional. Inline keyboard attached to the message
      * @param InputMessageContent|null $inputMessageContent Optional. Content of the message to be sent instead of the video animation
     */
-    public function __construct
-    (
-         private string $id,
-         private string $mpeg4Url,
-         private string $thumbnailUrl,
-         private ?int $mpeg4Width = null,
-         private ?int $mpeg4Height = null,
-         private ?int $mpeg4Duration = null,
-         private ?string $thumbnailMimeType = null,
-         private ?string $title = null,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $showCaptionAboveMedia = null,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null
+    public function __construct(
+        private string $id,
+        private string $mpeg4Url,
+        private string $thumbnailUrl,
+        private ?int $mpeg4Width = null,
+        private ?int $mpeg4Height = null,
+        private ?int $mpeg4Duration = null,
+        private ?string $thumbnailMimeType = null,
+        private ?string $title = null,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $showCaptionAboveMedia = null,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
     ) {}
 
     /**

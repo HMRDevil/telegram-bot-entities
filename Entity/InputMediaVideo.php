@@ -31,21 +31,20 @@ final class InputMediaVideo
      * @param bool|null $supportsStreaming Optional. Pass True if the uploaded video is suitable for streaming
      * @param bool|null $hasSpoiler Optional. Pass True if the video needs to be covered with a spoiler animation
     */
-    public function __construct
-    (
-         private string $media,
-         private ?string $thumbnail = null,
-         private ?string $cover = null,
-         private ?int $startTimestamp = null,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $showCaptionAboveMedia = null,
-         private ?int $width = null,
-         private ?int $height = null,
-         private ?int $duration = null,
-         private ?bool $supportsStreaming = null,
-         private ?bool $hasSpoiler = null
+    public function __construct(
+        private string $media,
+        private ?string $thumbnail = null,
+        private ?string $cover = null,
+        private ?int $startTimestamp = null,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $showCaptionAboveMedia = null,
+        private ?int $width = null,
+        private ?int $height = null,
+        private ?int $duration = null,
+        private ?bool $supportsStreaming = null,
+        private ?bool $hasSpoiler = null,
     ) {}
 
     /**

@@ -19,14 +19,13 @@ final class InputRichMessage
      * @param bool|null $isRtl Optional. Pass True if the rich message must be shown right-to-left
      * @param bool|null $skipEntityDetection Optional. Pass True to skip automatic detection of entities (e.g., URLs, email addresses, username mentions, hashtags, cashtags, bot commands, or phone numbers) in the text
     */
-    public function __construct
-    (
-         private ?array $blocks = null,
-         private ?string $html = null,
-         private ?string $markdown = null,
-         private ?array $media = null,
-         private ?bool $isRtl = null,
-         private ?bool $skipEntityDetection = null
+    public function __construct(
+        private ?array $blocks = null,
+        private ?string $html = null,
+        private ?string $markdown = null,
+        private ?array $media = null,
+        private ?bool $isRtl = null,
+        private ?bool $skipEntityDetection = null,
     ) {}
 
     /**

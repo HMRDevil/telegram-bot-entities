@@ -20,15 +20,14 @@ final class KeyboardButtonRequestUsers
      * @param bool|null $requestUsername Optional. Pass True to request the users' usernames
      * @param bool|null $requestPhoto Optional. Pass True to request the users' photos
     */
-    public function __construct
-    (
-         private int $requestId,
-         private ?bool $userIsBot = null,
-         private ?bool $userIsPremium = null,
-         private ?int $maxQuantity = null,
-         private ?bool $requestName = null,
-         private ?bool $requestUsername = null,
-         private ?bool $requestPhoto = null
+    public function __construct(
+        private int $requestId,
+        private ?bool $userIsBot = null,
+        private ?bool $userIsPremium = null,
+        private ?int $maxQuantity = null,
+        private ?bool $requestName = null,
+        private ?bool $requestUsername = null,
+        private ?bool $requestPhoto = null,
     ) {}
 
     /**

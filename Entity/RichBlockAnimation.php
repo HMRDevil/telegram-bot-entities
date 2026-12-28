@@ -21,11 +21,10 @@ final class RichBlockAnimation
      * @param true|null $hasSpoiler Optional. True, if the media preview is covered by a spoiler animation
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private Animation $animation,
-         private ?true $hasSpoiler = null,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private Animation $animation,
+        private ?true $hasSpoiler = null,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

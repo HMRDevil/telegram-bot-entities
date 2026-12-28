@@ -16,11 +16,10 @@ final class UniqueGiftBackdrop
      * @param UniqueGiftBackdropColors $colors Colors of the backdrop
      * @param int $rarityPerMille The number of unique gifts that receive this backdrop for every 1000 gifts upgraded
     */
-    public function __construct
-    (
-         private string $name,
-         private UniqueGiftBackdropColors $colors,
-         private int $rarityPerMille
+    public function __construct(
+        private string $name,
+        private UniqueGiftBackdropColors $colors,
+        private int $rarityPerMille,
     ) {}
 
     /**

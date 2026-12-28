@@ -25,20 +25,19 @@ final class Video
      * @param string|null $mimeType Optional. MIME type of the file as defined by the sender
      * @param int|null $fileSize Optional. File size in bytes. It can be bigger than 2^31 and some programming languages may have difficulty/silent defects in interpreting it. But it has at most 52 significant bits, so a signed 64-bit integer or double-precision float type is safe for storing this value.
     */
-    public function __construct
-    (
-         private string $fileId,
-         private string $fileUniqueId,
-         private int $width,
-         private int $height,
-         private int $duration,
-         private ?PhotoSize $thumbnail = null,
-         private ?array $cover = null,
-         private ?int $startTimestamp = null,
-         private ?array $qualities = null,
-         private ?string $fileName = null,
-         private ?string $mimeType = null,
-         private ?int $fileSize = null
+    public function __construct(
+        private string $fileId,
+        private string $fileUniqueId,
+        private int $width,
+        private int $height,
+        private int $duration,
+        private ?PhotoSize $thumbnail = null,
+        private ?array $cover = null,
+        private ?int $startTimestamp = null,
+        private ?array $qualities = null,
+        private ?string $fileName = null,
+        private ?string $mimeType = null,
+        private ?int $fileSize = null,
     ) {}
 
     /**

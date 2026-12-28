@@ -16,11 +16,10 @@ final class EncryptedCredentials
      * @param string $hash Base64-encoded data hash for data authentication
      * @param string $secret Base64-encoded secret, encrypted with the bot's public RSA key, required for data decryption
     */
-    public function __construct
-    (
-         private string $data,
-         private string $hash,
-         private string $secret
+    public function __construct(
+        private string $data,
+        private string $hash,
+        private string $secret,
     ) {}
 
     /**

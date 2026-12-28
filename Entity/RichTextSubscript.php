@@ -19,9 +19,8 @@ final class RichTextSubscript
     /**
      * @param RichText $text The text
     */
-    public function __construct
-    (
-         private RichText $text
+    public function __construct(
+        private RichText $text,
     ) {}
 
     /**

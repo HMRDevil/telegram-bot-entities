@@ -15,10 +15,9 @@ final class ForumTopicEdited
      * @param string|null $name Optional. New name of the topic, if it was edited
      * @param string|null $iconCustomEmojiId Optional. New identifier of the custom emoji shown as the topic icon, if it was edited; an empty string if the icon was removed
     */
-    public function __construct
-    (
-         private ?string $name = null,
-         private ?string $iconCustomEmojiId = null
+    public function __construct(
+        private ?string $name = null,
+        private ?string $iconCustomEmojiId = null,
     ) {}
 
     /**

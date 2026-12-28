@@ -20,10 +20,9 @@ final class RichTextMention
      * @param RichText $text The text
      * @param string $username The username
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $username
+    public function __construct(
+        private RichText $text,
+        private string $username,
     ) {}
 
     /**

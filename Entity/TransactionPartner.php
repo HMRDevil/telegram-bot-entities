@@ -13,7 +13,7 @@ namespace Phppride\TelegramBot\Entity;
  * - TransactionPartnerTelegramAds
  * - TransactionPartnerTelegramApi
  * - TransactionPartnerOther
- * 
+ *
  * @see https://core.telegram.org/bots/api#transactionpartner
  */
 interface TransactionPartner {}

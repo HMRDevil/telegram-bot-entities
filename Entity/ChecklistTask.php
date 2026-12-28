@@ -19,14 +19,13 @@ final class ChecklistTask
      * @param Chat|null $completedByChat Optional. Chat that completed the task; omitted if the task wasn't completed by a chat
      * @param int|null $completionDate Optional. Point in time (Unix timestamp) when the task was completed; 0 if the task wasn't completed
     */
-    public function __construct
-    (
-         private int $id,
-         private string $text,
-         private ?array $textEntities = null,
-         private ?User $completedByUser = null,
-         private ?Chat $completedByChat = null,
-         private ?int $completionDate = null
+    public function __construct(
+        private int $id,
+        private string $text,
+        private ?array $textEntities = null,
+        private ?User $completedByUser = null,
+        private ?Chat $completedByChat = null,
+        private ?int $completionDate = null,
     ) {}
 
     /**

@@ -21,11 +21,10 @@ final class PassportElementErrorUnspecified
      * @param string $elementHash Base64-encoded element hash
      * @param string $message Error message
     */
-    public function __construct
-    (
-         private string $type,
-         private string $elementHash,
-         private string $message
+    public function __construct(
+        private string $type,
+        private string $elementHash,
+        private string $message,
     ) {}
 
     /**

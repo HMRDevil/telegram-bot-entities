@@ -20,10 +20,9 @@ final class RichBlockCollage
      * @param RichBlock[] $blocks Elements of the collage
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private array $blocks,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private array $blocks,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

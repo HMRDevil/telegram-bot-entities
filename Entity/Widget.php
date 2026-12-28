@@ -19,14 +19,13 @@ final class Widget
      * @param string|null $publicData Optional. Public data of the widget, which is available wherever the widget is shown. All messages with a shared widget have the same public data.
      * @param string|null $chatData Optional. Data of the widget, which is specific to the message
     */
-    public function __construct
-    (
-         private string $html,
-         private ?string $id = null,
-         private ?int $width = null,
-         private ?int $height = null,
-         private ?string $publicData = null,
-         private ?string $chatData = null
+    public function __construct(
+        private string $html,
+        private ?string $id = null,
+        private ?int $width = null,
+        private ?int $height = null,
+        private ?string $publicData = null,
+        private ?string $chatData = null,
     ) {}
 
     /**

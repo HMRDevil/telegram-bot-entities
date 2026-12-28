@@ -17,12 +17,11 @@ final class UserRating
      * @param int $currentLevelRating The rating value required to get the current level
      * @param int|null $nextLevelRating Optional. The rating value required to get to the next level; omitted if the maximum level was reached
     */
-    public function __construct
-    (
-         private int $level,
-         private int $rating,
-         private int $currentLevelRating,
-         private ?int $nextLevelRating = null
+    public function __construct(
+        private int $level,
+        private int $rating,
+        private int $currentLevelRating,
+        private ?int $nextLevelRating = null,
     ) {}
 
     /**

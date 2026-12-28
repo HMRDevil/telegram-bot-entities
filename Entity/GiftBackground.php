@@ -16,11 +16,10 @@ final class GiftBackground
      * @param int $edgeColor Edge color of the background in RGB format
      * @param int $textColor Text color of the background in RGB format
     */
-    public function __construct
-    (
-         private int $centerColor,
-         private int $edgeColor,
-         private int $textColor
+    public function __construct(
+        private int $centerColor,
+        private int $edgeColor,
+        private int $textColor,
     ) {}
 
     /**

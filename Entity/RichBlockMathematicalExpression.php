@@ -19,9 +19,8 @@ final class RichBlockMathematicalExpression
     /**
      * @param string $expression The mathematical expression in LaTeX format
     */
-    public function __construct
-    (
-         private string $expression
+    public function __construct(
+        private string $expression,
     ) {}
 
     /**

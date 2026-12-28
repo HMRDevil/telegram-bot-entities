@@ -22,12 +22,11 @@ final class ChatBoostSourceGiveaway
      * @param int|null $prizeStarCount Optional. The number of Telegram Stars to be split between giveaway winners; for Telegram Star giveaways only
      * @param true|null $isUnclaimed Optional. True, if the giveaway was completed, but there was no user to win the prize
     */
-    public function __construct
-    (
-         private int $giveawayMessageId,
-         private ?User $user = null,
-         private ?int $prizeStarCount = null,
-         private ?true $isUnclaimed = null
+    public function __construct(
+        private int $giveawayMessageId,
+        private ?User $user = null,
+        private ?int $prizeStarCount = null,
+        private ?true $isUnclaimed = null,
     ) {}
 
     /**

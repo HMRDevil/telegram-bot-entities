@@ -19,14 +19,13 @@ final class InputSharedWidgetMessageContent
      * @param MessageEntity[]|null $captionEntities Optional. List of special entities that appear in the caption, which can be specified instead of parse_mode
      * @param bool|null $showCaptionAboveMedia Optional. Pass True if the caption must be shown above the widget
     */
-    public function __construct
-    (
-         private string $widgetId,
-         private ?string $chatData = null,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $showCaptionAboveMedia = null
+    public function __construct(
+        private string $widgetId,
+        private ?string $chatData = null,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $showCaptionAboveMedia = null,
     ) {}
 
     /**

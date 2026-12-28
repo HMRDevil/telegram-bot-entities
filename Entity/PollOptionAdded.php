@@ -17,12 +17,11 @@ final class PollOptionAdded
      * @param MaybeInaccessibleMessage|null $pollMessage Optional. Message containing the poll to which the option was added, if known. Note that the Message object in this field will not contain the reply_to_message field even if it itself is a reply.
      * @param MessageEntity[]|null $optionTextEntities Optional. Special entities that appear in the option_text
     */
-    public function __construct
-    (
-         private string $optionPersistentId,
-         private string $optionText,
-         private ?MaybeInaccessibleMessage $pollMessage = null,
-         private ?array $optionTextEntities = null
+    public function __construct(
+        private string $optionPersistentId,
+        private string $optionText,
+        private ?MaybeInaccessibleMessage $pollMessage = null,
+        private ?array $optionTextEntities = null,
     ) {}
 
     /**

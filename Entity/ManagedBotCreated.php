@@ -14,9 +14,8 @@ final class ManagedBotCreated
     /**
      * @param User $bot Information about the bot. The bot's token can be fetched using the method getManagedBotToken.
     */
-    public function __construct
-    (
-         private User $bot
+    public function __construct(
+        private User $bot,
     ) {}
 
     /**

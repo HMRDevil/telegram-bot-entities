@@ -20,10 +20,9 @@ final class RichTextBankCardNumber
      * @param RichText $text The text
      * @param string $bankCardNumber The bank card number
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $bankCardNumber
+    public function __construct(
+        private RichText $text,
+        private string $bankCardNumber,
     ) {}
 
     /**

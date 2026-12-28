@@ -27,17 +27,16 @@ final class InlineQueryResultVoice
      * @param InlineKeyboardMarkup|null $replyMarkup Optional. Inline keyboard attached to the message
      * @param InputMessageContent|null $inputMessageContent Optional. Content of the message to be sent instead of the voice recording
     */
-    public function __construct
-    (
-         private string $id,
-         private string $voiceUrl,
-         private string $title,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?int $voiceDuration = null,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null
+    public function __construct(
+        private string $id,
+        private string $voiceUrl,
+        private string $title,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?int $voiceDuration = null,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
     ) {}
 
     /**

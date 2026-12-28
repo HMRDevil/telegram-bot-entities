@@ -16,11 +16,10 @@ final class MessageGenerationStopped
      * @param int $draftId Unique identifier of the message draft which was stopped
      * @param int|null $messageThreadId Optional. Unique identifier of the message thread in which the message is generated
     */
-    public function __construct
-    (
-         private Chat $chat,
-         private int $draftId,
-         private ?int $messageThreadId = null
+    public function __construct(
+        private Chat $chat,
+        private int $draftId,
+        private ?int $messageThreadId = null,
     ) {}
 
     /**

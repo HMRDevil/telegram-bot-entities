@@ -19,14 +19,13 @@ final class BusinessConnection
      * @param bool $isEnabled True, if the connection is active
      * @param BusinessBotRights|null $rights Optional. Rights of the business bot
     */
-    public function __construct
-    (
-         private string $id,
-         private User $user,
-         private int $userChatId,
-         private int $date,
-         private bool $isEnabled,
-         private ?BusinessBotRights $rights = null
+    public function __construct(
+        private string $id,
+        private User $user,
+        private int $userChatId,
+        private int $date,
+        private bool $isEnabled,
+        private ?BusinessBotRights $rights = null,
     ) {}
 
     /**

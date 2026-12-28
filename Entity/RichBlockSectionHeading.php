@@ -20,10 +20,9 @@ final class RichBlockSectionHeading
      * @param RichText $text Text of the block
      * @param int $size Relative size of the text font; 1-6, 1 is the largest, 6 is the smallest
     */
-    public function __construct
-    (
-         private RichText $text,
-         private int $size
+    public function __construct(
+        private RichText $text,
+        private int $size,
     ) {}
 
     /**

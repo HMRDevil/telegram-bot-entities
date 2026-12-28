@@ -27,17 +27,16 @@ final class TransactionPartnerUser
      * @param Gift|null $gift Optional. The gift sent to the user by the bot; for “gift_purchase” transactions only
      * @param int|null $premiumSubscriptionDuration Optional. Number of months the gifted Telegram Premium subscription will be active for; for “premium_purchase” transactions only
     */
-    public function __construct
-    (
-         private string $transactionType,
-         private User $user,
-         private ?AffiliateInfo $affiliate = null,
-         private ?string $invoicePayload = null,
-         private ?int $subscriptionPeriod = null,
-         private ?array $paidMedia = null,
-         private ?string $paidMediaPayload = null,
-         private ?Gift $gift = null,
-         private ?int $premiumSubscriptionDuration = null
+    public function __construct(
+        private string $transactionType,
+        private User $user,
+        private ?AffiliateInfo $affiliate = null,
+        private ?string $invoicePayload = null,
+        private ?int $subscriptionPeriod = null,
+        private ?array $paidMedia = null,
+        private ?string $paidMediaPayload = null,
+        private ?Gift $gift = null,
+        private ?int $premiumSubscriptionDuration = null,
     ) {}
 
     /**

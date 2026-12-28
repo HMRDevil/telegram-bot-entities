@@ -20,10 +20,9 @@ final class TransactionPartnerChat
      * @param Chat $chat Information about the chat
      * @param Gift|null $gift Optional. The gift sent to the chat by the bot
     */
-    public function __construct
-    (
-         private Chat $chat,
-         private ?Gift $gift = null
+    public function __construct(
+        private Chat $chat,
+        private ?Gift $gift = null,
     ) {}
 
     /**

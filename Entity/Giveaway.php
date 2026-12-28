@@ -22,17 +22,16 @@ final class Giveaway
      * @param int|null $prizeStarCount Optional. The number of Telegram Stars to be split between giveaway winners; for Telegram Star giveaways only
      * @param int|null $premiumSubscriptionMonthCount Optional. The number of months the Telegram Premium subscription won from the giveaway will be active for; for Telegram Premium giveaways only
     */
-    public function __construct
-    (
-         private array $chats,
-         private int $winnersSelectionDate,
-         private int $winnerCount,
-         private ?true $onlyNewMembers = null,
-         private ?true $hasPublicWinners = null,
-         private ?string $prizeDescription = null,
-         private ?array $countryCodes = null,
-         private ?int $prizeStarCount = null,
-         private ?int $premiumSubscriptionMonthCount = null
+    public function __construct(
+        private array $chats,
+        private int $winnersSelectionDate,
+        private int $winnerCount,
+        private ?true $onlyNewMembers = null,
+        private ?true $hasPublicWinners = null,
+        private ?string $prizeDescription = null,
+        private ?array $countryCodes = null,
+        private ?int $prizeStarCount = null,
+        private ?int $premiumSubscriptionMonthCount = null,
     ) {}
 
     /**

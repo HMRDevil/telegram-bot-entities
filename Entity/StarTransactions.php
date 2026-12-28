@@ -14,9 +14,8 @@ final class StarTransactions
     /**
      * @param StarTransaction[] $transactions The list of transactions
     */
-    public function __construct
-    (
-         private array $transactions
+    public function __construct(
+        private array $transactions,
     ) {}
 
     /**

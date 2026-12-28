@@ -14,9 +14,8 @@ final class CommunityChatJoined
     /**
      * @param Community $community The community from which the chat was joined
     */
-    public function __construct
-    (
-         private Community $community
+    public function __construct(
+        private Community $community,
     ) {}
 
     /**

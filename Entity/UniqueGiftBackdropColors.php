@@ -17,12 +17,11 @@ final class UniqueGiftBackdropColors
      * @param int $symbolColor The color to be applied to the symbol in RGB format
      * @param int $textColor The color for the text on the backdrop in RGB format
     */
-    public function __construct
-    (
-         private int $centerColor,
-         private int $edgeColor,
-         private int $symbolColor,
-         private int $textColor
+    public function __construct(
+        private int $centerColor,
+        private int $edgeColor,
+        private int $symbolColor,
+        private int $textColor,
     ) {}
 
     /**

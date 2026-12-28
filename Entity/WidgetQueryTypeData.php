@@ -19,9 +19,8 @@ final class WidgetQueryTypeData
     /**
      * @param TonWalletCard|null $walletCard Optional. TON wallet card of the user who sent the query, if it was sent to the bot along with the query
     */
-    public function __construct
-    (
-         private ?TonWalletCard $walletCard = null
+    public function __construct(
+        private ?TonWalletCard $walletCard = null,
     ) {}
 
     /**

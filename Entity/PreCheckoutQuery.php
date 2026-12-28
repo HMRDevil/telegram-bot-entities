@@ -20,15 +20,14 @@ final class PreCheckoutQuery
      * @param string|null $shippingOptionId Optional. Identifier of the shipping option chosen by the user
      * @param OrderInfo|null $orderInfo Optional. Order information provided by the user
     */
-    public function __construct
-    (
-         private string $id,
-         private User $from,
-         private string $currency,
-         private int $totalAmount,
-         private string $invoicePayload,
-         private ?string $shippingOptionId = null,
-         private ?OrderInfo $orderInfo = null
+    public function __construct(
+        private string $id,
+        private User $from,
+        private string $currency,
+        private int $totalAmount,
+        private string $invoicePayload,
+        private ?string $shippingOptionId = null,
+        private ?OrderInfo $orderInfo = null,
     ) {}
 
     /**

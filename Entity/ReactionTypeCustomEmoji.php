@@ -19,9 +19,8 @@ final class ReactionTypeCustomEmoji
     /**
      * @param string $customEmojiId Custom emoji identifier
     */
-    public function __construct
-    (
-         private string $customEmojiId
+    public function __construct(
+        private string $customEmojiId,
     ) {}
 
     /**

@@ -20,15 +20,14 @@ final class TonNft
      * @param TonNftAttribute[]|null $attributes Optional. Attributes of the NFT
      * @param UniqueGift|null $gift Optional. The unique gift corresponding to the NFT
     */
-    public function __construct
-    (
-         private string $address,
-         private string $index,
-         private string $name,
-         private string $description,
-         private ?string $collectionAddress = null,
-         private ?array $attributes = null,
-         private ?UniqueGift $gift = null
+    public function __construct(
+        private string $address,
+        private string $index,
+        private string $name,
+        private string $description,
+        private ?string $collectionAddress = null,
+        private ?array $attributes = null,
+        private ?UniqueGift $gift = null,
     ) {}
 
     /**

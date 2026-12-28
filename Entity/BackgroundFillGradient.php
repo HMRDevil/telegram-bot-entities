@@ -21,11 +21,10 @@ final class BackgroundFillGradient
      * @param int $bottomColor Bottom color of the gradient in the RGB24 format
      * @param int $rotationAngle Clockwise rotation angle of the background fill in degrees; 0-359
     */
-    public function __construct
-    (
-         private int $topColor,
-         private int $bottomColor,
-         private int $rotationAngle
+    public function __construct(
+        private int $topColor,
+        private int $bottomColor,
+        private int $rotationAngle,
     ) {}
 
     /**

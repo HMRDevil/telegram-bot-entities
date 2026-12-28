@@ -23,18 +23,17 @@ final class EncryptedPassportElement
      * @param PassportFile|null $selfie Optional. Encrypted file with the selfie of the user holding a document, provided by the user; available if requested for “passport”, “driver_license”, “identity_card” and “internal_passport”. The file can be decrypted and verified using the accompanying EncryptedCredentials.
      * @param PassportFile[]|null $translation Optional. Array of encrypted files with translated versions of documents provided by the user; available if requested for “passport”, “driver_license”, “identity_card”, “internal_passport”, “utility_bill”, “bank_statement”, “rental_agreement”, “passport_registration” and “temporary_registration” types. Files can be decrypted and verified using the accompanying EncryptedCredentials.
     */
-    public function __construct
-    (
-         private string $type,
-         private string $hash,
-         private ?string $data = null,
-         private ?string $phoneNumber = null,
-         private ?string $email = null,
-         private ?array $files = null,
-         private ?PassportFile $frontSide = null,
-         private ?PassportFile $reverseSide = null,
-         private ?PassportFile $selfie = null,
-         private ?array $translation = null
+    public function __construct(
+        private string $type,
+        private string $hash,
+        private ?string $data = null,
+        private ?string $phoneNumber = null,
+        private ?string $email = null,
+        private ?array $files = null,
+        private ?PassportFile $frontSide = null,
+        private ?PassportFile $reverseSide = null,
+        private ?PassportFile $selfie = null,
+        private ?array $translation = null,
     ) {}
 
     /**

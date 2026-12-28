@@ -20,10 +20,9 @@ final class TransactionPartnerAffiliateProgram
      * @param int $commissionPerMille The number of Telegram Stars received by the bot for each 1000 Telegram Stars received by the affiliate program sponsor from referred users
      * @param User|null $sponsorUser Optional. Information about the bot that sponsored the affiliate program
     */
-    public function __construct
-    (
-         private int $commissionPerMille,
-         private ?User $sponsorUser = null
+    public function __construct(
+        private int $commissionPerMille,
+        private ?User $sponsorUser = null,
     ) {}
 
     /**

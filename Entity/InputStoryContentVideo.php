@@ -22,12 +22,11 @@ final class InputStoryContentVideo
      * @param float|null $coverFrameTimestamp Optional. Timestamp in seconds of the frame that will be used as the static cover for the story. Defaults to 0.0.
      * @param bool|null $isAnimation Optional. Pass True if the video has no sound
     */
-    public function __construct
-    (
-         private string $video,
-         private ?float $duration = null,
-         private ?float $coverFrameTimestamp = null,
-         private ?bool $isAnimation = null
+    public function __construct(
+        private string $video,
+        private ?float $duration = null,
+        private ?float $coverFrameTimestamp = null,
+        private ?bool $isAnimation = null,
     ) {}
 
     /**

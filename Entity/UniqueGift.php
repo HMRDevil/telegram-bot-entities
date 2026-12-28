@@ -25,20 +25,19 @@ final class UniqueGift
      * @param UniqueGiftColors|null $colors Optional. The color scheme that can be used by the gift's owner for the chat's name, replies to messages and link previews; for business account gifts and gifts that are currently on sale only
      * @param Chat|null $publisherChat Optional. Information about the chat that published the gift
     */
-    public function __construct
-    (
-         private string $giftId,
-         private string $baseName,
-         private string $name,
-         private int $number,
-         private UniqueGiftModel $model,
-         private UniqueGiftSymbol $symbol,
-         private UniqueGiftBackdrop $backdrop,
-         private ?true $isPremium = null,
-         private ?true $isBurned = null,
-         private ?true $isFromBlockchain = null,
-         private ?UniqueGiftColors $colors = null,
-         private ?Chat $publisherChat = null
+    public function __construct(
+        private string $giftId,
+        private string $baseName,
+        private string $name,
+        private int $number,
+        private UniqueGiftModel $model,
+        private UniqueGiftSymbol $symbol,
+        private UniqueGiftBackdrop $backdrop,
+        private ?true $isPremium = null,
+        private ?true $isBurned = null,
+        private ?true $isFromBlockchain = null,
+        private ?UniqueGiftColors $colors = null,
+        private ?Chat $publisherChat = null,
     ) {}
 
     /**

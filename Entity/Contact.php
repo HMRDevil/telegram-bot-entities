@@ -18,13 +18,12 @@ final class Contact
      * @param int|null $userId Optional. Contact's user identifier in Telegram. This number may have more than 32 significant bits and some programming languages may have difficulty/silent defects in interpreting it. But it has at most 52 significant bits, so a 64-bit integer or double-precision float type is safe for storing this identifier.
      * @param string|null $vcard Optional. Additional data about the contact in the form of a vCard
     */
-    public function __construct
-    (
-         private string $phoneNumber,
-         private string $firstName,
-         private ?string $lastName = null,
-         private ?int $userId = null,
-         private ?string $vcard = null
+    public function __construct(
+        private string $phoneNumber,
+        private string $firstName,
+        private ?string $lastName = null,
+        private ?int $userId = null,
+        private ?string $vcard = null,
     ) {}
 
     /**

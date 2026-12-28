@@ -20,10 +20,9 @@ final class InputRichBlockPhoto
      * @param InputMediaPhoto $photo The photo. Caption is ignored.
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private InputMediaPhoto $photo,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private InputMediaPhoto $photo,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

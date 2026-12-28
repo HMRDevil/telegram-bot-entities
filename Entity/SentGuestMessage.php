@@ -14,9 +14,8 @@ final class SentGuestMessage
     /**
      * @param string $inlineMessageId Identifier of the sent inline message
     */
-    public function __construct
-    (
-         private string $inlineMessageId
+    public function __construct(
+        private string $inlineMessageId,
     ) {}
 
     /**

@@ -18,13 +18,12 @@ final class Checklist
      * @param true|null $othersCanAddTasks Optional. True, if users other than the creator of the list can add tasks to the list
      * @param true|null $othersCanMarkTasksAsDone Optional. True, if users other than the creator of the list can mark tasks as done or not done
     */
-    public function __construct
-    (
-         private string $title,
-         private array $tasks,
-         private ?array $titleEntities = null,
-         private ?true $othersCanAddTasks = null,
-         private ?true $othersCanMarkTasksAsDone = null
+    public function __construct(
+        private string $title,
+        private array $tasks,
+        private ?array $titleEntities = null,
+        private ?true $othersCanAddTasks = null,
+        private ?true $othersCanMarkTasksAsDone = null,
     ) {}
 
     /**

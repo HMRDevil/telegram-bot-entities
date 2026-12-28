@@ -22,12 +22,11 @@ final class InlineQueryResultCachedSticker
      * @param InlineKeyboardMarkup|null $replyMarkup Optional. Inline keyboard attached to the message
      * @param InputMessageContent|null $inputMessageContent Optional. Content of the message to be sent instead of the sticker
     */
-    public function __construct
-    (
-         private string $id,
-         private string $stickerFileId,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null
+    public function __construct(
+        private string $id,
+        private string $stickerFileId,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
     ) {}
 
     /**

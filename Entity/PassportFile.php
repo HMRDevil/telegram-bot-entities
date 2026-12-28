@@ -17,12 +17,11 @@ final class PassportFile
      * @param int $fileSize File size in bytes
      * @param int $fileDate Unix time when the file was uploaded
     */
-    public function __construct
-    (
-         private string $fileId,
-         private string $fileUniqueId,
-         private int $fileSize,
-         private int $fileDate
+    public function __construct(
+        private string $fileId,
+        private string $fileUniqueId,
+        private int $fileSize,
+        private int $fileDate,
     ) {}
 
     /**

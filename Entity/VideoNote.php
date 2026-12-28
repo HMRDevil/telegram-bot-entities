@@ -19,14 +19,13 @@ final class VideoNote
      * @param PhotoSize|null $thumbnail Optional. Video thumbnail
      * @param int|null $fileSize Optional. File size in bytes
     */
-    public function __construct
-    (
-         private string $fileId,
-         private string $fileUniqueId,
-         private int $length,
-         private int $duration,
-         private ?PhotoSize $thumbnail = null,
-         private ?int $fileSize = null
+    public function __construct(
+        private string $fileId,
+        private string $fileUniqueId,
+        private int $length,
+        private int $duration,
+        private ?PhotoSize $thumbnail = null,
+        private ?int $fileSize = null,
     ) {}
 
     /**

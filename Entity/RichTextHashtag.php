@@ -20,10 +20,9 @@ final class RichTextHashtag
      * @param RichText $text The text
      * @param string $hashtag The hashtag
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $hashtag
+    public function __construct(
+        private RichText $text,
+        private string $hashtag,
     ) {}
 
     /**

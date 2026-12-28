@@ -20,10 +20,9 @@ final class RichBlockBlockQuotation
      * @param RichBlock[] $blocks Content of the block
      * @param RichText|null $credit Optional. Credit of the block
     */
-    public function __construct
-    (
-         private array $blocks,
-         private ?RichText $credit = null
+    public function __construct(
+        private array $blocks,
+        private ?RichText $credit = null,
     ) {}
 
     /**

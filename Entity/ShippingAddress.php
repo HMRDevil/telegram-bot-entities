@@ -19,14 +19,13 @@ final class ShippingAddress
      * @param string $streetLine2 Second line for the address
      * @param string $postCode Address post code
     */
-    public function __construct
-    (
-         private string $countryCode,
-         private string $state,
-         private string $city,
-         private string $streetLine1,
-         private string $streetLine2,
-         private string $postCode
+    public function __construct(
+        private string $countryCode,
+        private string $state,
+        private string $city,
+        private string $streetLine1,
+        private string $streetLine2,
+        private string $postCode,
     ) {}
 
     /**

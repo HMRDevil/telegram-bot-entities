@@ -20,10 +20,9 @@ final class InputRichBlockDocument
      * @param InputMediaDocument $document The document. Caption is ignored.
      * @param RichBlockCaption|null $caption Optional. Caption of the block
     */
-    public function __construct
-    (
-         private InputMediaDocument $document,
-         private ?RichBlockCaption $caption = null
+    public function __construct(
+        private InputMediaDocument $document,
+        private ?RichBlockCaption $caption = null,
     ) {}
 
     /**

@@ -20,10 +20,9 @@ final class RichTextEmailAddress
      * @param RichText $text The text
      * @param string $emailAddress The email address
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $emailAddress
+    public function __construct(
+        private RichText $text,
+        private string $emailAddress,
     ) {}
 
     /**

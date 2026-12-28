@@ -21,11 +21,10 @@ final class ChatMemberMember
      * @param string|null $tag Optional. Tag of the member
      * @param int|null $untilDate Optional. Date when the user's subscription will expire; Unix time
     */
-    public function __construct
-    (
-         private User $user,
-         private ?string $tag = null,
-         private ?int $untilDate = null
+    public function __construct(
+        private User $user,
+        private ?string $tag = null,
+        private ?int $untilDate = null,
     ) {}
 
     /**

@@ -16,11 +16,10 @@ final class ShippingOption
      * @param string $title Option title
      * @param LabeledPrice[] $prices List of price portions
     */
-    public function __construct
-    (
-         private string $id,
-         private string $title,
-         private array $prices
+    public function __construct(
+        private string $id,
+        private string $title,
+        private array $prices,
     ) {}
 
     /**

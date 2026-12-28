@@ -31,26 +31,25 @@ final class ChatAdministratorRights
      * @param bool|null $canManageDirectMessages Optional. True, if the administrator can manage direct messages of the channel and decline suggested posts; for channels only
      * @param bool|null $canManageTags Optional. True, if the administrator can edit the tags of regular members; for groups and supergroups only
     */
-    public function __construct
-    (
-         private bool $isAnonymous,
-         private bool $canManageChat,
-         private bool $canDeleteMessages,
-         private bool $canManageVideoChats,
-         private bool $canRestrictMembers,
-         private bool $canPromoteMembers,
-         private bool $canChangeInfo,
-         private bool $canInviteUsers,
-         private bool $canPostStories,
-         private bool $canEditStories,
-         private bool $canDeleteStories,
-         private bool $canSendWelcomeMessages,
-         private ?bool $canPostMessages = null,
-         private ?bool $canEditMessages = null,
-         private ?bool $canPinMessages = null,
-         private ?bool $canManageTopics = null,
-         private ?bool $canManageDirectMessages = null,
-         private ?bool $canManageTags = null
+    public function __construct(
+        private bool $isAnonymous,
+        private bool $canManageChat,
+        private bool $canDeleteMessages,
+        private bool $canManageVideoChats,
+        private bool $canRestrictMembers,
+        private bool $canPromoteMembers,
+        private bool $canChangeInfo,
+        private bool $canInviteUsers,
+        private bool $canPostStories,
+        private bool $canEditStories,
+        private bool $canDeleteStories,
+        private bool $canSendWelcomeMessages,
+        private ?bool $canPostMessages = null,
+        private ?bool $canEditMessages = null,
+        private ?bool $canPinMessages = null,
+        private ?bool $canManageTopics = null,
+        private ?bool $canManageDirectMessages = null,
+        private ?bool $canManageTags = null,
     ) {}
 
     /**

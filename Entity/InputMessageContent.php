@@ -14,7 +14,7 @@ namespace Phppride\TelegramBot\Entity;
  * - InputInvoiceMessageContent
  * - InputWidgetMessageContent
  * - InputSharedWidgetMessageContent
- * 
+ *
  * @see https://core.telegram.org/bots/api#inputmessagecontent
  */
 interface InputMessageContent {}

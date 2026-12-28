@@ -21,11 +21,10 @@ final class StoryAreaTypeLocation
      * @param float $longitude Location longitude in degrees
      * @param LocationAddress|null $address Optional. Address of the location
     */
-    public function __construct
-    (
-         private float $latitude,
-         private float $longitude,
-         private ?LocationAddress $address = null
+    public function __construct(
+        private float $latitude,
+        private float $longitude,
+        private ?LocationAddress $address = null,
     ) {}
 
     /**

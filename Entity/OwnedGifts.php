@@ -16,11 +16,10 @@ final class OwnedGifts
      * @param OwnedGift[] $gifts The list of gifts
      * @param string|null $nextOffset Optional. Offset for the next request. If empty, then there are no more results.
     */
-    public function __construct
-    (
-         private int $totalCount,
-         private array $gifts,
-         private ?string $nextOffset = null
+    public function __construct(
+        private int $totalCount,
+        private array $gifts,
+        private ?string $nextOffset = null,
     ) {}
 
     /**

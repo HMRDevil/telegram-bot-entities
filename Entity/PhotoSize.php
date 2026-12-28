@@ -18,13 +18,12 @@ final class PhotoSize
      * @param int $height Photo height
      * @param int|null $fileSize Optional. File size in bytes
     */
-    public function __construct
-    (
-         private string $fileId,
-         private string $fileUniqueId,
-         private int $width,
-         private int $height,
-         private ?int $fileSize = null
+    public function __construct(
+        private string $fileId,
+        private string $fileUniqueId,
+        private int $width,
+        private int $height,
+        private ?int $fileSize = null,
     ) {}
 
     /**

@@ -21,16 +21,15 @@ final class Chat
      * @param true|null $isForum Optional. True, if the supergroup chat is a forum (has topics enabled)
      * @param true|null $isDirectMessages Optional. True, if the chat is the direct messages chat of a channel
     */
-    public function __construct
-    (
-         private int $id,
-         private string $type,
-         private ?string $title = null,
-         private ?string $username = null,
-         private ?string $firstName = null,
-         private ?string $lastName = null,
-         private ?true $isForum = null,
-         private ?true $isDirectMessages = null
+    public function __construct(
+        private int $id,
+        private string $type,
+        private ?string $title = null,
+        private ?string $username = null,
+        private ?string $firstName = null,
+        private ?string $lastName = null,
+        private ?true $isForum = null,
+        private ?true $isDirectMessages = null,
     ) {}
 
     /**

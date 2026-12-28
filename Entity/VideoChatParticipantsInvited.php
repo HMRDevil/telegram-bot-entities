@@ -14,9 +14,8 @@ final class VideoChatParticipantsInvited
     /**
      * @param User[] $users New members that were invited to the video chat
     */
-    public function __construct
-    (
-         private array $users
+    public function __construct(
+        private array $users,
     ) {}
 
     /**

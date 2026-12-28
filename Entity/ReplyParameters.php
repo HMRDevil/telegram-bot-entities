@@ -24,19 +24,18 @@ final class ReplyParameters
      * @param int|null $checklistTaskId Optional. Identifier of the specific checklist task to be replied to
      * @param string|null $pollOptionId Optional. Persistent identifier of the specific poll option to be replied to
     */
-    public function __construct
-    (
-         private ?int $messageId = null,
-         private int|string|null $chatId = null,
-         private ?int $ephemeralMessageId = null,
-         private ?bool $allowSendingWithoutReply = null,
-         private ?string $quote = null,
-         private ?string $quoteParseMode = null,
-         private ?array $quoteEntities = null,
-         private ?array $quoteRichTexts = null,
-         private ?int $quotePosition = null,
-         private ?int $checklistTaskId = null,
-         private ?string $pollOptionId = null
+    public function __construct(
+        private ?int $messageId = null,
+        private int|string|null $chatId = null,
+        private ?int $ephemeralMessageId = null,
+        private ?bool $allowSendingWithoutReply = null,
+        private ?string $quote = null,
+        private ?string $quoteParseMode = null,
+        private ?array $quoteEntities = null,
+        private ?array $quoteRichTexts = null,
+        private ?int $quotePosition = null,
+        private ?int $checklistTaskId = null,
+        private ?string $pollOptionId = null,
     ) {}
 
     /**

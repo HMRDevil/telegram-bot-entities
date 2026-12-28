@@ -20,10 +20,9 @@ final class WidgetQueryTypeSentTransaction
      * @param WidgetQueryWallet $wallet The wallet from which the transaction was sent
      * @param string $msgHash Value of msg_hash of the transaction
     */
-    public function __construct
-    (
-         private WidgetQueryWallet $wallet,
-         private string $msgHash
+    public function __construct(
+        private WidgetQueryWallet $wallet,
+        private string $msgHash,
     ) {}
 
     /**

@@ -19,9 +19,8 @@ final class PaidMediaPhoto
     /**
      * @param PhotoSize[] $photo The photo
     */
-    public function __construct
-    (
-         private array $photo
+    public function __construct(
+        private array $photo,
     ) {}
 
     /**

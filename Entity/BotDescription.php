@@ -14,9 +14,8 @@ final class BotDescription
     /**
      * @param string $description The bot's description
     */
-    public function __construct
-    (
-         private string $description
+    public function __construct(
+        private string $description,
     ) {}
 
     /**

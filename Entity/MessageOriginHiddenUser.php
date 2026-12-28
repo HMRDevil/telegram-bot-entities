@@ -20,10 +20,9 @@ final class MessageOriginHiddenUser
      * @param int $date Date the message was sent originally in Unix time
      * @param string $senderUserName Name of the user that sent the message originally
     */
-    public function __construct
-    (
-         private int $date,
-         private string $senderUserName
+    public function __construct(
+        private int $date,
+        private string $senderUserName,
     ) {}
 
     /**

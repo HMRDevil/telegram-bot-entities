@@ -19,14 +19,13 @@ final class UniqueGiftColors
      * @param int $darkThemeMainColor Main color used in dark themes; RGB format
      * @param Integer[] $darkThemeOtherColors List of 1-3 additional colors used in dark themes; RGB format
     */
-    public function __construct
-    (
-         private string $modelCustomEmojiId,
-         private string $symbolCustomEmojiId,
-         private int $lightThemeMainColor,
-         private array $lightThemeOtherColors,
-         private int $darkThemeMainColor,
-         private array $darkThemeOtherColors
+    public function __construct(
+        private string $modelCustomEmojiId,
+        private string $symbolCustomEmojiId,
+        private int $lightThemeMainColor,
+        private array $lightThemeOtherColors,
+        private int $darkThemeMainColor,
+        private array $darkThemeOtherColors,
     ) {}
 
     /**

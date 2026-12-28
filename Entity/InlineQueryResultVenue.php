@@ -32,22 +32,21 @@ final class InlineQueryResultVenue
      * @param int|null $thumbnailWidth Optional. Thumbnail width
      * @param int|null $thumbnailHeight Optional. Thumbnail height
     */
-    public function __construct
-    (
-         private string $id,
-         private float $latitude,
-         private float $longitude,
-         private string $title,
-         private string $address,
-         private ?string $foursquareId = null,
-         private ?string $foursquareType = null,
-         private ?string $googlePlaceId = null,
-         private ?string $googlePlaceType = null,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null,
-         private ?string $thumbnailUrl = null,
-         private ?int $thumbnailWidth = null,
-         private ?int $thumbnailHeight = null
+    public function __construct(
+        private string $id,
+        private float $latitude,
+        private float $longitude,
+        private string $title,
+        private string $address,
+        private ?string $foursquareId = null,
+        private ?string $foursquareType = null,
+        private ?string $googlePlaceId = null,
+        private ?string $googlePlaceType = null,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
+        private ?string $thumbnailUrl = null,
+        private ?int $thumbnailWidth = null,
+        private ?int $thumbnailHeight = null,
     ) {}
 
     /**

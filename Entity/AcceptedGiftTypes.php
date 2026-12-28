@@ -18,13 +18,12 @@ final class AcceptedGiftTypes
      * @param bool $premiumSubscription True, if a Telegram Premium subscription is accepted
      * @param bool $giftsFromChannels True, if transfers of unique gifts from channels are accepted
     */
-    public function __construct
-    (
-         private bool $unlimitedGifts,
-         private bool $limitedGifts,
-         private bool $uniqueGifts,
-         private bool $premiumSubscription,
-         private bool $giftsFromChannels
+    public function __construct(
+        private bool $unlimitedGifts,
+        private bool $limitedGifts,
+        private bool $uniqueGifts,
+        private bool $premiumSubscription,
+        private bool $giftsFromChannels,
     ) {}
 
     /**

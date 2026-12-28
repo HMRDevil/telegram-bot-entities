@@ -26,16 +26,15 @@ final class InputMediaAudio
      * @param string|null $performer Optional. Performer of the audio
      * @param string|null $title Optional. Title of the audio
     */
-    public function __construct
-    (
-         private string $media,
-         private ?string $thumbnail = null,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?int $duration = null,
-         private ?string $performer = null,
-         private ?string $title = null
+    public function __construct(
+        private string $media,
+        private ?string $thumbnail = null,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?int $duration = null,
+        private ?string $performer = null,
+        private ?string $title = null,
     ) {}
 
     /**

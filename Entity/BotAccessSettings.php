@@ -15,10 +15,9 @@ final class BotAccessSettings
      * @param bool $isAccessRestricted True, if only selected users can access the bot. The bot's owner can always access it.
      * @param User[]|null $addedUsers Optional. The list of other users who have access to the bot if the access is restricted
     */
-    public function __construct
-    (
-         private bool $isAccessRestricted,
-         private ?array $addedUsers = null
+    public function __construct(
+        private bool $isAccessRestricted,
+        private ?array $addedUsers = null,
     ) {}
 
     /**

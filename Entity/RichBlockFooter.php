@@ -19,9 +19,8 @@ final class RichBlockFooter
     /**
      * @param RichText $text Text of the block
     */
-    public function __construct
-    (
-         private RichText $text
+    public function __construct(
+        private RichText $text,
     ) {}
 
     /**

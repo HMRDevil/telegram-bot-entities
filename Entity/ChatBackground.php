@@ -14,9 +14,8 @@ final class ChatBackground
     /**
      * @param BackgroundType $type Type of the background
     */
-    public function __construct
-    (
-         private BackgroundType $type
+    public function __construct(
+        private BackgroundType $type,
     ) {}
 
     /**

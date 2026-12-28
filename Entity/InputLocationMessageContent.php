@@ -19,14 +19,13 @@ final class InputLocationMessageContent
      * @param int|null $heading Optional. For live locations, a direction in which the user is moving, in degrees. Must be between 1 and 360 if specified.
      * @param int|null $proximityAlertRadius Optional. For live locations, a maximum distance for proximity alerts about approaching another chat member, in meters. Must be between 1 and 100000 if specified.
     */
-    public function __construct
-    (
-         private float $latitude,
-         private float $longitude,
-         private ?float $horizontalAccuracy = null,
-         private ?int $livePeriod = null,
-         private ?int $heading = null,
-         private ?int $proximityAlertRadius = null
+    public function __construct(
+        private float $latitude,
+        private float $longitude,
+        private ?float $horizontalAccuracy = null,
+        private ?int $livePeriod = null,
+        private ?int $heading = null,
+        private ?int $proximityAlertRadius = null,
     ) {}
 
     /**

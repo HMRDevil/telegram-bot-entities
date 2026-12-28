@@ -17,12 +17,11 @@ final class ShippingQuery
      * @param string $invoicePayload Bot-specified invoice payload
      * @param ShippingAddress $shippingAddress User-specified shipping address
     */
-    public function __construct
-    (
-         private string $id,
-         private User $from,
-         private string $invoicePayload,
-         private ShippingAddress $shippingAddress
+    public function __construct(
+        private string $id,
+        private User $from,
+        private string $invoicePayload,
+        private ShippingAddress $shippingAddress,
     ) {}
 
     /**

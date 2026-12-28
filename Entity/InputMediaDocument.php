@@ -24,14 +24,13 @@ final class InputMediaDocument
      * @param MessageEntity[]|null $captionEntities Optional. List of special entities that appear in the caption, which can be specified instead of parse_mode
      * @param bool|null $disableContentTypeDetection Optional. Disables automatic server-side content type detection for files uploaded using multipart/form-data. Always True, if the document is sent as part of an album.
     */
-    public function __construct
-    (
-         private string $media,
-         private ?string $thumbnail = null,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $disableContentTypeDetection = null
+    public function __construct(
+        private string $media,
+        private ?string $thumbnail = null,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $disableContentTypeDetection = null,
     ) {}
 
     /**

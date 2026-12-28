@@ -20,10 +20,9 @@ final class RichTextCashtag
      * @param RichText $text The text
      * @param string $cashtag The cashtag
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $cashtag
+    public function __construct(
+        private RichText $text,
+        private string $cashtag,
     ) {}
 
     /**

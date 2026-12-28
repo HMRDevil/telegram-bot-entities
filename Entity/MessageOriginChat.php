@@ -21,11 +21,10 @@ final class MessageOriginChat
      * @param Chat $senderChat Chat that sent the message originally
      * @param string|null $authorSignature Optional. For messages originally sent by an anonymous chat administrator, original message author signature
     */
-    public function __construct
-    (
-         private int $date,
-         private Chat $senderChat,
-         private ?string $authorSignature = null
+    public function __construct(
+        private int $date,
+        private Chat $senderChat,
+        private ?string $authorSignature = null,
     ) {}
 
     /**

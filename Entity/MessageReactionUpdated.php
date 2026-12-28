@@ -20,15 +20,14 @@ final class MessageReactionUpdated
      * @param User|null $user Optional. The user that changed the reaction, if the user isn't anonymous
      * @param Chat|null $actorChat Optional. The chat on behalf of which the reaction was changed, if the user is anonymous
     */
-    public function __construct
-    (
-         private Chat $chat,
-         private int $messageId,
-         private int $date,
-         private array $oldReaction,
-         private array $newReaction,
-         private ?User $user = null,
-         private ?Chat $actorChat = null
+    public function __construct(
+        private Chat $chat,
+        private int $messageId,
+        private int $date,
+        private array $oldReaction,
+        private array $newReaction,
+        private ?User $user = null,
+        private ?Chat $actorChat = null,
     ) {}
 
     /**

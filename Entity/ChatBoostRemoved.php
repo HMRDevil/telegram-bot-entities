@@ -17,12 +17,11 @@ final class ChatBoostRemoved
      * @param int $removeDate Point in time (Unix timestamp) when the boost was removed
      * @param ChatBoostSource $source Source of the removed boost
     */
-    public function __construct
-    (
-         private Chat $chat,
-         private string $boostId,
-         private int $removeDate,
-         private ChatBoostSource $source
+    public function __construct(
+        private Chat $chat,
+        private string $boostId,
+        private int $removeDate,
+        private ChatBoostSource $source,
     ) {}
 
     /**

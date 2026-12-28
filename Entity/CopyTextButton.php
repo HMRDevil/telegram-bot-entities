@@ -14,9 +14,8 @@ final class CopyTextButton
     /**
      * @param string $text The text to be copied to the clipboard; 1-256 characters
     */
-    public function __construct
-    (
-         private string $text
+    public function __construct(
+        private string $text,
     ) {}
 
     /**

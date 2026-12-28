@@ -32,22 +32,21 @@ final class InlineQueryResultGif
      * @param InlineKeyboardMarkup|null $replyMarkup Optional. Inline keyboard attached to the message
      * @param InputMessageContent|null $inputMessageContent Optional. Content of the message to be sent instead of the GIF animation
     */
-    public function __construct
-    (
-         private string $id,
-         private string $gifUrl,
-         private string $thumbnailUrl,
-         private ?int $gifWidth = null,
-         private ?int $gifHeight = null,
-         private ?int $gifDuration = null,
-         private ?string $thumbnailMimeType = null,
-         private ?string $title = null,
-         private ?string $caption = null,
-         private ?string $parseMode = null,
-         private ?array $captionEntities = null,
-         private ?bool $showCaptionAboveMedia = null,
-         private ?InlineKeyboardMarkup $replyMarkup = null,
-         private ?InputMessageContent $inputMessageContent = null
+    public function __construct(
+        private string $id,
+        private string $gifUrl,
+        private string $thumbnailUrl,
+        private ?int $gifWidth = null,
+        private ?int $gifHeight = null,
+        private ?int $gifDuration = null,
+        private ?string $thumbnailMimeType = null,
+        private ?string $title = null,
+        private ?string $caption = null,
+        private ?string $parseMode = null,
+        private ?array $captionEntities = null,
+        private ?bool $showCaptionAboveMedia = null,
+        private ?InlineKeyboardMarkup $replyMarkup = null,
+        private ?InputMessageContent $inputMessageContent = null,
     ) {}
 
     /**

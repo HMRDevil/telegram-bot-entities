@@ -21,16 +21,15 @@ final class PollOption
      * @param Chat|null $addedByChat Optional. Chat that added the option; omitted if the option wasn't added by a chat after poll creation
      * @param int|null $additionDate Optional. Point in time (Unix timestamp) when the option was added; omitted if the option existed in the original poll
     */
-    public function __construct
-    (
-         private string $persistentId,
-         private string $text,
-         private int $voterCount,
-         private ?array $textEntities = null,
-         private ?PollMedia $media = null,
-         private ?User $addedByUser = null,
-         private ?Chat $addedByChat = null,
-         private ?int $additionDate = null
+    public function __construct(
+        private string $persistentId,
+        private string $text,
+        private int $voterCount,
+        private ?array $textEntities = null,
+        private ?PollMedia $media = null,
+        private ?User $addedByUser = null,
+        private ?Chat $addedByChat = null,
+        private ?int $additionDate = null,
     ) {}
 
     /**

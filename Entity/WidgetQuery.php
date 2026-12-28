@@ -23,18 +23,17 @@ final class WidgetQuery
      * @param string|null $chatType Optional. For widgets in inline messages, type of the chat to which the message was sent. Can be either “sender” for a private chat with the inline query sender, “private”, “group”, “supergroup”, or “channel”.
      * @param string|null $widgetId Optional. Unique identifier of the shared widget, which sent the query; omitted if the widget isn't shared
     */
-    public function __construct
-    (
-         private string $id,
-         private User $from,
-         private string $chatInstance,
-         private WidgetQueryType $type,
-         private string $data,
-         private ?Chat $chat = null,
-         private ?int $messageId = null,
-         private ?string $inlineMessageId = null,
-         private ?string $chatType = null,
-         private ?string $widgetId = null
+    public function __construct(
+        private string $id,
+        private User $from,
+        private string $chatInstance,
+        private WidgetQueryType $type,
+        private string $data,
+        private ?Chat $chat = null,
+        private ?int $messageId = null,
+        private ?string $inlineMessageId = null,
+        private ?string $chatType = null,
+        private ?string $widgetId = null,
     ) {}
 
     /**

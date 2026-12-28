@@ -17,12 +17,11 @@ final class TonWalletCard
      * @param TonWalletCardSticker[] $stickers Stickers placed on the card
      * @param string|null $backgroundNftAddress Optional. Address of the NFT of one of the stickers, whose colors must be used for the card background; omitted if the default background must be used
     */
-    public function __construct
-    (
-         private string $address,
-         private string $amount,
-         private array $stickers,
-         private ?string $backgroundNftAddress = null
+    public function __construct(
+        private string $address,
+        private string $amount,
+        private array $stickers,
+        private ?string $backgroundNftAddress = null,
     ) {}
 
     /**

@@ -20,10 +20,9 @@ final class RichTextTonAddress
      * @param RichText $text Text of the address
      * @param string $address The address
     */
-    public function __construct
-    (
-         private RichText $text,
-         private string $address
+    public function __construct(
+        private RichText $text,
+        private string $address,
     ) {}
 
     /**

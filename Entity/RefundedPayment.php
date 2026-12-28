@@ -18,13 +18,12 @@ final class RefundedPayment
      * @param string $telegramPaymentChargeId Telegram payment identifier
      * @param string|null $providerPaymentChargeId Optional. Provider payment identifier
     */
-    public function __construct
-    (
-         private string $currency,
-         private int $totalAmount,
-         private string $invoicePayload,
-         private string $telegramPaymentChargeId,
-         private ?string $providerPaymentChargeId = null
+    public function __construct(
+        private string $currency,
+        private int $totalAmount,
+        private string $invoicePayload,
+        private string $telegramPaymentChargeId,
+        private ?string $providerPaymentChargeId = null,
     ) {}
 
     /**
