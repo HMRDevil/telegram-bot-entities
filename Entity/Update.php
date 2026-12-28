@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Phppride\TelegramBot\Entity;
 
+use InvalidArgumentException;
+
 /**
  * This object represents an incoming update.At most one of the optional fields can be present in any given update.
  *
@@ -42,6 +44,8 @@ final class Update
      * @param ManagedBotUpdated|null $managedBot Optional. A new bot was created to be managed by the bot, or the token or owner of a managed bot was changed
      * @param BotSubscriptionUpdated|null $subscription Optional. User payment subscription has changed
      * @param MessageGenerationStopped|null $stoppedMessageGeneration Optional. A user asked the bot to stop the generation of a message
+     *
+     * @throws InvalidArgumentException If the update contains more than one optional field.
     */
     public function __construct(
         private int $updateId,
@@ -108,7 +112,7 @@ final class Update
         ], static fn(?object $payload): bool => $payload !== null);
 
         if (count($payloads) > 1) {
-            throw new \InvalidArgumentException(
+            throw new InvalidArgumentException(
                 'At most one of the optional fields can be present in any given update.',
             );
         }
