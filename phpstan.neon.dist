@@ -3,4 +3,3 @@ parameters:
 	phpVersion: 80200
 	paths:
 		- Entity
-		- Tests

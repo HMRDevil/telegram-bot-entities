@@ -74,7 +74,45 @@ final class Update
         private ?ManagedBotUpdated $managedBot = null,
         private ?BotSubscriptionUpdated $subscription = null,
         private ?MessageGenerationStopped $stoppedMessageGeneration = null,
-    ) {}
+    ) {
+        $payloads = array_filter([
+            $message,
+            $editedMessage,
+            $channelPost,
+            $editedChannelPost,
+            $businessConnection,
+            $businessMessage,
+            $editedBusinessMessage,
+            $deletedBusinessMessages,
+            $guestMessage,
+            $messageReaction,
+            $messageReactionCount,
+            $inlineQuery,
+            $chosenInlineResult,
+            $callbackQuery,
+            $widgetQuery,
+            $sharedWidgetQuery,
+            $shippingQuery,
+            $preCheckoutQuery,
+            $purchasedPaidMedia,
+            $poll,
+            $pollAnswer,
+            $myChatMember,
+            $chatMember,
+            $chatJoinRequest,
+            $chatBoost,
+            $removedChatBoost,
+            $managedBot,
+            $subscription,
+            $stoppedMessageGeneration,
+        ], static fn (?object $payload): bool => $payload !== null);
+
+        if (count($payloads) > 1) {
+            throw new \InvalidArgumentException(
+                'At most one of the optional fields can be present in any given update.'
+            );
+        }
+    }
 
     /**
      * @return int
