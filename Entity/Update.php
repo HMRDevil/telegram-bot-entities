@@ -105,11 +105,11 @@ final class Update
             $managedBot,
             $subscription,
             $stoppedMessageGeneration,
-        ], static fn (?object $payload): bool => $payload !== null);
+        ], static fn(?object $payload): bool => $payload !== null);
 
         if (count($payloads) > 1) {
             throw new \InvalidArgumentException(
-                'At most one of the optional fields can be present in any given update.'
+                'At most one of the optional fields can be present in any given update.',
             );
         }
     }
