@@ -1,5 +1,14 @@
 parameters:
-	level: max
-	phpVersion: 80200
-	paths:
-		- Entity
+    level: max
+    phpVersion: 80200
+    paths:
+        - Entity
+        - Tests
+
+    checkDynamicProperties: true
+    reportUnmatchedIgnoredErrors: false
+
+    ignoreErrors:
+        - { identifier: missingType.iterableValue, path: Tests/* }
+        - { identifier: missingType.generics, path: Tests/* }
+        - { identifier: argument.type, message: '#Parameter .* expects .*, mixed given#', path: Tests/* }
