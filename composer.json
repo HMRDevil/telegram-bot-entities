@@ -1,6 +1,7 @@
 {
     "name": "phppride/telegram-bot-entities",
     "type": "library",
+    "description": "A library of entities for Telegram bots",
     "license": "MIT",
     "authors": [
         {
