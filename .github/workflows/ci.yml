@@ -40,6 +40,7 @@ jobs:
   cs-check:
     name: 2. PHP-CS-Fixer
     needs: phpstan
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
 
     steps:
@@ -86,6 +87,7 @@ jobs:
   phpunit:
     name: 3. PHPUnit (PHP ${{ matrix.php }}, ${{ matrix.dependencies }})
     needs: cs-check
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
 
     strategy:
