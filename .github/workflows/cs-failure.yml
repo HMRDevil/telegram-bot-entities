@@ -30,7 +30,7 @@ jobs:
         if: ${{ steps.download.outcome == 'success' }}
         uses: actions/create-github-app-token@v2
         with:
-          app-id: ${{ secrets.APP_ID }}
+          client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
 
       - name: Comment PR on code style status

@@ -12,8 +12,6 @@ use Phppride\TelegramBot\Entity\PollAnswer;
 use PHPUnit\Framework\TestCase;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-
-
 class UpdateTest extends TestCase
 {
     #[DataProvider('multiplePayloadsProvider')]
