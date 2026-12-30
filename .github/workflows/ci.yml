@@ -63,7 +63,7 @@ jobs:
 
       - name: Save code style result for PR feedback
         if: >-
-          ${{ github.event_name == 'pull_request' &&
+          ${{ !cancelled() && github.event_name == 'pull_request' &&
           (steps.cs.outcome == 'success' || steps.cs.outcome == 'failure') }}
         run: |
           mkdir -p .ci-result
@@ -76,7 +76,7 @@ jobs:
 
       - name: Upload code style result
         if: >-
-          ${{ github.event_name == 'pull_request' &&
+          ${{ !cancelled() && github.event_name == 'pull_request' &&
           (steps.cs.outcome == 'success' || steps.cs.outcome == 'failure') }}
         uses: actions/upload-artifact@v4
         with:
