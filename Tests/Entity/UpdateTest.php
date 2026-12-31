@@ -27,25 +27,25 @@ class UpdateTest extends TestCaseForFinalClass
     public static function payloadProvider(): iterable
     {
         yield 'message and editedMessage' => [[
-            'updateId' => (int) 123456,
+            'updateId' => 123456,
             'message' => self::createDummy(Message::class),
             'editedMessage' => self::createDummy(Message::class),
         ]];
 
         yield 'message and callbackQuery' => [[
-            'updateId' => (int) 123456,
+            'updateId' => 123456,
             'message' => self::createDummy(Message::class),
             'callbackQuery' => self::createDummy(CallbackQuery::class),
         ]];
 
         yield 'inlineQuery and chosenInlineResult' => [[
-            'updateId' => (int) 123456,
+            'updateId' => 123456,
             'inlineQuery' => self::createDummy(InlineQuery::class),
             'chosenInlineResult' => self::createDummy(ChosenInlineResult::class),
         ]];
 
         yield 'poll and pollAnswer' => [[
-            'updateId' => (int) 123456,
+            'updateId' => 123456,
             'poll' => self::createDummy(Poll::class),
             'pollAnswer' => self::createDummy(PollAnswer::class),
         ]];
