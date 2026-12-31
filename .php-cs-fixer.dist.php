@@ -5,10 +5,14 @@ declare(strict_types=1);
 use PhpCsFixer\Config;
 use PhpCsFixer\Finder;
 
-$dirs = [__DIR__ . '/Entity'];
-if (is_dir(__DIR__ . '/Tests')) {
-    $dirs[] = __DIR__ . '/Tests';
-}
+$dirs = [
+    __DIR__ . '/Entity',
+    ...array_filter([
+        __DIR__ . '/Tests',
+        __DIR__ . '/Enum',
+        __DIR__ . '/Trait',
+    ], 'is_dir'),
+];
 
 return (new Config())
     ->setRiskyAllowed(false)
