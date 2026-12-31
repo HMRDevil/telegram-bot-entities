@@ -4,6 +4,8 @@ parameters:
     paths:
         - Entity
         - Tests
+        - Enum
+        - Trait
 
     checkDynamicProperties: true
     reportUnmatchedIgnoredErrors: false
