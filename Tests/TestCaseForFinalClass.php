@@ -14,8 +14,9 @@ abstract class TestCaseForFinalClass extends TestCase
     abstract protected static function payloadProvider(): iterable;
 
     /**
-     * @param class-string $className
-     * @return object
+     * @template T of object
+     * @param class-string<T> $className
+     * @return T
      *
      * @throws ReflectionException
      */
