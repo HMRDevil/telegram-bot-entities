@@ -3,8 +3,9 @@ parameters:
     phpVersion: 80200
     paths:
         - Entity
-        - Tests
         - Enum
+        - Interface
+        - Tests
         - Trait
 
     checkDynamicProperties: true
