@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Phppride\TelegramBot\Tests\Entity;
 
 use Phppride\TelegramBot\Entity\WebAppInfo;

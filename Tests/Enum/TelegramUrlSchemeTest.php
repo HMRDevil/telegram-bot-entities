@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Phppride\TelegramBot\Tests\Enum;
 
 use Phppride\TelegramBot\Enum\TelegramUrlScheme;
